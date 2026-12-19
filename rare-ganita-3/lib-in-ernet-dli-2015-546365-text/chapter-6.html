@@ -1,0 +1,752 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-in-ernet-dli-2015-546365-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. अथेदमारम्यते दितीय प्रकरणम्-छंद - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sri Siddhanta Siromani (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धांत शिरोमणि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धान्त शिरोमणि-प्रथम खंडंः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+हितीय खंड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रकरण पहिला-अतलक स्तेत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. मकरण तिसरा-पद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. प्रकरण चौथा ॥ स्तवन ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रकरण पांचवा-लावणी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. प्रकरण-छड्डा-होरी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. प्रकरण सातवा-व्याख्यान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीय खंडः॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. मकरण पहिला-नवतत्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रकरण दूसरा-लघंढक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. प्रकरण तीसरा-भवनदार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. मकरण पांचवा-विमानिकद्वारा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. मकरण उहा-गुणठाणाहार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मकरण छेवा-गणवागादार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. मकरण सातवां-पदवीटार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. प्रकरण दसवा-रुपी अरुपी दार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. प्रकरण इग्यारवा-सो वोलनो वासठियो॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. प्रकरण वारवा-९८ वोछनो वासठीयो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. प्रकरण तेर्वा-योगको वासठियो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. प्रकरण चवदवां-४३ वोलकी अल्पाबहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. प्रकरण सोलवा ६२ बोलकी अल्पावहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. प्रकरण सतरवा दिसाणुवाई
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. मकरण अहारवां-लद्धी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. प्रकरण एकोणीसवां-कायस्थित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. प्रकरण वीसवा-गतागत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. प्रकरण एकवीसवॉ-संजया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. प्रकरण याचीसग्रा-नियता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. रकरण देवीसवा-पच ग्रमति तीनग्रप्तीनो स्वरुप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. चोवीसग-टस आगक यंत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. मकरण पंचीसवा–इद्रियद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. प्रकरण छन्वीसवा सम्यक्तव स्वरूप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. प्रकरण सत्तावीसवा-प्रमाणबोध॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. मकरण अहोपीसवा-चौँल घेॉछनी छड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. प्रकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. प्रकरण एकतीसवा-५६३ जीवके / मेढनी चर्चा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ मुनिवरेष्वभ्यर्थना ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+(अथ शुद्धि पत्रम्)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-">Chapter 2: अथेदमारम्यते दितीय प्रकरणम्-छंद<a class="headerlink" href="#chapter-2-" title="Permanent link">&para;</a></h1>
+<h2 id="21-">2.1 अथेदमारम्यते दितीय प्रकरणम्-छंद<a class="headerlink" href="#21-" title="Permanent link">&para;</a></h2>
+<p>and the second</p>
+<p>२१ अथ पार्श्वनाथ छन्दम दोहा. सारद मात मया करी ॥ आपा अग्विचल वाणि ॥ धुरीसाटाणी. तस निण ॥ गाउ गुणमणि खाण ॥१॥ अद्भुत कौतिक कलियुगै ॥ ीसै एइ अदम ॥ ।हिमा महिमडल सवल ।। दिसै अनुपम आज॥अवर देव स्ता सवे।। नांगें तूं जिनराज ॥ ३ ॥ एक जीभ करि किम कहूं ॥ गुण अनत गगवत ॥ कोड जीम करि को कहै ॥ तोहि न पावे अंत ॥ ४ ॥ तूं ग्रता तूहिन पिता ॥ भ्राता तूहिन वधु ॥ मन घर मुज उपर करो करणासिंधु ॥ ५ ॥</p>
+<p>॥ अथ अहिल उन्द ॥ करि करुणा करणा रमसागर ॥ चरणकमल्र मणमे नित नागर। निरमल गुणमणि गुणवैरागर । सुग्गुरू अग्रिक अवै मति आगर ।। १ ।। काम कुभ जिम कामितदायक । पदमणमै शुरवरनर नायक । मपित सुदुर्मय मनमय सायक । उछ कर्म निपुटल वल चायक ॥२॥ नवनिधि तुज नामें । यनवर्ण्ति सुख संपति पामें । जे म्भुपद पक्तज शिरनामें । वकुलासुर सारे तसुकांमे ॥ ३ ॥ वकुल वसे विपहारी द्रात || वरसिरपुर वसुधा निख्यात || जिहा राजै जिनवर जगत्रातें || अंतरीक अनुषम अवदातं ॥ ४ ॥</p>
+<p>अवदात जेहनो जगत्र जाणे । गुण चखाणे छर वणी । परसाइ अभुनै मगट परभव ।। पामिषे मभुपद फणी ।। महिमा वधारै विधन वारै करै सेवा अति घणी । तुम नाम लीनो रहै भीनो । अवर देव है अवगुणी ॥ १ ॥ नरनाथ कोडी हात जोडी । मानमोडी इम कहै । अश्वनाथ चरणे जिके सरणे रहे ते परमपट लहें। वलि जेह उत्तर विकट संकट निकट नोवे ते वली ॥ भय आठ मोटा निपट खोटा दरथी जायै टली ॥ २ ॥</p>
+<p>॥ छंड चाल. ॥</p>
+<p>जे रोग भयकर दुए भगटर । कुष्ठ खयन खस खास हरिला अंतर्गल वलीमल ज्वर विषम ज्वर जाये नाश ॥ दिसे अति माग चलि । वण चाठा नाठा जाये तेह । तुम दर्शन स्वामी शिवगत गामी चामीकर समदेह ॥ १ ॥ जलनिधि जलगज्जे मग्रहण भज्जे वज्जे चायकवाय । थरहर तिहां 🚬 े िहर पुज्जे कीजे बहुल उपाय ॥ वीहे जग जाता देखी राता लोयण तस विकराल ॥ कीप्रे गुणग्याने मधुने ध्याने अहिया इविसराल ॥ ४ ॥ पापे पग भरता हिंडे फिरता करतां अति उद्गाट ॥ घोटिक जिम छेटे अति आक्तटे ऌटे निपट निपाद ॥ वनमाजे पडिया चोरे नडियां अडवडियां आधार ॥ इस वनसर राखे क्रण प्रग्न पाखे भाखे वचन उदार ॥ ५ ॥</p>
+<p>मयमत्त मयगल अतूल वल धरजा सदरसण भज्ज ए ॥ केस- ग्मिंह अवीह अति है मेहमम वडगज्ज ए ॥ विकराल काल कराल कोप सिंहनाट विग्रुकए ॥ सुखथाम मधु तुम नाम छेता तेहसींह नदुक ए ॥ १॥ गलजाट करतो मह अरतो कोप परतो धावए ॥ भय रोश रातो अधिक माती अति उजाती आव ए ॥ घर हाट फोडे वध तोहे मान मोडे नप्तण । तम नामें ते गज अजा थावे वसे आवे अति घण II २ ।। रिणमाहि मरा भीटे पूरा लोह चूराचूर ए ।। गजकुंभ भेदे सीस छेदे वहे लोहित पूर ए ।। दल देखि कपे दीन जपे करय पवल ग्रकार ए 11 तुमस्वामि नामे तिणे ठामे वरते जयजयकार ए 11 3 11 भय आठ मोटा दुरु खोटा जेम रोटा चुर ए ॥ अल्बसेन घोटा तूज मसादे मनमनोरथ पूर ए ॥ महिमाहि महिमा चरो दिनदिन चंदने सुरिज समो जसजाप करता व्यान घरनां पार्श्व जिनवर ते नमो ॥ ४ ॥</p>
+<p>ত্তর বান্ত,</p>
+<p>छाया पडल जाल सत्र कांपें।। आख्या तेज अधिक त्रलि अपि )) पन्नगपति मधुने परतांपै )। अविचल राजकाज थिर धाँपे ।।१।। पद्मावति परचो यह पूरे मधु मशाद सकट सवि चुरै॥ अलवत अलगी म्वोसट इद करे तुज सेव ॥ त्रिधवन ताहरो तेज विराजे जस प्रताप जगत्रमें गाजे ॥ ३ ॥ केता देश कहूं चलिनामें प्रधुनी कीरत जिण जिंग ठाँभें ।। प्ररपट्टण सवाहन गामें छणता नाम भविक छुख षांमे ॥ ४ ॥</p>
+<p>॥ छड देशांतरी ॥</p>
+<p>अग वग कलिग मरुघर मालवै। मरहटए। काश्मीर हुण हम्मीर इन्त्रस सवालख सोरट ए ॥ कामरु कुरुण दमण देसै जपे तेरो जाप ए। इण देशे अविचल मवल मतपे पास मगट मतपे ए ॥ १ ॥ छाट ने कर्णाट कन्नड मेट पाटमे बात ए । बलिनाट धाट बैराट बागड वड कड छुजात ए ॥ सतर्लिंग गग फिरग देशे जये तेरो जाप ए । इण देश० ॥ २ ॥ वलि ओड त्रोड सगौड द्राविह चोह नट महा भोट ए । पचालने बगाल देशे सत्रर बब्बर कोट ए ॥ मुलताण मागध मगप देशे जपे तेरा जाप ए ॥ इण देश० ॥ ३ ॥ नमि आडलाड कर्फील कोशल बहुल जंगल जाणिए। खुरसाण रोम अइराक आरब क्ररू कपार्त बलाणिए। क्ररू अच्छ मच्छ विदेह देहें, जने तोरो जा- प ए ॥ इणि ॥ ४ ॥ काशीए केरल अनेके कई, सुरसेन सदिलए I गंधार गुज्जर गाजणो, वलियार गुड विदर्भए । कनविर नै सोवीर देशे, जेपे तारो जाप ए ।। इणि ।। ५ ।। नैपाल नाहल, अम्पल क़ुं- तल. अज्ञ कज्जल देवौए । प्रतिकाल चिल्लन मलय सिंहल, सिधु देश विसेशए. खसरवाण चिन सिलीन देसे, जपे तोरो जाप ए ।।::णि ।। ६ ।। कनवीर कानड कुलख कावल बुलख भग विभंगए । मलहार मधुहिलार हर्मज, पियगु हिंगुल वगए । वलि वसाणने ट-- न्ताण देशें जैये तोरो जाप ए ॥ इणि० ॥ ७॥</p>
+<p>मकरण द्वितीय-स्तोत्र.</p>
+<p>॥ छंद छप्पय ॥</p>
+<p>मतेषे मचल पताप पाप सताप निवारण। टश टिश देशरिटेश। भगता भग्निजन सुखकारण । रोग सोग सबी टलै मिळे मनवांत्रित भोगए। दुख टोइग दारीड, दुर सनि टलै वियोगए । स्वर्ग मृत्यु पाता- रूमें त्रीक्षवने म्यारयो सवा, श्री पार्श्वनाथ प्रताप, आपे अभिचल संपदा ॥ १ ॥</p>
+<p>।। ত্ৰন্দ্ৰ ব্যান্ত ।।</p>
+<p>अविचल पट आपे थिर कर थापे । जग व्यापक जिनराज । उपद्रव सव नाशे । सुरगुण गासे, वस थाये नग्गज, दीपे परतीर्प रिपुने जीपै, टीपै जिम टीनराज, पदपकज पुजै मधुने ग्झिया, सीझे वंडित काज ॥ १ ॥ तू छे मुज नायक, हु तुज पायक, लायक तुज समान, कुण ऊँ जगमाहि, साहिता राखे आप समान, तुहिज ते टीसें विश्वावीसें हीयटु धीसें हेन, देखुहू नयणें तुम हिज वयणे निरमल गुणमणि गेह ॥ २ ॥ सीद्र मुडाला ण्ट मतवाला, दुवाला टरनार। झुँलै मन गमता रगे रमता, उच्छालता बार, तरकी तेजाला आगल पाला, झुझाला तरवार, झालीने दोडे होडा होडे, जोडे वहु परिवार<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">1</a></sup> धर्म स्थानक जिनै लक्ष्मी मांनिए. ॥ १ ॥ मुंदर रुप सुहामणो, अ- वण सुणी नरनार ॥ कोडी करजोडी रहै, टरगनने टग्वार ॥२॥</p>
+<p>॥ छन्द अर्ध नाराच ॥</p>
+<p>भीयगुवन निलतन देखी मनमोहए सनूर मुरतुरते, अधिक तेज सोहए, अमटचद वृटते कलाकलाप टिप्पए सुरिट कोटी कोटी तें जिनद जोर जिप्पए ॥ १ ॥ अफूल फूल वांगके, कवान तो न लगगए, दुजोध कोध जोध वैरीमांन छोडी भगए, अदीन तूस- दीन वधु, देहि मुख मनगए, शरण जांण स्वामीके, चरण कू विल- गए ॥ २ ॥ मुजोति २ मोतिते, मुदत पत दिप्पए, गुलाल लाज उट्तें, भवाल माल छिप्पए, सुवास वास वासतें कपूर पुर भज्जए, प्रलंब बाहु बाहुतें, मृणाल नाल लजाए ॥ ३ ॥ अनुपरुप देखतें जि- णंद चद पासए, पादारवृदवृदतै कुपापव्याप नासए, दारिद्र चुरचुरके मधु पुर मोरी आसए, अनाथनाथ देई हात कर सनाय दासए ॥१॥ कमठ हठ गंजनो कुकर्म कर्म भजनो, जगति नाति रजनो, मददुम भ- भंजनो क्षमती मति मंजनो, नयन युग्म खजनो, जगत्रय अगजनो सो जयो पार्श्वनिरंजनो ॥ ५ ॥</p>
+<p>॥ दोहा ॥</p>
+<p>पास एह निजदासनी, अवधारो अखास, नयणे देखाडी टरस, धरो प्ररण आस ॥ १ ॥ चनवा चाहे चितसू, दिनकर टरसण देव, चतुर चकोरी चंद जिम, हु चाहु नितमेव ॥ २ ॥ निसभर मुतां निंदम, हीठो दरसण आज, परतिख देखाडी टरसण, सफल करो म्रज काज ॥ ३ ॥ तुम दर्शन सुख संपदा, तुम दर्शन नवनिड, तुम दर्गनथी पामियें, सकल मनोरथ सिद्ध ॥ ४ ॥</p>
+<p>॥ उन्द चाल अटयल पाघडी ॥ अतुरिक प्रभु अतरजाभी दिजे दर्ङन शिवगत गामी, गुण केता कहिये तम स्वाधी, कहता सरस्वती पार न पायी. कियो छंट मदमति सारू, हितरूर चि में अरजो गरू, पालक यटवा तदवा वोले, माता- में पर्ने अपूत तोले ॥ २ ॥ कियो कवित चित्त हुट्टासें, सामलतां सव आपट नासे. सपट सघली आने पासे, भाव विजय भगते इम भासे ॥ २ ॥</p>
+<p>।। उन्द्र उत्पय ।। कियो उद आनद इट मन माही आणि, सामलता सुखकद. चंट जीम सीतल वाणी, श्री विजयदेव गुरुराज, आनतवा गन उर गाजै, श्री विजयप्रभ नाम काम समरुप तिराजे, गंणधर टोय भणमी करी शुणयो पास अजग्ण जरण, श्री भाग विजय वाचक भणे जयो देव जयजय करण ॥ १ ॥</p>
+<p>इति पार्श्वनाथ उन्दमु.</p>
+<p>२२ अथ पार्श्वनाथ स्वामिनो शिलोको भणम् पग्मातम अभिचल अवतारू॥ अरिहत सिन्धना नाम टचारु, सिमरू आचारज मोटा उपाध्या॥ साधु आतमरा जारज सा- च्या ॥ १ ॥ नगरी अलकापुर वाणारसि साहे ॥ देन या घ्रणारा मतहानी मोहै ॥ देश देशामें नाभी पड देशो ॥ नरपड अकरारोमहि लरछेशो ॥ २ ॥ राजे महाराज, अखुनेन राजा, साहीतां वा- वरते छे आणो ॥ ३ ॥ मणि माणिक मोती भरीया भण्डारो, अट सिद्ध नवनिधरो नही पाने पारो, अति घणी संहर ओपे ठक्कराणी, साऊ वामादे माता पटराणी ॥ ४ ॥ जिणरी ऋंक्षे ते जगन्नाय जायो, पारस ऊपर जगनामक हायो, तीन भवनरो नायक नाथो, मुगतर मणीनें घाली ऊें वाथो ॥ ५ ॥ चोसठ इंद्रानो पुजनीक देवो, निस- दिन आगल तो सारेजी सेवो, टरा भवारो वैरी गैरी सवायो, कमर सन्यासी तापस आयो ॥ ६ ॥ चिहुं ढिज्ञ अगनि धुराती ज्वाला, सिरपर तो सोहै सुग्ज वडाला, इसडी पचाग न तपस्या तपनो, माला स्टाक्षनि जाप जपंतो ॥ ७ ॥ गगातट ऊपर आसण कीनो ॥ जोगी जप तपमे अति घणो भीनो, सीस जटाँने म्रकूट संज़र्टी ॥ भांग धत्तुरा पिया अति बुटी ॥ ८ ॥ आसण पदमासण पूरण छायो ॥ ऌेप भस्मीसू धसमस कायो ॥ पहिरण पावडियां अगुरु पडीयां ॥ वज्र कसोटो कसियो छेकडियां ॥ ९ ॥ चक्षु चोला वेहू झलके जी- डोला ॥ श्रृगी सैली वभूतरा गोला ॥ तिखो त्रिसलो एक अधिक विराजै, भालचंद सरिवोभल छाजै ॥ १० ॥ सोहै वार्घवर काप- वर सोहै, देख्या अन्धूतने घणा मन मोहै, अवधृतो इसहो कोइ न आयो. जस तपसीरो घणो सवायो ॥ ११ ॥ दोडी दुनीया सहृदर सण आवे, जलज्यू तो जोगी ज्वालामे नावे, इसडी तो वाता अब आइ दरवारी, कहै वामा सुण पारस कुमारो ॥ १२ ॥ जहा जोगीसर जांप जपतो, दरसणरी मनमें घणी छै खतो, चढीया वामादे माता चकडोले, चाकर सहिल्या चामर डोले ॥ १३ ॥ हुकुम मातोरे पा- रस कुमारो, गयवर ऊपर हुवा असवारो, शरणे आयारो साहकसा- मी. जीव सारागे अंतरजामि ॥ १४ ॥ इस्ती इलकारे गंगातट आया, कपटी कमठरी देखी सहुमाया, जितरे तो जिनवर ग्यान कर जोयो, भूछजे भायो, इसडो तपतो मांहरी दायन आयो, इणविध पचांगनि वी मततापो, जारोपिण इद्रि राखने आपो ॥ १६ ॥ छांडो माया- मद टयाचित धारो, सिद्ध समऱ्यामू होसी निसतारो, इतरो तो सु- णने कमटन वोले, आतुर तो ऊफणतो आखन खोले ॥ १७ ॥ शस्से भरियोनें घडहड घुज्यो, किंड किंड दानाने गिड गिड गुज्यो, बीछे वडवडने वके वदनूरो, कडकडते। आख्यादिसै करूरो ॥१८॥ राजकूवर तुं हिसे अवतारो, अब तो ,छेवेगा अत इमारो, खडा करते हो हमसे तम सेखी. कैसी तपस्यामें हिंस्या तम देखी ॥१९॥ कुडी' तो कुमगुकारा' नहि कीजे, जगली जोग्यारी आळ न लीजे, बरजे वामादे जभा परचावे, रख्खे तपसि कोइ हलर चलावे II २० II इतरे लकडारां डुकडा कराया, वलता हुताशन नाग जला- या, अतरमहुरतमें जीवन काया तिहा प्रभु पारस नाम सुणाया ॥२१॥ तडफडता पहिया वाहिर फुर्निदो, पायो अमरापुर हुवा धरणींडो, हिव तपसी ते। हवां छैहेराणो, पुरी परखदामे हुना खीसाणां " ॥ २२ ॥ धूसती धूणी छे देरी विखेरी, अवतो खवर है पारम तेरी,जल जल तो बलतो आफलतो ऊठवेा, भश्चजी ऊपर तो धणोहि रूठचेा ॥ २३ ॥ हमारी तपस्यागे अज सथायो, पारसवृमर तू ग्हो अलटायो. काया कसटरो पिंड परमाणो, इकू तो नही हुमर सूंटाणो 1 २४ ।। काळे मासे करीने काळा, उपज्यो कमठासुर मेघजमालो, मृतो छे जिनवर भोटा उपगारी, छेसी दीक्षानें उत्तरसी भवपारी II २५ II नाग नागणीनो कीयो नीसतारो, जस हुवो छै सघछे संसारो, लोक नगरीरा मघला मुख पाया, हिवतो कुमरजी महलामें आया ॥ २६ ॥ इम करतां उतऱ्यो वरस गुण तीसो, आप आलोचे</p>
+<p>१-बिलगी, २-झ्डी, ३-निंदा, ४-विधा, ५-सामिन्दा मनमे जगदीशो, पहिलाँ तो वरसीडानज दीजे, पाछे तो अवसर वीक्षाजी लीजे ॥ २७ ॥ सोले मासे इक कनक कहीजे, कनक सो- लारो म्नेनडयो लीजे, आठ लाख सोनइया एकज कोडो, नित म्त देवे इतरारी जोडो ॥ २८ ॥ इसडा छ्म्रज्री दानज दीया, जिनगर ते विसमा सजम लीया ॥ तिनसो मुनिवर तो हुवा तिणवारो, लारे जुरै छे सघलो परिवारो॥२९॥ इक दिन तो प्रभुजी सिवद्रिग बनमे, व्यान बरीयो ऊँ अविचल मनमे ॥ अब तो कमठासुर ग्यान करजो- यो, कटै इमारा दुसमण होयो ॥ ३० ॥ रुठो कमठासुर पादल' चलानै, अवर पहाडा सिखर उठाने. बादल इडियाने लागा आका- सो, जाणे भाद्रवडो वरसै जीपासो ॥ ३१ ॥ वीजल वावलने अनि घणु गाजै, पुणगा° पाहण³ ज्याे पडती जीवाजे, पहे पाणीना पात्रस परनाला, वसमसिया इंगर गरा नक चाला ॥ ३२ ॥ काला अ- काला मचीया वरसाला, वाला खालानें चलीया बराला, जिनयर तो जरुमें नासा लग कलिया, व्यानें अचला चल नहि जीश्वलिया ॥ ३३ ॥ इतरै तो आतुर परणेंद्र आया, पाय लागीनें अधर उठाया, फ़ण तो हजारा ऊपर कीया, लुळ लुळ २भूना वाग्णा लीया ॥२४॥ अब तो मनमाहे दीयो आंगलो, ओ तो छै दुष्टी मेघ जमालो दश भगारों वैरी फमठासुर दीसे, सिर सोलै वजर आणी अतरीसे ॥३५॥ भूज्या कपठासुर घगो पि उताया, में तो जिनवरने यूही सताया, ानो छे पशुनी मुगनरा प्यारा, रागद्वेपसू होव चैठान्यारा ॥ ३६ ॥ इसडो जाणीने लागो छे पावो, नमुजी इमारो पाप खमावो, तन तो क्वा के रह देतो, सारे मधुनीनी घगीनी सेवा ॥ ३७ ॥ आपणे थानम प्रहता तिणपांगे, हिंदै तो जिनगर कियो विहारो, टीन तर्या- सी उद्मस्य ररीया, वापीस परिसह करडा नी संहिया ॥ ३८ ॥ आठ्</p>
+<p>। बायु २ पानीकी बुद्दे १ पापांग करमारो कीयो 🕏 नासो, पाँठे तो केवल हुनो परकासो, वाणी पै- 'तीसेने अतीसे चउतीसों, इणपरतों विचरे ते वीसमा जगडीमों ॥ ३९ ॥ ज्या ज्या जिनवरजी पगल्या पधगवे, ए वातां आगासुं नासी जी जावे, सोसो कोस्गों न पढे दुकालो, मोटा रेगगांग नहि हुवै चाली ॥ ४० ॥ कोड इलुकर्मी यावकरे पारणो पावे, टेवन मोन- इया कोडा बग्सावे, सुरपत भगान्तनी सारे नितसेवो, लाभे अण इते सत लख देवो ॥ ४१ ॥ देव देवी मिल टरसण आवे, गरन ।फचनरो त्रिगडो रचावे, वाणी धुकारो उठे अति भारी, परखदा वारेही समजे तिणवागी ॥ ४२ ॥ गावा नगरा पुरसो है विधग्ता, भागे भव जीवा माले भगवन्ता, गुणना आगरने सागर गमीरो, लडिया करमास भारी रणधीरा ॥ ४३ ॥ अनेक जीवान काण साऱ्या, भगसागरस पार उताऱ्या, एमलो वरसारी पाई ले उपर. जाट तो चढीया ममेतगिर शिखर ॥ ४४ ॥ तिथ आठमने श्रावण शृद माँसो, मक्षजी सिद्धामें कीनो छे वासो, उलही सिद्धानो चे स वखाणा, वयुहीक मूत्रना मतपिण आणो ॥ ४५ ॥ सिद्ध मिलारा इसठो उनमानो, उठै भगवन्तरे। अविचल थानो, लवी पहुली प्रतंप तालिस जोयण, जथियो गुए.वता इसटो जीमोयण, निचम नो जाडी चणीजी सवली, छे हडे माखीकी पायथी पतली, सोहे सिद्धार्का अ- नैत लेगी, संस्था शिवयुग्नी नहि आदे केहभी ॥ ४७ ॥ पाणी प- • बनरो नहि लालेगो, नहि अधारो नहि रवि प्रवेशो, नही ल्जानो नहि वरसालो, नहि सीयालो नहि वरसालो ॥४८॥ हासाग्राताने नहि उपवासा, स्वट पढ जीपाराजोपै तमासा, को नहि आवे कोइ किंगरे महि जावे, खावे पीवे नहि किंगने नहि भावे ॥ ४९ ॥ चा- को राखर तो नहि उग ठोडो, रहो वटेरो नहि कोड लोंडो, वर्ग्त मि द्वांना सबे समभावें, जटे तो मञ्जूजी आत्म सुखं पावे ॥५०॥ पल पलमे होज्यो वनणा हमारी, मेहर राखी ज्यो मो पर थारौ 🔢 ५१ ॥ संवत अठारे) वरस इकपन्नो,) पोसवद दशमीनो मोटो 🕏 दिन्नो, वांचे भणे ने सीखेसदाइ, तिणरे तो कु मणा नही रहे कांड ॥५२॥</p>
+<p>इति पार्श्वनाथ ( ज्ञिलोको).</p>
+<p>२३ अथ पार्श्वनाथ खामीनो ढंद (सायंकालका)</p>
+<p>अचितचित चिंतामणी श्री पार्श्वनाथ जगमांहे भणिए ॥ जगरक्ष जगसार्थवाह जगवधव शुणिए।। जिनवर जगगुरु जगनाथ जिन त्रिभुवन सामी ॥ काम क्वंभ कलि काल हुवा प्रणमू सिर नामी ॥ त्रिधुवन तारण चीनवूं हे ॥ श्री परमेसर पास ॥ चरण कमल मधु भेटतां प्रभू मुज पुरोजी आस ॥ १ ॥ अनतम्यान अनत गुण जिने सरम- णिए लक्ष जीव्हा पार पावे नही एकण किम अणिए॥ सब वाऌकण स्रेघ छंट ते अलिख अपारा ॥ तिणथी अधिक अनंतगुण 🔊 किम माव पारा ॥ तारा गुणतो सुग्गम ए सब सायरको नीर ॥ श्री मुख क्षरसती वर्णवे ॥ तोहि न पावेजी तीर ॥ २ ॥ ग्यान रहित हू सानवी तुम गुण किम जाणू ॥ मति पाखे वरणवृ ॥ संक्षेप वखाणूं ॥ कोयल सुरतरु अंगडाल अवा वहु सगते ।। तिण इष्ट्रति तम प्रसाद श्रुण वोल्सु भगते॥ रोम रायतन हुल्सियोए हिवढे हरप न माय॥ अति आनंदें ऊचरूं तिरूं जिण तुज सुप साय ॥ ३॥ चमर सिघा- क्षन छत्र तीन सिर ऊपर सोहे ॥ वाणी दुदुभी नाट सुणी सुरनर धन मोह ॥ पूर्वे भाषडल भलो जसकीरत कारण ॥ फुलिमो फुल्यो आशोक टक्ष सब दुःख निवारम वाणी गुण पैतिस अरूए ।। बलि अतिशय चौतीस ।। समोशरग कर शोभ ता ॥ तें मणमू जगदीश 1 8 ॥ रूपे जीत्यो मदनराय, तेजें अदीतो, लक्ष्मी जीती ऋद्धि इद्धि जगमांही वदी तो॥ सोमपणामें चंद्र थकी प्रभू अधिक अपास, तिणधी अधिक अनंत गुण किम पावु पारा, सागर जिम गंभीर वरूए श्री जोगेन्वरनाथ, कृपा करो सामी मुज भणी तारो त्रिभुवननाथ ॥ ५ ॥ इस्ती समरे कुजवन कोयल सहकारा ॥ चकवी समरे टिव~ सनाथ सतिया भरतारा, सायर समरे चद्रमा पण्डया मेहा ॥ इस सरोवर गऊ वड जिम अधिक सनेहा 📶 मधुकर समरे मालतिए वालक समरे माय, तिमहं सिमरू दीनानाथको टरबान यो जिनराय 1] ६ 11 आभाले कागद करे मेरू जिम लेखण झीर समुद्र शाही करे लिखे ईन्द्र विचक्षण ॥ लिखतां पार पावे नही ॥ में गुण किम जाणु, मति पाँखें करि वर्ण व्याउनमान वखाणूं, मक्षेपे गुणमें युणि आप श्री अर्हत भगवन्त देव, करजोडी कवियण कहै मग्रु मुर्जे आपोजी सेव ॥ ७ ॥</p>
+<p>इति पार्श्वनाथ जन्द.<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">2</a></sup> क्रो ग्रेकी आगमें मेघ धारा। महा छोभसे छसही वज्रभारा॥ ५॥ अहा मोह अंधारकु ग्यान भानूं । महा कर्म कंतारकु देह प्रधानं । क्रिये नाग नागिणी अधों लोक सामी । इच्या मानतें हैत्यको भग अकामी ॥ ६ ॥ तुही कल्पटक्ष तुही कामवेतु । तुंही देव चिंतामगी नाथ एन । पशु नरकके दुःखसेती छुडावे ॥ महा स्वर्गमे मौक्षमें हूं वसानें ॥ ७ ॥ करें लोह ते हेम पापांण नामी ॥ रहें 'नामसो क्ये लही मोक्ष गामी ॥ करे सेनताकी करे देव सेवा ॥ छने वे नसोही र्ल्ड ग्यान मेवा ॥ ८ ॥ जपै जापता कू कहा पाप लागै । वरै ध्यान क्षाका सबी दुःख भागे । विना तेांहि जाने घरे भव घनेरो । हमारी कुपासे सरै काज मेरो ॥ ९ ॥ दोहा ॥ गणवर इद्र न करि सकें तुम चिनती भगवान ॥ टानत श्रीत निहारकें कीज्यों आप समान ॥ १ ॥</p>
+<p>इति पार्श्वनाथ स्वामिनो छन्द.</p>
+<p>२५ अथ पार्श्वनाथ छन्द (सायंकालका)/</p>
+<p>मणमामी सटा मग्रु पार्श्व जिन। जिन नायक दायक सुख धर्न । श्चन सार मनोहर देह घर ! धरणी पति निच्यम् सेवकर ॥ १ ॥ करुणगरश रंजित भव्य फणी, कणी सप्त सुश्रीभित मैालि मणी, मणी कांचन रूप त्रिकोर्ट घटं। प्रधीतासुर कीचर ंपार्श्व तट ॥२॥ लटनी पति घोस गभीर सुर । जरणागत विश्व असेस नर । नरनामी न्नमस्कृत्य नित्य पटा । पद्मावती गावती गीत सदा ॥ ३ ॥ सतते- द्वियकोपयथा कमठा कमठासुर वारण मुक्तहठा इउ हेलित कर्मइततात वल । वल् वलघॉमटॅंग्टलपंकजलं ॥ ४॥ जलजलसत्वत्र मुभा नयनं । नयनदित भज्य देरीजमन । मन मेथ महीरुइ वन्हि सम् । समेतामय गुण रत्न मयं परमं ॥ ५ ॥ परमार्थ विचार सदा इ. शरु । कुशल कुरमे जिन नाथ अलं । अलनी नलिनी मल नील- तन । तनुता मधु पार्श्वजिनम् सुप्रन ॥ ६ ॥ सूधन धान्यकर करू- णापर । परम सिद्धिकर टटटाधर, वरतर अश्वसेन कुलोद्धव । भव भता पार्श्व जिन शिव ॥ ७ ॥ छ ॥ छ ॥ इति पार्श्वनाय छन्ट.<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">3</a></sup><sup id="fnref:p148-2"><a class="footnote-ref" href="#fn:p148-2">4</a></sup> समीरं नील शरीरं सुर गुरु धीर गंभीर, जगती जग श्ररण दुर्मतिः- रणं दुद्धर चरणं सुख करण, श्री पार्श्वजिनेद्रं नितनागेंद्र नमत सुरेंद्र छत भद्र ॥ १ ॥ देइ द्युति सारं सुभगाकारं विश्वावारं गुणधार, शिवरमणी रक्तं राग विरक्तं सकट ग्रुक्तं ग्रुण युक्त, कमठे सम दल्न गजगति चुछनं, केवल कगलं श्री विगल ॥ श्री॰ २॥ महिमा दिन- कारं भवनिस्तारं निर्जित सारं दातारं, प्रति भव नेतार गत वैभार जैनेतार त्रातारं, हुसुमे जल रदन दुर्मति दलनं, समति मदन गुण सदनं ॥ श्री पार्श्व० ॥ ३ ॥ पास श्री जक्ष निर्मल पक्ष कृति जिन रक्ष जिन मोक्षं, जिव ललना द्वार सफल विद्वारं म्रुगुट विद्वार मुल- कारं, धरणीधर रम्य जगत्यगम्य रम्या रम्य शह रम्य ॥ श्री पार्श्व० (| ४ ॥ छ ॥</p>
+<p>इति पार्श्वनाथ छन्द.</p>
+<p>२८ अथ सिद्धाष्टकम ( सायंकालका )</p>
+<p>अखण्डं चिदानद देवागि देवं । फर्णीदादि च्डाटि इदादि सेव। मनींद्रा कवीदादि चद्रादि मित्र । नमस्ते ३ पवित्र ॥ १ ॥ धराभज- लग निमरुस्त्वं नमस्त्व । घटत्व पटत्वं अणुत्वं महत्व । मनस्त्व वच- स्तव दिगतवं इस्तव । नगस्ते. ३ समस्तव ॥ २ ॥ अडोल अतोलं अमोल अमान । अटेह अठेह अनेह निधानं । अजापं अथाप अताप अपापं । नमस्ते. २ अमाय ॥ २ ॥ न ग्राम न घाम न शीतं न उ ष्णं । न रक्त न पीत न खेत न कृष्णा। अशेथं अशेष नरेश न रुपं। नपस्ते ३ अनूषं ॥ ४ ॥ न छाया न माया न देशो न कालो । न जाग्रं न सुप्तं न इद्धा न चालो । न ऱ्हस्व न दीर्घ न रस्य अरम्य। नगस्ते ३ अगम्य ॥ ५ ॥ न बंध न मुक्तें न मान न वक्तं । न धुन्न न तेजो न धायीन नक्त।नरक्तं विरक्तन जुक्तं अजुक्तं।नमस्ते ३ असक्तं॥ ६ ॥ न रुटंन तुर्धन इटं अनिष्ट। न ज्येष्टं फनिष्ट म पिर अमिर। न अत्र न पिरंन तुल्य न गृष्ट। नमस्ते ३ अद्यं 11 ७ 11 न वक्त्र न झाण न कर्ण न अक्ष 1 न इस्त न पाद न सीस अलग । क्य मुटर मुदर नामप्रेय । नगरते ३ अशेष ॥ ८ ॥</p>
+<p>इति सिद्धाष्टकम्.</p>
+<p>२९ अथ शांतिनाथाष्ट्रकम् ( सायंकालका ),</p>
+<p>नाना विचित्रं यह दुःख राशी, नाना मारममोहान् फाशी, पा- पानि ढोयानि हरन्ति देवा, इह जन्म शरण तव शांतिनाथ ॥१॥ संसार म ये मिथ्यात्व चिंता, मिथ्यात्व म ये करमाणि वर्ध, ते वध छेदन्ति देगानिदेगः॥ईह०॥२॥कामस्य कोन मायाति लोभ। चतुर्भपायां हह जीवगय || ते वध छेद० || इह० || ३ || जातस्य मरण ध्रुवतस्य वचनं ॥ बहुतीनीन बहु जन्म दुःख ॥ ते० ॥ इ० ॥ ४ ॥ चारि- त्र हीनो नर जन्म वधों। सम्पक्त रचन मतिपालयन्ति । ते जीव सि- द्धन्ति देवागि देवं ॥ इ० ॥५ ॥ मृदु वाक्यहीनो कठिनस्य चित्तो । परजीग निंदा मनसाच बध ॥ ते० ॥ इ०॥ ६ ॥ परद्रव्य चोरी पर दार सेवा ॥ हिंस्साधिकारी अनुहत्ति वध ॥ ते० ॥ इ० ॥ ७ ॥ पु- याणि मित्राणि फलत्र वधु ॥ वहु वध मध्ये इह जीव वधं ॥ ते० ॥ 1150 11 6 11</p>
+<p>इति क्वांतिनाथाएकम्.</p>
+<p>as marker and</p>
+<p>२० अथ ऋषमदेवनो छन्द. ( सायंकालका )</p>
+<p>परम अलक्षहि त्रिजग चयुहि । सघ सुपक्षहि अक्षवते । मध अवियोगी आदि वियोगी ॥ स्वयमुपयोगी सघ कृते ॥ ऋषभ निर- जन सब दुख भंजन ॥ हे मनरंजन सुप्रचित्ते ॥ जय जय हो अम- राथिप बदन ऊर्म निरुटन नाभि खुते ॥ १ ॥ मरुदेवी नदन अनिंद- हिकदेनि । है ढिंग चडढिं मड दुते । तन कनकाचल चंपकली कल टीप सिखा दल स्वच्छ वते । निरखत हर्प प्रकर्प वर्धे । दुर जात वितर्फ तमार्फ वते ॥ जय० ॥ २ ॥ पट अरविंदहि बूद वनदित वं- दत वृंद सुरंद निते । जुत सुभ लठन वठित दछन स्वन्छ मतन्छ स्वच्छद चिते । रुहि अपवर्गहि टीर्घ सुख न रुहे समवर्ग हि स्वर्ग पते ॥ जय० ॥ ३ ॥ दरसण केवल केवल ग्याननि केवल राग विराग विरोधरते, अतिशय लायक व्यक्त साहायक । मुक्ति मदाय- क मुक्ति पर्ते । भव भ्रम जाल कराल दलिततकाल मृणाल दताल वते ।। जय० ॥ ४ ॥ निरजर कोट पलोटत पाप । निरतर औट अख्ट पते । सिरतिय छत्र निचित्र रहे । अकरत्न पवित्र नक्षत्र पते। इम मुहिमा रूप अनूपस् । मतिहारज जयो जिनराज जुते ॥ जय० ॥ ॥५ ॥ सब जगजीवन जीवन मुर । श्रवो धर्म जीवन दांधुवते । यह भवसागर नागर ते गहि । सारट नावमु पारहुते । तुम सिंध रुप क- पाल अनूप । ज़रणागत सिद्ध सरूप कृते ॥ जय० ॥ ६ ॥ मश्र ग्र- ण सागर पारनवारिति, रग्रज धारन पारगते । तिम पद्हीन अप- ग निरत्र, चढे गिरि अग उत्तगनते । इमहिनहो चुद्धिद्दीनं अधीन । यइमत कीन क्षमा कुरुते ॥ जय० ॥ ७ ॥</p>
+<p>इति ऋषभदेव छन्द.</p>
+<p>३१ अथ पार्श्वनाथस्तुती-( सायंकालका)</p>
+<p>सकल सार सुरतरु जग जाण । जस जस वास जगत परमाण। मकल देव सिर मुकुट सुतंग । ज़मो नमो जिनपति मनरग ॥ १ ॥ जे जन मनरग अकल अभग । तेज तुरग नीलग । सव सोभासग। दग्ध अनंग शीश भुजग चतुरग ॥ २ ॥ वह पुण्य मसग, नित उ- छरग नव नव रग मर्दग । कीरत जलगग देश दुरग सुरनर सग सारग ॥ ३ ॥ सारगा चक्र । परम पवित्र रुचिर चरित्र जीवित्र, जे जोन मत्र पकन पत्र निर्मल नेत्र सावित्र ॥४॥ जगनीवन मत्र झासत सत्र । मंत्रायत्र महा मत्र, विसवन्नेवेत्र चामर उत्र सीस धरित्र पवितं ॥ ५ ॥ पावित्राधरणं मुकुटा वरण त्रिधुवन शरण आचरण, सुर चरि- चतचरण दारिद्र हरणं सिन सुख करण मात्ररण ॥ ६ ॥ गो अमृत करण जनमनमरण ()भवजल तरण उद्धरण, य्य्व सपत करण अग सहरणं यरणा वरण आदरणं ७ ॥ आटरणा पाल, झारूजमाल नित भूपाल उनियाल, अष्टम श्वशि भाल, देव दयाल, चेतनचाल सुखमाल॥८॥ त्रिश्चवन रखवाल, काल दुकाल, महाविक्राल भयटाल, सणगार रसाल मय कमाल, रति विशाल भूपाल ॥ ९ ॥ दोहा ॥ सकलरूप डदार सार । सपत छखटायक । रोग सोग सताप पाप । दुख दुरनिवारक ॥ १० ॥ चिहु दिश आण अखड । तेज जिम तपै दिण दै, ममे अपछरा कोऊ, देवसतन में नरिंहे ॥ ११ ॥ तेविसमो जिणवर भलो, अधिक अधिक मगल निलो । मुनि मेघराज इम बीनवै सयण्यो तबन त्रिभुवन तिलो ॥ १२॥ छ ॥</p>
+<p>इति पार्श्वनाय स्त्रती. श्री पार्श्वनाथ स्वामिनो छंद (तोटक वृत्तम्-प्रातःकाल)</p>
+<p>जय जय जग नायक पार्श्वजिनं। मणताऽखिल मानव देवगगः॥ जिन शासननायक स्वामि जयो । तुम दरशन देख आनद भ्यो ॥ १ ॥ अश्वसेन इंछांतर भाज निर्भ। नवहस्त शरीर हरित मतिभ॥ घरणेंद्र सुसेवित पाद युग । भर आसुर काति सढा सुभग ॥ २ ॥ निजरूपविनिर्जित रभपति । वदनो द्युति झारद झोभतति । नयना चुज टीस विशालतरा । तिल कुसुम सन्निभ नासा प्रलग ॥ ३॥ रसनामृत कंद समान सदा। टरानावलि अनार क्रली छला। अधगरुण चिट्टम रगघन । जय पुरुपादाणी पार्श्वजिन ॥ ४ ॥ अति चारु मुकुट मस्तक दीपे। काने कुंडल रवि बाग्नि जीवे ॥ तुज मस्गि महिमढल गाजे। नित पच शब्द वाजां वाजे॥ ५ ॥ सर किंबर विद्याधर आषे । नरनारी तीरा गुण गावे ॥ तुजने सेवे चौसर इंद्र सदा । तुज नामे नावे कष्ट कटा ॥ ६ ॥ जे सेवे तुजने भा घणे । नव निधि थाय घर तेह तणे ॥ अडवडिआ तूं आधार कयो समरथ साहिब में आज छहा। ॥७॥ दुलियाने सुखटायक तू दाखे। अभरणने भरणे तू राखे ॥ तुज नामे सकट विकट टले । विछटिंग च्हाला आवि मिले ॥ ८ ॥ नट विट लंपट दूरे नासे । हुझ नामे चोर चुगल त्रासे ॥ रण राउल जय तुज नाम यकी । सघले आ गल हज सेव थकी ॥ ९ ॥ यस रासस किन्नर सचि उरगा । करी केसरी टावानल त्रिहगा।। वय ग्रंधन भय सघला जावे । जे एकप्रते तुजने व्यावे ॥ १० ॥ शत पेतं पिशाच उलीन शके। जगदीग तवाभिध जाप धके ॥ मोटा जोटिंग रहे दूरे । दैत्याटिकना तू मट चरे ॥ ११ ॥ डाकिणि शाकिनी भय इटकी । भगवत याय हन भजन थकी ॥ कपटी हुज नाम लिया कपे । दर्जन मुखयी जीजी जवे ॥ १२ ॥ मानी मजगला मुह मोडे । ते पण आगलगी कन् जोडे ॥ दुर्मुख दुष्टादिक तूहि दमे । तुज नामे मोटामलेज नमे ॥१३॥ तुज नामे माने नृप सघला। तुज जज्ञ उज्वल जिम चद्र कला " तूज नामे पामें ऋद्धि घणी । जयजय जगदिश्वर त्रिजगधणी ॥१४॥ चिंतामणि काम सबी पामे । इयगय रथ पायक तुज नामे ॥ जनपद रक़राई त आपे दर्जन जननो दाखि कापे ॥ १५ ॥ निर्धनने नू धनवत करे । तू तूठो कोठार महार भरे ॥ घर पुत्र कल्ल परिवार घणो । ते सह पहिमा तुम नाम तणो ॥ १६ ॥ मणि माणिक मोती रत्न जडचां । सोवन भूषण वहु सुघड घडचा ॥ वली पहेरण नग- रग वेप घणां । तम नामे नवि रहे काई भणा ॥ १७ ॥ वैरीवि- रूओ नवि ताकि शके। बलि चोर चुगल पनथी चमके ॥ उल ठिंद्र कदा केइनो न छगे । जिनगज सदा तुज ज्योति जगे ॥ १८॥ ठग ठाक्कर सनि थर हर कपे । पाखडी पणको नवि फरके 41 छठा- दिक सह नासी जाये। मारग तुज जपता जय याये।। १९॥ जड मुरख जे मति हीन वली । अज्ञान तिमीर तस जाय टली । तुज समरणथी डाबा थाए । पहितपढ पामी पूजाए ॥२०॥ खंस खासी जयन पीडा नासे । दुर्वल मुख दीनपणूं आसे ॥ गड गुंनड इष्ट र्जिके सवला ॥ तज जापे रोग समें सघला ॥ २१ ॥ गहिला गुगा बहिराय जिके । तुज ध्याने गत दुःख थायतिके ।। तनु काति कला सुविरोप वधे । तुज समरणज्ञू नवनिधि सचे ॥ २२ ॥ करि क्रेसगी अहिरण नघसया। जल जलण जलोडर, अष्ट्र भया ॥ रागण, पग्रहा सवि जाय टली। तुज नामे पामे रगरली ॥ २३ ॥ ॐ ईां अर्ह श्री पार्भ नमो । नमिउण जपता दुष्ट दमो । चितामणि मत्र जिके ध्याये। तिणधर दोलत दिन दिन थाये ॥ २४ ॥ त्रिकरण शुद्धे जे आरावे। तस जस कीर्ती जगमा बारो ॥ वली कामित काम सबे साथे। समि- हिन चिंतामणि तुज छात्रे॥ २५॥ मड मच्छर मनथी द्र तजे। र्राज्यरमणि पहु छीळवरे ॥ २६ ॥ भयवारक तारक तू त्राता। संज्जनजनगति मुक्तिनो दाता ॥ मात तात सहोदर तू स्वामी । गिक टायक नायक हितकायी ॥ २७ ॥ करूणाकर ठाक्तर तू मेरो । नि शिवासर नाम जपूं तेरो ॥ सेवक शूं परम कृपा कीज्यो । वाछेशर वछित फल्ल दीज्यों ॥ २८ ॥ जिनराज सदा तूं जयकारी । दुभ मूर्चि अति मोइन कारी । मुगत मेहेल मांही तूंही विराजे । त्रिश्वन ठकुराइ तुज छाजे ॥ २९ ॥ इम भाव भछे जिनवर गायो । वाग छत देखी बहु सुख पायो ॥ रवि शशि मुनि सवच्छर रगे। जयदेव सुरीमां सुख सगे ॥ ३० ॥ जय पुरुपादाणी पार्श्व मभो । सकलार्थ समीहित देहि विभो ॥ जुध हर्ष रुचि विजयाय सुदा। तप क्रवि रुचि सुख थाय सदा ॥ ३१ ॥ छ ॥ छ ॥</p>
+<p>।। इतिं पार्श्वनाथ स्तुति छन्द. ॥ and the second ३३ अथ श्री पार्श्वनाथ स्वामिनो खन्द (प्रातःकालका),</p>
+<p>आपण घर वेठा लील करो । निज पुत्र कलत्र थु प्रेम धरो द्यम देश देशातर काई दोडो ॥ नित्य पास जपों जिनश्री रही '।।१ ।। मनवछित सघला 'काज सरे । शिर उपर छत्र चामर घरे । क्र- लमल आगल चाले घोडो ॥ नित्य० ॥ २ ॥ भूत मेत पिशाच व- 'सी । सायणि ने डायणि जाय टली । छल डिंद्र न 'कोई लागे जोडो । नित्य॰ ।। ३ ॥ एकान्तर ताव सियो टाह । औषध विण जाय धण- मांहू। नवि दु.खें मायुं पर्य राहो ।। नित्य० ॥ ४ ॥ कठमाल गड गुवड'सघला, तस उटर रोग टले सवला । पीडा न करे फ़ुन गल 'फोडो।। नित्य० ॥ ५ ॥ जागतो नीर्थकर पास पह । एम जाणे सघला णारशिपुरी नगरी। तिहा उटयो जिनवर उटय करी। समय ग्रंदर कहे कर जोडो ॥ नित्य० ॥ ७ ॥</p>
+<p>इति पार्श्वनाथ उन्द्र. ३४ अथ शांतिनाथ खामिनो छन्द (प्रात-कालका)</p>
+<p>शारद माय नम् शिर्नामा । हू गुण गाउ त्रिश्चनके स्वामी । शाति ज्ञाति जपे सब कोई । ते घर शाति सदा छख होइ ॥ १ ॥ शांति जपी नें कीजे कामा, सोहि काम होवे अभिरामा । शांति जपी परदेश सिधावे। ते क़शले कंपला लेइ आवे ॥ २ ॥ गर्भ यकी मध मारि निवारी। शातिज नाम दियो हितकारी। जे नर शाति तणा गुण नावे । इतुद्ध अचिंती ते नर पावे ॥ ३ ॥ जे नग्फ़ प्रभु शांति सहाई । ते नरकं क्या आरति भाई । जे कछ बछे सोहि परे। दुःख दारिद्र मिथ्या मति चुरे ॥ ४ ॥ अलख निरनन ज्योत मकाशी । घट घट के अतर प्रभु वासी । स्तामी स्तरूप कह्युं नवि जावे । क- हेता ग्रुज मन अचरीज थावे ॥ ५ ॥ डार दिये सवही हथियारा । जीत्या मोद तणा दल सारा । नारी तजि शिवशू रग राच्यो । राज तजीयो पण साहिव साचो ॥ ६ ॥ महा वलवत कही जे देना । कुजर कुथुन एक हणेता। ऋदि सन्ही मग्रु पास लहीजे। भींसा आहारी नाम कहीजे ॥ ७ ॥ निंदक पूनकरू सम भायक । पण से- वकही हे सुरादायक । तर्जि परिग्रह हुवा जगनायक । नाम अतिथि सवे सिद्धि लायक ॥ ८ ॥ शत्रु मित्र सम चित्त गणीजे । नाम देव अरिइन्त भणी जे सकल जीग हितवन्त कहीजे। सेवक जाणी म- हापद टीजे ॥ ९ ॥ सायर जेसा होन गभीरा । द्पण एक न माहे II १० II टोक कहे जिनजी सब देखे। पण सुपने मंग्रु कवहु न देखे । गैस जिना बाबीय परीमा । सेना जीती तं जगदीशा ॥११॥ गान निना जग आण मनार । माया निना शिव हूं लय लार । लोभ तिना गुग राजि झडीजे । भिक्षु भावे तिपठो सेविजे ॥ १२ ॥ नि- ईथपणे सिरउत्र बरावे । नाम यती पण चामर हुठावे । अभयदान दाता छल फारण । आगल चक्र चले अरिदारण ॥ १३ ॥ श्री जि- नराज दयाल भणीजे । कर्म सर्वको मूल खणीजे । चडविइ सघ सीरथ यापे । लच्छी घगी देखे नवि आपे ॥ १४ ॥ विनयवंत भग- षंत कहावे । नाहि किसीकू शीस नगावें । अकचन को विरुद् धरावे । पण सोवन पद पकज ठावे ॥ १५ ॥ राग नही पण सेवक तारे द्वेप नही निग्रणा सगवारे तजि आरम निज आतम व्यावे । शिव रमगीको साथ चलावे ॥ १६ ॥ तेरी महिमा अद्भुत कहिए । तेरा गुणको पार न छहिये ॥ तूं भग्र समरथ साहेव मेरा । हूं मन मोहन सेवक तेरा ॥ १७ ॥ तूरे त्रिछोक तणो प्रतिपाल । हरे अनाथ ने तूरे दयाछ । तू शरणागत राखन धीरा ॥ तूं प्रश्च तारक छे वड वीरा ॥ १८ ॥ तुहि समो वड भागज पायो । तो मेरो काज अडयोरे स- बायो करजोडि मधु विनवुं तुमर्श् । करो कुपा जिनवरजी अमधू ॥ १९ ॥ जनम मरणना भय नित्रारो । भव सागरथी पार उतारो । श्री इत्थिणापुर मडण साहै। या श्री शाति सदा मन मोहे ॥२०॥ पद्मसागर गुरुराय पसाया । श्री गुण सागर कहे मन भाया । जे नरनारि एक चित गावे । ते मनवाडित निश्चे पावे ॥ २१ ॥</p>
+<p>इति भांतिनाथ छन्ड.</p>
+<p>३५ अथ गौनम स्वामिनो छंद. (पान कालका)</p>
+<p>त्रीर जिणेगर छेरो जिण्य । गै।तम नाम जर्भा निरादित । जो भी जे गेतिमन ध्यान । तो घर थिछ हो नवे निधान ॥ १ ॥ गीतम नामे गिरियर चडे मनवजित हियेडे सपजे । गीतम नामे नाचे रोग । गीतम नामे सर्व सभोग ॥ २ ॥ जे वैरी विरुआ वकडा । तस नामे नाचे इकडा । एत येत न विभंडे माण । ते गीतमना करुं वखाण ॥ ३ ॥ गाँतम नामे निर्मछ काय । गाँतम नामे वाचे आय । गीतम जिन शासन शणगार । गीतम नामे जय जयकार ॥४॥ शाली दाल सरहा घत गोल । मनदजित कापढे तवोल । घर सघरणी निर्मल चित्त । गैातम नामे पुत्र विनीत ॥ ५॥ गैााम उग्यो अवि- चल भाण । गातम नाम जपो जगजाण । मोटा मदिर मेरु समान । गैातम नामे सफल पिद्दाण ॥ ६ ॥ घर मयग घोडानी जोड । वारू पहचे बडित कोड । महियल माने मोटा राय । जो तुठे गैातमना पाय ॥ ७ ॥ गैतनम मणम्या पातक टले । उत्तम नरनी संगत मिळे ॥ गै।तम नामे निर्मळ ज्ञान । गै।तम नामे वाघे वान ॥ ८ ॥ पुण्यवन्त अवधारी सह । गुरु गैातमना गुण छे बहु । कहे सभय सुंदर कर जोड । गैातम तुठा सपति कोड ॥ ९ ॥</p>
+<p>इति गैातमनो छन्द.</p>
+<p>३६ अथ चितामणीनो छन्द. (प्रातःकालका)</p>
+<p>मुगुरु चिंतामणी देव सदा । मुन सकल मनोरय मुदा कमला- गर दुर न होय कदा । जपता मधु पार्श्वन नाम यदा ॥ १ ॥ जल अनल मनगज भय जावे । अरि चोर निकट पण नहि आवे । मिंह सर्प रोग न संतावे । धन्य धन्य मधु पार्श्वत्र जिन ध्यावे ॥ २ ॥ मेठ फेठ मगर जलगांदी भेंगे । पडवानल नीर अथाह गमे । प्रब- हण बैठा नर पार पमे नित्य जे प्रभु पार्श्व जिनद नमे ॥ २ ॥ दिक- राल टावानल विश्व टहे । इह वस्ती आफाज धन ग्रास ग्रहे । तुम नाम लिया उपञाति 'छडे । वन नीर सरोवर जेम यहे ॥ ४ ॥ झरतो मडलोल कपोल झरे। ज्रमरा गुजारव भर रोस भरें। करि दुष्ट भयेकर दूर करे। श्री पार्श्वनायजीके समरे॥ ५॥ छाना छल ट्रिंद्र ीिनाय छले । यज वाज सुगी ,मनमांहीं जले । ते पिशन पढे नित्प पाय तलें । जपतां प्रमु वैरी जाय टर्ले ॥ ६ ॥ धन देख नि- गाचर बहुत तके । मुज पडिर पैस कदे न सके । अति उज्ब तास आवास'अखे 1 परमेसर पारस जास पखे ॥७॥ असराल विदारण हाथ हटें।गजलोल जिहा गज कुंभ घंटै।मृगराज गहा भयभीत मिटे। रसना जगनायक जेह रटे ॥ ८ ॥ फिरतो चिहु फेर फुकार फणी। धरणिंद्र धंसे घर रीस घणी भय त्रास न व्यापे तेह भणी । धरता चित पारसनाथ घणी ॥ ९ ॥ कफ कुष्ट जलोदर रोग कुसै । गड गुनड 'देह अनेक वसे । विन भेपज व्याधि सवे विनसे । वामा सुत पावस जेय वसे ॥ १० ॥ घरणींद्र घराविप सुर ध्यायो । मसु पारस पारस कर पायो। छवि रूप अनूषम जग डायो । जननी धन नामा सुत जायो ॥ ११ ॥ करतां जिनजाप सनाप कटे । धन दारिद्र दोहग सोग मिटे हट छोड जिहा रिपु जोर हठे । पद्मावती पारस जहां मगटे ॥ १२ ॥ मनासर गाया गुप्त मढ्यो, चिंतामणि जाणे हाथ चड्यी बछि मान महात पतेजे बढ्यो, पारस स्तवन मुख जे न पढ़्यों ॥ १३ ॥ तीरय पति पारस नाथ तिलो । अणतां जस वास निवासः भलो । मन मंत्र सज्जोमठ होय मिलो । अमची मसु पारस</p>
+<p>। ॥ १४ ॥ ऌकागछ नायक लाज लीये । हित क्षेम करण ग्रुरु नाम हिये । दिन दिन गछ नायक सुख दिये । कीरत मसु पा- रस नाथ किये ॥ १५ ॥</p>
+<p>इति पार्श्वनाथ उन्द.</p>
+<p>SKSK ३७ अथ शांतिनाथ प्रभुनो छन्द ( प्रात कालका )</p>
+<p>शांतिनाथ जीरो कीजे जाप । कोड भगाना काटे पाप ।। सत- जीनेसर मोटा देव। सुरनर सारे ज्यारी सेव ॥ १ ॥ दुख दालिद्र जावे द्र । झुख सपति पामे भरपूर। ठगपासीधर जावे भाग । बलती होवे भीतल आग ॥ २ ॥ राज लोकमे महिमा घणी । संत जीनें- सर माये धणी । जो ध्यावें मञ्जजीनो यान । राजा देवे इपको मान । ३ ।। ब्रह गोचर पीडा टल जाय । दुष्मन दोपी लागे पाय । सगळो भागो मनको भ्रम । राखो समकित काटो कम ॥ ४ ॥ छनो मधूजी न्हारी अरदाश । हूं सेवक तुमपूरो आग्न । मारा मनरा चित्या फारज करो। चिंता आराति विधन हरो ॥ ५ ॥ मेटो मञ्जजी आल जजाछ । मधुजी गुजने नयन निहाल । आपरी कीरत ठामो ठाम । मभुजि सुधारो मारो कांग ॥ ६ ॥ जे नर नित मधुने रटे । मोत्वा बंधन फुला कटे। चोवां लागण दोन् झढ जाय। विना ओपध कट जावे छाय ॥ ७ ॥ मसु नामयी आंख्या निर्मल याय । धुंद पदस जाला कट जाय । कवळ्यों पील्यो झर झर पढे । ज्ञांत जिनेंसर साता करे ॥ ८ ॥ गरमी व्याघि मिटाचे रोग । सेण मित्रनो मिछे सजोग। इसदो देष न दिसे ओर्। नहि चाछे दुस्मणको जोर्।। ९ ॥ ऌटे रास बजावे नास । दुर्जन मिट होवे निज दास । शाति मभूनी महिमा घणी । कृपा करो त्रिभुवनका घणी ॥ १० ॥ अरज करूछ जोटी हाथ । तंम छानी नहि दुजी वात ।देख रया छो पोते आप । मधुजी काटो मारा पाप ॥ ११ ॥ मारा मनका चिंत्या कीजे काज । राखो प्रशुजी मारी लाज । यां समान नहि जगमे कोय । या समऱ्या छल संपत होय ॥ १२ ॥ तम जागे नहि चाले मृगीरी जोर ॥ तान तेजरो नाखो तोड । तम मरी मिटावो कर देवो संत । तुम गुगरी नहि आवे अंत ॥ १२ ॥ तमने समरे जोगि जती । तमने समरे साध सती सफट काटो राखो मान । अनिचल पटनी आपा ठांण ॥ १४ ॥संमत अठरावे चौगनने जाण । देश मालगे इगको वखाग । गाम रेजाब धेन मास। हु आयो चरणारो दास ॥ १५ ॥ ऋषि रघुनाथनी कीथो छन्द । फाटो प्रधुजी करमारा हद । हूँ जोऊलूं आपरि वाट । चिंता मारी सगली काट ॥ १६ ॥</p>
+<p>इति शातिनाथ छन्द. इति श्री सिंढान्त शिरोमणी प्रथम खण्डे छन्दाभिधं</p>
+<p>द्वितीय प्रकरणम्.</p>
+<p>महाराज श्री श्री १००८ श्री श्री रेखराजजी</p>
+<p>महाराज प्रणीत.॥</p>
+<p>( प्रकरण तीसरा-पद. )</p>
+<p>and there are ३८ ंअथ चौबीसी ( राग सायंकालकी-सांमकल्याण ) भवि तुम साज्ञ सबेरे जिनवदो।।।टेरा।। ऋषभ अजत सभव अभिनदन, सुमत पटम जिणदो</p>
+<p>।। १ ।। भवि तम० श्री सुपारस चंदा मधु ध्यावो आणी भाव अमढो ॥ २ ॥ भवि तुम० सुदुध शीतल श्रेयांस वासपुज डिपत जेम दिणटो ॥ ३ ॥ भवि तुम० विमल अनत धर्मनाथ शाति जिन वरताया आनढो ॥ ४ ॥ भनि तुम० कुथ अरह मछि मुनिछत्रतजी शिवरपणीना कतो ं॥ ५ ॥ भवि तुम० नमि नेम पार्श्व महात्रीरजी ताऱ्या जीव अनुतो ।। ६ ॥ भवि तुम० रेखराज मशु अरज कस्तहे मेटो भवदुख कदो ॥ ७ ॥ भवि तुम० माया मतवाळी निज ज्ञान अलावेरे ॥ टेर. ॥ माया॰ जांके नसामे जगतके पांणी, अंधादंध होजावेरे.</p>
+<p>। १ ।। माया॰ मांन महागिर चढके उपर, जगतको तुच्छ वतावेरे.</p>
+<p>1 २ ॥ माया॰ कर्म चपेट लगे जन उनके, तब हिरदे शुध आवेरे</p>
+<p>॥ ३ ॥ माया॰ रेखराज उनके मननांही । सोही धन्य कहावेरे</p>
+<p>। ४ ।। माया॰</p>
+<p>४० [ राग सायंकालकी-आसावरी ] कैसें कर ए बहेरे अज्ञानी</p>
+<p>।। कैसें ।। टेर ॥ आनन दीन वसे काननमें । कायर भाव रहेरे</p>
+<p>ા ગાયારા कंचन बसन तजत एक तनकी । मान पूंजी निवहेरे</p>
+<p>11 34.11 3 11 न धरे रोप पोपका हको । दोप न कोई कडेरे</p>
+<p>ા અ. ા રા तृण ब्राहीक अत्रि न मारे । अहो निस तृणही बहेरे</p>
+<p>ા ગાયા શા नयनोपम तो लहे जगदीश्वर । चर्मक्तं योगी लहेरे</p>
+<p>ા ગા વા ધા कहा अपराध मारीये इन्हूं । सो तो मथम कहेरे</p>
+<p>ા અ. ા દ્ા षक स्वाद के कारण मृरख । देवल एइ ढहेरे</p>
+<p>ા ચ. ા ગાં या बध तें लहे परम अधोगत, वेदवचन ए कहेरे श्वशि सरज अरु जवलग प्रयवी तव लगतांही रहेरे</p>
+<p>11 34. 11 9 11 रेखराज भवि हिंसक माणी । नरकके दुःख सहेरे</p>
+<p>11 34. 11 80 11</p>
+<p>४१ [ राग सायंकालकी-आसावरी ] पृथवी पति अरज हमारी । सुनहू महर विचारी ॥ पृ. ॥ टेर. ॥ दीनानाथ माणेक रक्षक, कहत हैं तुम ससारी ॥ जगत पिता होय मान गमावो, या तुम कैसी विचारी 🗓 ए. ॥ १ ॥ विन अपराध विना भये सनग्रख ! हते न मतिज्ञा तिहारी !! कहा अपराध भागतही मोपर । कैसे करह सवारीविजया टशमी नाम है याको, मगल करे नर नारी ॥</p>
+<p>119.11 मेरे पानका नास करत हो । या तुम कैसी धारी lly II सीता हरन अपराधतें रावन, रनकें लक विदारी ॥ कहा अपगध मारत हो इमर्क़ । सो कहो दोप निकारी</p>
+<p>117.11 मातही होय मानकी हरता । है शाकिन अवतारी !! सिंघ सवल तज ग्रहत निवल कू। काहेकी शक्ति विचारी ॥पृ.॥ मेरे चर्म बाजित्र वजे हे । नृप देव गृह वारी ॥ ताही गुनते राख अब मोकूं। मैं ह सरण तिहारी</p>
+<p>117.11 धुत्री इमारी पयकी दाता, पुत्र भार वहे भारी ॥ मति मारहु जगदीस दुहाई । कहत हु एह पुकारी</p>
+<p>IT IN रेखराज साहपुरामे । कहतहै वारवारी ॥ ईम निमुणीने त्यागो माणी वध। वृष आदि सकल नर नारी।।रू ।।८</p>
+<p>४२ ( राग-चलित ) सत गुरु साचे सिपाई, मैं तो ऐसे देखें हो</p>
+<p>॥ स. ॥ टेग. सबर केव्च इह है उनके । विनेय बगतर सुखदाई ॥ करुणा भाव कीये केसरीया, ध्यान टोपल हरुाई ॥ स ॥ ? समग्स अमल गालवा'पीके । दिलं हुसीपारी आई !!<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">5</a></sup><sup id="fnref:p164-2"><a class="footnote-ref" href="#fn:p164-2">6</a></sup> र्येसें भये नर गरज न सरें, छंख्यों न निज पटनूर ॥ नैन हृटय खोलीये तो, रेख देख इंज्र ॥ बंदा ॥ स. ॥ ४।</p>
+<p>४७ [ राग---मारू ] जिडं जागो जिडं थाग नाथनी जिड जागो जिडं थांरा हा ॥ कामी कोधी अति अवरात्री लोमी अवगुन गारां हा</p>
+<p>गना गाशा था विन दुजो टाय न आवे व्यान सडा उर आरां हा || कर पिल है निजना र कुवाकर, निस दिन बाट निहारां हा।।ना.।।२॥ ऊडत चेटन जागत मोवत, निमाय न भ्यान पिसारा हा, एक आम विसवास नावटा, दुनी दिस न चिंतारां हा ।।ना.।।२॥ तन मन मान कियो निङरागल, केपल नाम उचारा हां; रत्यियो लाज सरन आयेकी, खाना जादा तिहारां हां व्यसरन सरन चरन भव भंजन, पारम्वार संभारां हां; जनम जनम आगे अरू अवही, नही कद्वा तें न्यारा हां ॥ना.॥४॥ कोऊ सिर जैपाले कोऊ इन है, येां उरमान विचारां हा, चारक ब्रह्म विना कुण तारे, नाथही नाथ पुकारा हां ॥ ना. ॥ ६ ॥ चात्रकर्ण्य लिवनाथ जपें उर, विरह अगननननें जारां हा; सीचत नाम सुधारसतापर, सास उसास उतारा हा ॥ ना. ॥ ७ ॥ करहो कुपा जान जिन अपनो नखन कीसीके सारां हां; दास मान पट पकज सेवे, में लग्या राजके लारां हां॥ ना. ॥ ८ ॥</p>
+<p>१८८ [ राग--आसारी ] साधो अपना रूप जब टेखा, करता कोन फुनि करनी केसी कोन मागे गोलेखा</p>
+<p><em>Scan pages 134–165 of the <a href="https://archive.org/details/in.ernet.dli.2015.546365">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p138-1">
+<p>३ ॥ हयवर पाखरीया, रथ जोतरीया, गूघरना घमकार, सोवन चितरीया, नेजा धरिया, परवरीया असवार, गज वैटा चाले. रिप्र- मन साले माले लक्ष्मीनो सार, एइ री रिद्धी पामे मसुने नामे सफ- छ करें अवतार ॥ ४ ॥</p>
+<p>॥ दोहा ॥</p>
+<p>अवतार सार ससार माहि, तेह जननो जाणिए, धन कमाई&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>अथ पार्श्वनाथ स्वामीनो छंद (प्रात'कालक)</p>
+<p>नरेंड फर्गींद मुरेंद्र अधीशं । सतेंद्र सपूज्य भजेनायशीस मुनींद्र गर्णीड नमे जोर हाथ । नमो देव देव सदा पार्श्वनायं ॥ १ ॥गर्नेद्रं म्मेंद्र प्रधो तू छुडावे । महा आगतेंनागते तूवचार्वे । महारोगते वंध- ते तू सुलावे । महारण ते जुहते तूं जीतावे ॥ २ ॥ दुःखी दुःख हरता छरवी छरव करता। सबै सेवकोने सदानद भरता । हरे जहा राक्षम भृत पिशाचं । त्रित्रन डाकनीके भय अवाच ॥ ३ ॥ दरिद्रन- कुं द्रव्यके दान दीन्हे । अधुत्रनकु ते मछे पुत्र कीने । ग्रहा सर्व सेनी निमाखे विधाता । सबै संपदा सर्वकूं टेह टाता ॥ ४ ॥ महा चोरको बजको भय निवारे । महा पवनके पुजसे तू उवारे । महा&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>अथ छन्द मुजंग प्रयात. (प्रात कालका)</p>
+<p>सेवो पास सखेश्वरो मन सुद्धे । नमो नाथ निश्चे करी एक युद्धे ॥ देवी देवला अन्यने सुनमों जो । अहो भव्य लोको भुला स भमो छो ॥ १ ॥ त्रिं लोकके नाथने सू तजो छो । पड्या पासमें भूतहाने सू भजो छो ॥ सुरधेतु छडी अन्याने अजो छो । महापंथ मुकीं कुपये चलो छो ॥ २ ॥ तजे कोण चिंतामणी काच माटे । ग्रहे कोण रासभने इस्ती साटे ॥ सुरद्रम ऊपाडीने केांण आक वावे । महा मुंह सो आकडा अब चावे ॥ ३ ॥ किहां काकरी ने किंहा मेरु अग । किहा केसरीनें किहां ते कुरग ॥ किहा विश्वनाथ नें किहां अ- न्य देवा । करो एक चित्ते मभू पास सेवा ॥ ४ ॥ भजो देव मभा- वती माणनाय । सह जीवनें जे करे विश्वनाथ ।। महा तत्व जाणीं सदा देव ध्यांचे । तेहेना दुःख दारिद्र दूरे गमावे ॥ ५ ॥ पामी मानुप् जन्म ष्टया वयू गमो छो। कुसीलें करीं देहिनें सूं रुमो छों।। नही मुक्त वास विना चीतरागं । भजो भगवन्त तजो दुछ रागे ॥ ६ ॥ उदै रत्न भाख्या सदा हेत आंणी । टया भाव कीजे प्रभु टास जाणी ॥ मारे आज मोतीनका मेह बुठा। प्रभू पास सर्छेश्वरा आप तूठा ॥७॥</p>
+<p>इति भुजंग प्रयात छन्द.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-2">
+<p>अथ पार्श्वनाथ स्वामी छन्द. (प्रांत कालका)</p>
+<p>सिति मडल मुकुट अर्भकनिकट विश्वापगट चारु भट, नव रेण&#160;<a class="footnote-backref" href="#fnref:p148-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>क्षमा खद्ग क्रियाकी कटारी ।सील सेंल सुखनाई&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-2">
+<p>स. 11 २ चाग्त्रि चक्र बनुप बीग्ज को, वान विवेक दिखाई ॥ संजम शक्ति शक्ति रुप है, मुद्रर मून्य दिखाई गाख त्याग गडावर करमें । तिग्रस निश्च सुदाई ॥ गम गोफग, अमन्गुनके गोली । देत हे रिपुक्र उडाई ॥ स ॥ ४।&#160;<a class="footnote-backref" href="#fnref:p164-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. प्रकरण पहिला-अतलक स्तेत्र">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. प्रकरण पहिला-अतलक स्तेत्र
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. मकरण तिसरा-पद">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. मकरण तिसरा-पद
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

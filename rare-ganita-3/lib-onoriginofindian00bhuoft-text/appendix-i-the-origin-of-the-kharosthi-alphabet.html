@@ -1,0 +1,568 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-onoriginofindian00bhuoft-text/appendix-i-the-origin-of-the-kharosthi-alphabet.html">
+<link rel="prev" href="iv-the-derivation-of-the-brahmi.html">
+<link rel="next" href="appendix-ii-the-origin-of-the-ancient-brahma-numerals.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Appendix I. The Origin of the Kharosthī Alphabet. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-i-the-origin-of-the-kharosthi-alphabet_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Appendix I. The Origin of the Kharosthī Alphabet.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">On the Origin of the Indian Brahma Alphabet (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-origin-of-the-indian-brahma-alphabet.html" class="md-nav__link">
+<span class="md-ellipsis">
+ON THE ORIGIN OF THE INDIAN BRAHMA ALPHABET.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface to the Second Edition.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-the-antiquity-of-the-brahmi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III. The Antiquity of the Brähmī.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-the-derivation-of-the-brahmi.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV. The Derivation of the Brähmī.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Appendix I. The Origin of the Kharosthī Alphabet.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-i-the-origin-of-the-kharosthi-alphabet.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Appendix I. The Origin of the Kharosthī Alphabet.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-i-the-origin-of-the-kharosthi-alphabet_1" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix I. The Origin of the Kharosthī Alphabet.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii-the-origin-of-the-ancient-brahma-numerals.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix II. The Origin of the ancient Brahma Numerals.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+Addenda.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-i-the-origin-of-the-kharosthi-alphabet_1" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix I. The Origin of the Kharosthī Alphabet.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-i-the-origin-of-the-kharosthi-alphabet">Appendix I. The Origin of the Kharosthī Alphabet.<a class="headerlink" href="#appendix-i-the-origin-of-the-kharosthi-alphabet" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-i-the-origin-of-the-kharosthi-alphabet_1">Appendix I. The Origin of the Kharosthī Alphabet.<a class="headerlink" href="#appendix-i-the-origin-of-the-kharosthi-alphabet_1" title="Permanent link">&para;</a></h2>
+<p>easier to explain than the derivation of the Brāhmī and though the general lines for the enquiry have already been settled by others, yet a somewhat fuller review of the whole question, than the narrow compass of my Grundriss der indischen Palaeographie permits, will perhaps not be superfluous. The very considerable progress, which has been achieved, is chiefly due to the discussions of the Kharosthi by Mr. E. Thomas in his edition of Prinsep's Essays, vol. II, p. 147 ff., by Dr. Isaac Taylor in The Alphabet, vol. II, p. 256ff., and by Sir A. Cunningham, who has also settled the value of many of its signs, in his book on The Coins of Ancient India, p. 31ff.</p>
+<p>Sir A. Cunningham's remarks refer to the first point which requires consideration in all questions of this kind, viz. the true character of the script, the origin of which is to be determined. He has emphatically recalled to the memory of the palaeographists that the Kharosthi is an Indian alphabet, and by an ingenious utilisation of his finds of ancient coins in the ruins of Taxila he has shown that the Kharosthi held always, during the whole period for which epigraphic evidence is available, only a secondary position by the side of the Brāhma alphabet even in Northwestern India. It is rather curious that the reminder regarding the essentially Indian character of the alphabet should have been necessary, as even a superficial<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">1</a></sup> eonsidera- [45] tion of its letters teaches that lesson. Its full system of palatals and linguals cannot be designed for any other language than Sanskrit or an ancient Prakrit, the only forms of speech which possess five sounds of each of the two classes mentioned. If this has been sometimes forgotten and even Baetria has been considered as the cradle of the Kharosthi. the cause is no doubt the loose way in which it used to be called the "Baetrian, Baetro-Pali or Indo-Bactrian" alphabet, which appellations are due to its occurrence on the coins of Greek kings, who, originally ruling over Bactria, conquered portions of Northwestern India. Sir A. Cunningham very properly points out, op. cit., p. 35, that not a single Kharosthi inscription has been found north of the Hindu Kush and that in Bactria a different alphabet seems to have been used. He further proposes to substitute for "Indo-Baetrian" the Indian term "Gandharian", which would have been suitable in every way, if in the mean time the old Indian name had not been found. The districts, in which the largest number of Kharosthi inscriptions have been found, are situated roughly speaking between 69°-73°, 30' E. L. and 33°-35° N. L., while single inscriptions have turned up southwest near Multan, south at Mathurā and east at Kangra, and single letters or single words even at Bharahut, in Ujjain and in Maisur. This tract, to which the Kharosthi inscriptions of the third century B. C. are exclusively confined, corresponds to the Gandhara country of ancient India, the chief towns of which were Puşkalāvatī- Hashtnagar to the west of the Indus and Taxila or Shah Deri to the east of the river. And it is here, of course, that the Kharosthi alphabet must have originated.</p>
+<p>In addition, Sir A. Cunningham has shown that the Kharosthi held always a secondary position and was used even in the earliest times side by side with the Brāhmī. This is proved by the evidence of his coins from Taxila, several of which bear only Brāhma inscriptions or Kharosthī and Brāhma inscriptions, with letters of the type of Asoka's Ediets. The analysis of the legends, which I have given ante p. 48f., shows that those of four types have been issued by traders' guilds and that one is probably a tribal [46] coin, belonging to a sub-division of the Asvakas or Assakenoi, who occupied portions of the western bank of the Indus at the time of Alexander's invasion. This result considerably strengthens Sir A. Cunningham's position, as it indicates a popular use of the Brāhma alphabet in the very home of the Kharosthī.</p>
+<p>The next step which is required, is to find the class of alphabets, to which the prototypes of the Kharosthi belonged. This problem is settled, as Mr. Thomas has first pointed out, by the close resemblance of the signs for na, ba, va and ra to, or identity with, the Nun, Beth, Waw and Resh of the transitional Aramaic alphabet, and requires no further discussion.</p>
+<p>Then comes the question, how the Hindus of Northwestern India can have become acquainted with the Aramaic characters and which circumstances may have induced them to utilise these signs for the formation of a new alphabet. Dr. Taylor, The Alphabet, vol. II, p. 261f., answers this by the suggestion that the Akhaemenian conquest of Northwestern India, which occurred not very long before B. C. 500 and led to a prolonged occupation, probably carried the Aramaic or, as he calls it, the Iranian. Persian or Bactrian, alphabet into the Panjab and caused its naturalisation in that province. Though it seems to me, just as to Sir A. Cunningham, impossible to accept Dr. Taylor's reasoning in all its details, I believe with Sir A. Cunningham that he has found the true solution of this part of the problem. For even if the doubtful and often disputed1 conquest of western Gandhāra by Cyrus about B. C. 530 and the equally doubtful and disputed continuance of its occupation during the reign of Cambyses were historical, the introduction of the Aramaean letters into the Indian province could only date from the reign of Darius. According to all accounts Darius first organised the administration of the Akhaemenian empire and first sent Satraps with their staff of subordinate officials into the provinces. It is obvious that only such an administrative organisation could cause the spread of the official alphabet in the remoter portions of the empire.</p>
+<p>One argument in his favour is the occurrence of the Old Persian word dipi "writing, edict" in the Northwestern versions<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">2</a></sup> of the Edicts and of its derivatives dipati "he writes" and dipapati "he causes to write", which are not found in any other Indian language. Dipi is undoubtedly as Dr. Taylor himself has stated an Old Persian loanword, and all the three words mentioned point to a Persian influence, dating from the Akhaemenian period. And the Sanskrit and Pali lipi or libi "writing, written document", which does not occur in the Vedie and Epie literature, nor in the ancient works of the Buddhist Canon of Cevlon, but appears first in Sūtras of Pānini, a native of Gandhāra (traditional date circiter 350 B. C.), furnishes the same [47] indication, since in all probability, as Dr. Burnell conjectured, it is a corruption of dipi, favoured by a fancied connexion with the verb lip, limpati "he smears" (see above, 21f.). Equally valuable is a second point, the fact that the territory of the Kharosthi corresponds very closely with the extent of the portion of India, presumably held by the Persians. Dr. Taylor and Sir A. Cunningham very justly lay stress on the statement of Herodotus (III, 94, 96) who asserts that the Persian satrapy of India paid a tribute of 360 talents of gold dust. They naturally infer that the Indian possessions of the Akhaemenians must have been of considerable extent, as well as that they must have included the greater portion of the Panjab.</p>
+<p>But there remain still two gaps which must needs be filled up. The Akhaemenian theory requires it to be shown that the ancient Persians actually used the Aramaic letters and that peculiar circumstances existed which compelled the Hindus to use these letters. The second point is at present particularly important, because the literary evidence regarding the use of writing in India1 (with which the epigraphic evidence fully agrees) proves that the Hindus were by no means unlettered in the fifth and sixth centuries B. C., but possessed and extensively used an alphabet, which probably was a form of the Brāhmī lipi. As long as it was possible to maintain that the Hindus became acquainted with the art of writing not earlier than 400 B. C., it was, of course, easy to understand, that the use of the Aramaic letters by the eonquerors of Northwestern India should have acted as a natural incentive for their Hindu<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">3</a></sup> subjects to form out of these characters an alphabet suited for their own language. But the ease becomes different, if it must be admitted that the Hindus possessed already a script of their own before the Persian eonquest. With this admission it becomes neceessary to show that there were special eireumstances which forced them to use the alphabet of their conquerors.</p>
+<p>Both the points just discussed are explained, it seems to me, by certain discoveries, made of late years in Semitic palaeography. M. Clermont-Ganneau's important articles in the Revue archéologique [48] of 1878 and 1879 have shown that the Aramaie language and writing, which already in the times of the Assyrian empire occur in contracts and on the official standard weights, were frequently employed for official eorrespondence, accounts and other official purposes during the rule of the Akhaemenian kings in many different provinces of their empire. Egypt has furnished Aramaie inscriptions on stones and potsherds as well as Aramaic Papyri, addressed to Persian governors; in western Asia and in Arabia both inscriptions and numerous Satrap coins with Aramaie legends have been found, and even Persia has yielded an Aramaie inscription (of which unfortunately no trustworthy faesimile exists) at Senq- Qaleh, midway between Tabriz and Teheran.1 And, I may add, there is also a scrap of literary evidence to the same effect. A statement in the Book of Ezra IV. 7, points to the eonelusion that the Aramaie language and writing was well-known in the Imperial chancellerie at Susa. For it is said that a letter, addressed by the Samaritans to Artaxerxes, "was written", as the Revised Version of the Bible has it, "in the Syrian (character) and in the Syrian tongue". The Samaritans would hardly have adopted the "Arāmīt" in addressing their liege lord, if it had not been commonly used in official correspondence, sent out from, or into, the Imperial Secretariat.2<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">4</a></sup><sup id="fnref:p114-2"><a class="footnote-ref" href="#fn:p114-2">5</a></sup> The custom itself, no doubt, has to be explained by a strong infusion of Aramacans, or of men trained in the learning of the Aramacans, in the lower grades of the Persian Civil Service, among the scribes, accountants, treasurers and mint-masters, and this is no more than might be expected, when a race like the Persian suddenly comes into the possession of a very large empire and becomes the heir of an older civilisation.</p>
+<p>Under these circumstances it appears natural to assume that the Persian Satraps carried with them also into India their staff of [49] subordinates, who were accustomed to the use of the Aramaean letters and language. And this would fully explain, how the Hindus of the Indo-Persian provinces were driven to utilise the characters, commonly employed by the scribes and accountants of their conquerors, though they already possessed a script of their own. The Kharosthi alphabet would appear to be the result of the intercourse between the offices of the Satraps and of the native authorities, the Indian chiefs and the heads of towns and villages, whom, as the accounts of the state of the Panjab at the time of Alexander's invasion show, the Persians left in possession in consideration of the payment of their tribute. The Hindus probably used at first the pure Aramaic characters, just as in much later times they adopted the Arabic writing for a number of their dialects, and they introduced in the course of time the modifications, observable in the Kharosthi alphabet, for which process the additions to the Arabie alphabet, employed for writing Hindi, furnish an analogy, perhaps not perfect but nevertheless worthy of notice</p>
+<p>In support of these conjectural combinations three further points may be adduced. First, the Kharosthi alphabet is not a Pandit's, but a clerk's, alphabet. This appears to me evident from the cursive appearance of the signs, which has been frequently noticed by others, from its (according to Indian views) imperfect vowel-system, which includes no long vowels, from the employment of the Anusvāra for the notation of all nasals before consonants and from the almost constant substitution of single consonants for double ones. The expression of all long vowels by separate signs, which occurs in no other ancient alphabet but the Brāhmī lipi, was no doubt natural and de- Bühler, Indian Studies, 111. sirable for the phoneticists or grammarians, who developed that alphabet.1 But it is a uscless encumbrance for mcn of business, whose aim is rather the expeditious despatch of work than philological or phonetic accuracy. Hence, even the Indian clerks and men of business using the Brāhmī, have never paid much attention to their correct use, though they were in- [50] structed by Brahmans in the principles of their peculiar alphabet.2 If, therefore, these signs, which have only a value for schoolmen, do not occur in the Kharosthi, the natural inference is that this alphabet was framed by persons who paid regard only to the requirements of ordinary life. The other two peculiarities mentioned, the substitution of the Anusvāra for all nasals, standing before consonants, and the substitution of ka for kka, of ta for tta and so forth and of kha for kkha, of dha for ddha and so forth, are clearly the devices of clerks, who wished to get quickly through their work. If thus the Kharosthī appears to be an alphabet, framed with particular regard to the wants of clerks, that agrees with and confirms the assumption, put forward above, according to which it arose out of the official intercourse between the scribes of the Satraps and those of the native chiefs or other authorities.</p>
+<p>More important, however, is the second point, which is intimately connected with the details of the derivation of the Kharosthī. The originals of the Kharosthī letters are, it seems to me, to be found in the Aramaic inscriptions, incised during the rule of the earlier Akhaemenian kings. The whole ductus of the Kharosthi with its long verticals or slanting downstrokes is that of the Saggārah inscription of 482 B. C. and the probably contemporaneous larger Teima inscription, which Professor Euting assigns to circiter 500 B. C. It is also in these inscriptions that most of the forms occur, which apparently have served as models for the corresponding letters of the Kharosthī. Onc or perhaps two seem to rest on forms found in the somewhat later Lesser Teima, Scrapeum and Stele Vaticana inscriptions, while three are connected with older letters on the Assyrian Weights and the Scals and Gems from Babylon.<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">6</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">7</a></sup></p>
+<p>The accompanying Comparative Table, Plate II,1 illustrates the details of the derivation, as I understand it. Cols. I and H have been reproduced by photozineography from Professor Euting's Tabula Scripturae [51] Aramaicae, Argentorati 1892, and give the twenty Aramaic signs, which, as I believe, have been utilised by the Hindus, Theth and Ain being rejected by them.2 In Col. I the fat signs belong to the Teima inscription (Euting, Col. 9) with the exception of No 1, I, b and No 9, I, b-c, which come from the Stele Vaticana (Euting, Col. 12). The thin signs have been taken from the Saggarah inscription (Euting, Col. 11) with the exception of No 4, I, a; No 9, I, a; No 10, I, b and No 20, I, a, which are from the Assyrian Weights and the Babylonian Seals and Gems (Euting, Cols. 6, 8), as well as of No 17, I, a-b, which are from the Serapeum inscription (Euting, Col. 12), and of No 10, I, a, which Professor Euting has kindly added on once more looking over the Babylonian Aramaie inscriptions.3</p>
+<p>The signs of Col. II have all been taken from Professor Euting's Cols. 14-17, and represent the chief types on the Aramaic Papyri, which M. J. Halévy4 and others believe to be the prototypes of the Kharosthi. They have been given in my Table chiefly in order to show that they are not suited for the derivation. Col. III gives the oldest forms of the borrowed Kharosthi letters according to Tafel I of my Grundriss der Indischen Paläographie, and Col. IV with the signs, which I consider to be derivatives invented by the Hindus, comes from the same source.<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">8</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">9</a></sup><sup id="fnref:p117-3"><a class="footnote-ref" href="#fn:p117-3">10</a></sup><sup id="fnref:p117-4"><a class="footnote-ref" href="#fn:p117-4">11</a></sup></p>
+<p>Before I proceed to give my remarks on the details of the derivation, I will restate the general principles which have to be kept in mind for this and all other similar researches.</p>
+<p>[52] (1) The oldest actually occurring signs of the alphabet to be derived (in this case the Kharosthi) have to be compared with the supposed prototypes (in this case actually occurring Aramaic signs) of the same period (in this case of ca. 500-400</p>
+<p>(2) Only such irregular equations of signs are admissible as can be supported by analogies from other cases, where nations are known to have borrowed foreign alphabets. Thus it is not permissible to identify the Kharosthī sign for ja with the Aramaic qa on account of a rather remote resemblance between what the modern researches have shown to be a secondary form of the Kharosthī palatal media and the guttural media of the Aramacans.</p>
+<p>(3) The comparison must show that there are fixed principles of derivation.</p>
+<p>The latter are given chiefly by the unmistakable tendencies underlying the formation of the Kharosthi signs,</p>
+<p>(1) A very decided predilection for forms, consisting of long vertical or slanting lines with appendages added do the upper portion,</p>
+<p>(2) An antipathy against such with appendages at the foot of the verticals, which in no case allows a letter to consist of a vertical with an appendage at the foot alone;</p>
+<p>(3) An aversion against heads of letters, consisting of more than two lines rising upwards, as well as against top lines encumbered with transverse or pendant strokes.</p>
+<p>These tendencies required two Aramaic letters, Lamed, (No 11, I and III) and Shin (No 19, I and III) to be turned topsy-turvy, and caused in the Shin the development of a long vertical out of the short central stroke, as well as mutilations of some other signs. And it would seem that the aversion against appendages at the foot is probably due to the desire to keep the lower ends of the matrkas free for the addition of the medial u, the Anusvāra and the ra-strokes which are ordinarily added here, while the top lines were kept free from transverse or pendant lines on account of the signs for medial i, e and o. Some other changes, such as turnings from the right to the left, have been made in order to avoid collisions with other signs, while again other modifi- [53] cations are purely cursive or due to considerations of convenience in writing.</p>
+<p>As regards the details, I have to offer the following remarks regarding the Borrowed Signs.</p>
+<p>No 1. The identity of A with Aleph is evident enough (Thomas, Taylor, Halévy). The long stretched shape of the Kharosthi letter, which leans to the right, makes it in my opinion more probable that it is a simplification of a sign like that from the Saggarah inscription in Col. I. a. than that it should be connected with the diminutive letters in Col. I, b and in Col. II, which are inclined the other way.</p>
+<p>No 2. Ba is, of course, a slightly modified form of the Beth in Col. I, a-b (Thomas, Taylor and Halévy). The upward bulge next to the vertical has been introduced in order to make the letter with one stroke of the pen, and the bent line at the foot is represented by a prolongation of the vertical in accordance with the principle stated above. The Beth of the Papyri (when eursive forms are used as in Col. II, b-c and in Professor Euting's Col. 15 b-c, 16 b-d) is more advanced than the Kharosthi ba.</p>
+<p>No 3. The identity of ga (Col. III) with Gimel (Cols. I and II) has been recognised by Dr. Taylor alone. The loop on the right has been caused by the desire to make the letter with one stroke of the pen. It may be pointed out as an analogy that in the late Kharosthi of the first and second centuries A. D. cursive loops are common in ligatures with ra and ya and that there is a looped ja, exactly resembling a ga, on the Bimāran vase in the word Mumjavata. The Aramaic prototype may possibly have been set up straighter than the forms given in Cols. I and II, and it may be noted that such forms occur already on the Mesa stone and in other old inscriptions, see Enting, Cols. 1 and 3.</p>
+<p>No 4. Da (Col. III) comes, as has been asserted by all my predecessors, from a Daleth like that in Col. I, a, which is found, as Professor Enting informs me, already on an Assyrian Weight of circiter 600 B. C. The cursive simplification of this letter was therefore ancient in Mesopotamia. It re-occurs in the Papyri, with a slight [54] modification, compare especially Euting, Col. 14b. The hook at the foot of the da, (Col. III, b), which occurs twice in the Asoka Edicts and survives in the later inscriptions, seems to have been added in order to distinguish the letter from na (No 13, III, a).</p>
+<p>No 5. The identity of ha (Col. III) with He has not been recognised hitherto. But it seems to me derived from a round He, like the Teima form in Col. I, a, with the transposition of the central vertical to the lower right end of the curve, which is particularly clear in the letter, given in Col. III, b, a not uncommon form in the Asoka Edicts. A similar transposition of an inconvenient pendant, due to the consideration for the medial i, e and o, will be noticed below under No 17. The He of the Papyri, though not rarely round at the top, shows nearly always a continuation of the central bar on the outside of the topline, and hence is less suitable for comparison.</p>
+<p>No 6. Va has preserved, as all previous writers have acknowledged, exactly the form of the Waw in the Teima inscription, which re-occurs on various later documents as the Ostraka from Elephantine and the Cilician Satrap coins, and which is foreshadowed by the letter of the ancient Assyrian Weights in Euting's Tabula Col. 6. The Papyri again offer a more advanced round form, which is common in the Kharosthī inscriptions, incised during the first and second centuries of our cra.</p>
+<p>No 7. Dr. Taylor alone derives ja (Col. III, a-b) from Zain, apparently relying on the similar Pehlevi letter. The form in Col. III, a, which is found repeatedly1 in the Mansehra version and survives in the legends of the Indo-Grecian and Saka coins, is, however, without doubt the oldest, and derived from a Zain, like those of the Teima inscription (Col. I, a-b) in which the upper bar has been turned into a bent stroke with a hook rising upwards at the left end. In the second ja (Col. III, b) the lower bar has been dropped in order to keep the foot of the sign free. The Pehlevi letter probably is an analogous development. The Zain of the Papyri (Col. II) is<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">12</a></sup> again [55] much more advanced and unfit to be considered the original of the Kharosthi sign.</p>
+<p>No 8. With respect to the representative of the Cheth I differ from all my predecessors. The Aramaic letter, such as it is found in the Saggārah inscription (Col. I, a-c), in Teima and various other documents1 is exactly the same as the KharosthI palatal sibilant sa. The pronunciation of the Indian sa comes very close to the German ch in ich, lich etc.,2 and hence the utilisation of the otherwise redundant Cheth for the expression of sa appears to me perfectly regular and normal.</p>
+<p>No 9. The derivation of ya (Col. III) from the Aramaic Yod has been generally assumed, and it has been noticed that the Kharosthi sign is identical with the late Palmyrenian, and Pehlevi forms (Euting, Cols. 21-25, 30-32, 35-39, 58), which of course are independent analogous developments, as well as that it resembles the Yod of the Papyri (Col. II, c and Euting, Cols. 14-17), where however the centre of the letter is mostly filled in with ink. Still closer comes the first sign (Col. II, b) from the Stele Vaticana, and it may be that a form like the latter is the real prototype. But I think the possibility is not precluded, that the Kharosthi ya may be an Indian modification of a form like the more ancient Assyrian Aramaic sign in Col. I, a, which differs only by the retention of the second bar at the right lower end. The rejection of this bar was necessary in accordance with the principles of the Kharosthi, stated above, and may therefore be put down as an Iudian modification. The height of the Kharosthi ya seems to indicate that its prototype had not yet been reduced to the diminutive size, which it usually has in the Papyri, but which is not yet observable in the otherwise differing letters of the Teima and Saqqarah inscriptions.</p>
+<p>No 10. The connexion of ka (Col. III) with the Aramaic Kaph is asserted by M. J. Halévy, but he compares the sign of the Papyri [56] (Col. II), which is very dissimilar. I think,<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">13</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">14</a></sup> of the Babylonian Kaph in Col. I, b, which was turned round in order to avoid a collision with la and further received the little bar at the top for the sake of clearer distinction from pa. The sign in Col. I, a, which likewise comes from Babylon, has been added in order to show the development of that in Col. I, b, from the oldest form.</p>
+<p>No 11. Lamed, consisting of a vertical with an appendage at the foot had, as stated above, to be turned topsy-turvy in order to yield the Kharosthi la, with which Dr. Taylor and M. Halévy have identified it. Moreover, the curve which then stood at the top was converted into a broken line1 and attached a little below the top of the vertical, in order to avoid a collision with A. The signs of the Papyri (Col. II) are mostly far advanced and cursive, so that they can not be considered the prototypes of the Kharosthi la.</p>
+<p>No 12. The Kharosthi ma (Col. III, a-c) is, as has been generally recognised, not much more than the head of the Aramaje Mem in Col. I. The first two forms, which are common in Asoka's Edicts and the second of which occurs also on the Indo-Greeian coins, still show remnants of the side-stroke and of the central vertical or slanting stroke. But they have been placed on the left instead of on the right. The mutilation of the letter is no doubt due, as has been suggested by others, to the introduction of the vowel signs, which would have given awkward forms, and the fact of the mutilation is indicated by its size, as it is always much smaller than the other Kharosthī signs. The curved head appears in the Saqqārth Mem, which I have chosen for comparison, as well as on Babylonian Seals and Gems (Euting, Col. 8, e) and in the Carpentras inscription (Euting, Col. 13, c), and the later forms from Palmyra prove that it must have been common. The Mem of the Papyri are again much more cursive and unsuited for comparison.</p>
+<p>[57] No 13. Regarding na (Col. III, a), which is clearly the Nun of the Saggārah (Col. I, a-b) Teima, Assyrian and Babylonian inscriptions, it need be only pointed out that the<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">15</a></sup> forms of the Papyri are also in this ease further advanced than those of the Kharosthi. The na, given in Col. III, b, is a peculiar Indian development, rather rare in the Asoka Edicts.</p>
+<p>No 14. The identity of sa with the Aramaic Samech (Col. I) has hitherto not been recognised. Nevertheless the not uncommon form of sa with the polygonal or angular head, given in Col. III, permits us to assert that also in this case the Gandharians used for the notation of their dental sibilant the sign which one would expect to be employed for the purpose. The top stroke and the upper portion of the right side of the Kharosthi sa correspond very closely to the upper hook of the Samech of Teima, being only made a little broader. The little slanting bar in the centre of the Samech may be identified with the downward stroke, attached to the left of the top line of sa, and the lower left side of sa appears to be the corresponding portion of the Samech, turned round towards the left in order to effect a connexion with the downward stroke. These remarks will become most easily intelligible, if the component parts of the two letters are separated. Then we have for Samech 7 and for sa 7. The forms, in which the right portion of the head of sa is rounded, are of course cursive. The Teima form of the Samech with the little horn at the left end of the top stroke is unique in the older inscriptions. But the Palmyrenian letters (Enting, Cols. 24-29, 32-33, 37, 39-40), though otherwise considerably modified, prove that the Samech with an upward twist must have been common. Finally, the corresponding Nabataean characters (Euting, Cols. 46-47), are almost exactly the same as the Kharosthi sa and show that the changes, assumed above, are easy and have actually been made again in much later times. The signs of the Papyri are again far advanced and unsuited for comparison.</p>
+<p>No 15. The identity of pa with Phe is plain enough (Thomas, Taylor, Halévy). The Semitic letter (Col. I) has been turned round [58] in order to avoid the resemblance to A. The form with a hook, attached to the right top of the vertical (Col. III, a) occurs still a few times in the Mansehra version of the Ediets. Usually the hook or curve is placed lower, as in Col. III, b, and it may be noted that in the Manschra pa it is attached nearly always very high up, in the Shāhbāzgarhī letter not rarely lower.</p>
+<p>No 16. On phonetic grounds it may, of course, be expected that Tsade should have been used for the Indian ca. But the recognition of the real Kharosthi representative has been impeded by the circumstance that the earlier tables of the alphabet neglect to give the form of ca, which comes elosest to the Semitic letter, viz. that with the angular head (Col. III). The tables give only the ca with the semicircular top, though the other form is by no means rare in the Edicts and is used also in the cha (Col. IV) of the same documents and even survives in the late Kharosthi inscriptions of the first and second centuries of our era. If the angular ca is chosen for comparison, it is not difficult to explain how the Kharosthī sign was developed. The Hindus made the top of the Tsade (Col. I, a-b) by itself, separating it from the remainder of the vertical, and omitted in accordance with the principles of their writing, which do not admit more than two strokes at the tops of letters (see above p. 52) the small hook on the right of the angle. Next, they placed the lower part of the vertical under the point of the angle and in doing so added a small flourish to the top of this line, which in course of time became an important element of their sign. The Tsades of the Papyri (Col. II) come very close to the Kharosthi ca and the second even shows the small projection on the left, just below the top. Nevertheless they are only independent analogous developments. For in both, the long line on the left has been made continuous with one stroke of the pen and the hook or curve on the right has been added afterwards. Moreover, in the sign of Col. II, b, it is very plain that the small projection on the left of the main line, which makes the letter so very like the Kharosthi ca, has been caused by a careless continuation of the right hand hook across the vertical.</p>
+<p>[59] No 17. The utilisation of the ancient Qoph for the expression of kha in the Brāhma alphabet suggests the conjecture that the curious Kharosthī sign for kha may be derived from the corresponding Aramaic character. And in the Scrapeum inscription the Qoph (Col. I) has a form which comes very close to the Kharosthi kha. Only the upward stroke on the left is shorter and there is still a small remnant of the original central line of the ancient North-Semitic character. The smaller Teima inscription1 (Euting, Col. 10) has a Qoph, in which the central pendant has been attached to the lower end of the curve (compare above the case of the Kharosthi ha). These two forms, it seems to me, furnish sufficient grounds, for the assumption, that in the earlier Aramaic writing the component parts of the looped Qoph (Col. II, c) were disconnected and arranged in a manner, which might lead to the still simpler Kharosthi sign, where the central pendant seems to have been added to the upstroke on the left in order to gain room for the vowel-signs. To this conclusion points also the first corresponding sign of the Saqqārah inscription (Euting, Col. 11, a) though the top has been less fully developed and the ancient central pendant has been preserved much better.2</p>
+<p>No 18, Ra (Col. III) has been recognised as the representative of Resh by all previous writers. But it deserves to be noted that the sign, which comes nearest to the Kharosthi letter is the character from Sagqārah, given in Col. I, b.3 The Papyri offer mostly more advanced forms with top lines sloping downwards towards the right.</p>
+<p>No 19. Regarding Shin (Col. I) and its Kharosthi counterpart, the sign for the lingual sibilant sa (Col. III), see above p. 100. I may add that round forms of Shin appear already on the Babylonian Seals and Gems (Euting, Col. S).</p>
+<p>No 20. The oldest representatives of the Semitic Taw appear in the dental tha (Col. IV, a), which consists of the old Assyrian [60] Aramaic Taw (Col. I, a) of the 8th century B. C.,4 or of a slight modification of the very similar Sagqārah letter (Col. I, b) (turned round from the right to the left) plus the bar of aspiration on the right, about which more will be said below, and in the lingual ta (Col. IV, b-c), where the second stroke on the right in b and on the left in c denotes the organic difference or, as the Hindus would say, the differ-<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">16</a></sup><sup id="fnref:p125-2"><a class="footnote-ref" href="#fn:p125-2">17</a></sup><sup id="fnref:p125-3"><a class="footnote-ref" href="#fn:p125-3">18</a></sup><sup id="fnref:p125-4"><a class="footnote-ref" href="#fn:p125-4">19</a></sup> ence in the Varga. In the second form of ta (Col. IV, e) the bar, which originally stood at the side, has been added at the top, and out of such a form the dental ta (Col. III) appears to have been developed. Its top line has been lengthened considerably and the downstroke has been shortened and bent in order to avoid a collision with va and ra. The steps, which led to its formation, are therefore (1) / or /, (2) 7, (3) 7.</p>
+<p>With respect to the Derivative Signs, my views are as follows.</p>
+<p>(1) The aspiration is expressed by a curve, by a hook or by a straight stroke, which latter, as the case of bhu (No 2, Col. IV, a-b) shows, is a eursive substitute for the curve. At the same time the original form of the unaspirated letters is sometimes slightly modified. The curve appears on the right of the ga in gha (No 3, Col. IV) at the top of da in dha (No 4, Col. IV, a) without any change in the original forms. In bha (No 2, Col. IV, a) it is attached to the right of ba, the wavy top of which is converted into a simple straight stroke, from the middle of which the vertical line hangs down. The same sign shows also frequently in the Asoka Ediets a hook for the curve and as frequently a eursive straight stroke (No 2, Col. IV, b), slanting downwards towards the right. The hook alone is found in tha (No 20, Col. IV, d),1 which has been derived from the preceding form of ta (No 20, Col. IV, e) by the addition of a hook opening upwards. The straight stroke alone is found, on the left of the original letter and slanting downwards, in jha (No 7, Col. IV), and likewise on the left but rising upwards,2 in pha (No 15, Col. IV). In tha (No 20, Col. IV, a) [61] the stroke of aspiration appears on the right. It has the same position in chha (No 16, Col. IV) and in dha (No 4, Col. IV, c). But in the former sign the small slanting stroke at the top of the vertical on the left has been straightened and combined with the sign of aspiration into a bar aeross the vertical. In dha the whole head of the unaspirated letter (No 4, Col. IV, b) has been flattened down and reduced to a single stroke, which together with the sign of aspiration forms the bar across the<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">20</a></sup><sup id="fnref:p126-2"><a class="footnote-ref" href="#fn:p126-2">21</a></sup></p>
+<p>With respect to the origin of the mark of aspiration I can only agree with Dr. Taylor, who explains it as a cursive form of ha, The Alphabet, vol. II, p. 260, note 1. The manner, in which it was attached in each particular ease, seems to have been regulated merely by considerations of convenience and the desire to produce easily distinguishable signs. The way in which the hook or curve of aspiration has been used in the Brähma alphabet is analogous. There too, it is added very irregularly sometimes to the top, sometimes to the middle and more frequently to the foot of the letters, where properly it ought to stand.1 If the Kharosthi characters never show it at the foot. the cause is no doubt the desire to keep the lower ends of the signs free from encumbrances, as has been noticed above p. 100.</p>
+<p>The device for expressing the lingualisation in ta (No 20, Col. IV, b-e) and na (No 13, Col. IV, a) is very similar to that sometimes used in the Brahma alphabet, in order to indicate the change of the Varga or class of the letter. A straight stroke, added originally on the right, serves this purpose in the Bhattiproln la, in the Brahma na, ña and na.2 The case of the Kharosthi ta has been stated above in the remarks on the representatives of Taw. With respect to na it is sufficient to point out that it has been developed from the na No 13, Col. III, b, by a slight prolongation of the right hand stroke. The ease of the lingual da (No 4, Col. IV, b) is doubtful. Possibly it may be derived from an older dental da, like that [62] in No 4, Col. I, a, by the addition of a short vertical straight line on the right, which coalesced with the vertical of the da and thus formed the sign with the open square at the head. But it is also possible that the Aramaic alphabet, imported into India, possessed several variants for Daleth, and that the heavier one (No 4, Col. I, b) was chosen by the Hindus to express the heavier lingual da, while the lighter or more eursive one was utilised for the dental da.</p>
+<p>The origin of the remaining two Kharosthi consonantic signs, the palatal ña (No 13, Col. IV, b, c) and of the Anusvāra in mam (No 12, Col. IV) has been already settled by Mr. E.<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">22</a></sup><sup id="fnref:p127-2"><a class="footnote-ref" href="#fn:p127-2">23</a></sup> Thomas. He has recognised that the palatal na consists of two dental na, joined together, and it may be added that in the Asoka Edicts sometimes the right half and sometimes the left half is only rudimentary, as shown by the two specimens given in the Table. He has also asserted that the Anusvāra is nothing but a subscript small ma, which proposition is perfectly evident in the form given in the table, less apparent, but not less true in other cases, for which I must refer to Tafel I. 29. IV of my Grundriss der indischen Palaeographie.</p>
+<p>As regards, finally, the Kharosthi vowel system, and the compound consonants (not given in the accompanying table) I can only agree with Mr. E. Thomas, Professor A. Weber and Sir A. Cunningham, that they have been elaborated with the help of the Brahma alphabet. Among the vowel signs the medial ones have been framed first and afterwards only the initial I, U, E, O (No 1, Col. IV, a-d). They consist merely of straight strokes, which (1) in the case of i go across the left side of the upper or uppermost lines of the consonant, (2) in the case of u slant away from the left side of the foot, (3) in the case of e stand, slanting from the right to the left, on the top line of the consonant (mostly on the left side) and (4) in the ease of o stand below the top line (compare the, No 20, Col. IV, d) or slant away from the upper half of the vertical as in O. The position of the four medial vowels thus closely agrees with that of the corresponding signs of the Brahma alphabet, where i, e and o stand at the top of the consonants and u at the foot. This circumstance [63] alone is sufficient to raise the suspicion that there is a direct connexion between the two systems of vowel-notation; see add. p. 124. And the suspicion becomes stronger, if some further facts are taken into consideration. In the Braluna alphabet of the Asoka Ediets the medial e and u are mostly expressed by straight strokes. The medial o, too, consists at least in one case, Delhi Sivalik Pillar Ediet, VII. 2, 1. 2 (nigohāni) of a straight bar aeross the top of the consonant, and has the same form frequently, on the Persian sigloi (see below p. 113) and in the Bhattiprolu inscriptions. Again the medial i of the Girnar version is expressed by a shallow curve, which in many instances is not distinguishable from the medial ā. Thus even the oldest Brāhma documents furnish instances, in which all the four vowels, expressed in the Kharosthi by straight strokes, have exactly the same form, and it is very probable that in the ordinary writing of every day life these cursive forms were in the case of o and i much more frequent than the Edicts show, as well as that they go back to earlier times than the third century B. C. If, finally, the fact is added, that the Kharosthi, like the Brähmi considers the short a to be inherent in all consonants and does not express it by any sign, it becomes difficult to avoid the inference, drawn already by Professor Weber, that the Kharosthi system of medial vowels has been borrowed from the older alphabet.</p>
+<p>The marking of the initial I, U, E, O (No 1, Col. IV, a-d) by A plus the corresponding medial vowel-sign is, of course, an independent invention of the framer or framers of the Kharosthi and probably due to a desire to simplify the more cumbersome system of the Brāhmī, which first developed the initial vowels, next used them in combination with the consonants and finally reduced their shapes in such combinations to simple strokes and curves.1 Similar attempts have been repeatedly made on Indian ground. The modern Devanagari has its a and wir since the thirteenth or fourteenth century, the modern Gujarātī has its E, AI, O and AU, consisting of A plus the medial vowel-signs, and [64] the Tibetan alphabet, framed out of the Vartu letters of the seventh century A. D., expresses even I and U by A plus i and u. These examples show that the idea at all events came naturally to the Hindus and that it is unnecessary to look for a foreign source of its origin.</p>
+<p>The rules for the treatment of the compound consonants again agree so fully with those of the Brahmi, especially with those adopted in the Girnār version, that they can only be considered as copies of the latter.</p>
+<p>(1) Double consonants like kka, tta, and groups of unaspirated consonants like kkha, ttha etc., are expressed by the second element alone, except in the case of two nasals of the same class, where the first may be optionally expressed by the Anusvāra as in annā or aña. Three times, however, a double<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">24</a></sup> ma is used in the word sammao (samyak-pratipatti), Shāhbāzgarhī Ed. IX. 19, XI. 23 and XIII. 5.1</p>
+<p>(2) Groups of dissimilar consonants are expressed by ligatures of the signs, except if the first is a nasal, for which the Anusvāra is used throughout.</p>
+<p>(3) In the ligatures the sign for the consonants, to be pronounced first, stands above and the next is interlaced with the lower end of the first, except in the case of groups with ra, where ra is almost invariably placed below.2 The forms of the Kharosthi ligatures are shaped exactly like those of the Brāhmī and, like these, illustrations of the grammatical term samyuktāksara "a conjunct syllable". The neglect of non-aspirates, preceding aspirates, and of the double consonants, with the exception of the nasals, which can be marked without trouble by the Anusvāra, is, as already pointed out, a elerks' trick and the same as that used in the Brahmi lipi3 of the Prakrit inscriptions. The treatment of ra in groups is closely analogous to that adopted in Girnār, where this letter or its cursive representative always occupies the same position, whether it must be pronounced before or after the consonant with which it is combined. There is, however, this [65] difference that in the Girnār Brāhmī ra stand always at the top and in the Kharosthi invariably at the foot. The one writes e. g. rta for rta and tra, and the other tra both for rta and tra.</p>
+<p>These remarks at all events suffice to show that a rational derivation of the Kharosthī from the Aramaic of the Akkacmenian Period, based on fixed principles, is perfectly possible and the attempt has this advantage that it shows some letters, as da, ka and ta, to be closely connected with Mesopotamian forms, which a priori might be expected to have been used by the writers of the Satraps, ruling over the extreme east<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">25</a></sup><sup id="fnref:p130-2"><a class="footnote-ref" href="#fn:p130-2">26</a></sup><sup id="fnref:p130-3"><a class="footnote-ref" href="#fn:p130-3">27</a></sup> tions are found there, forms much closer to the Kharosthi will no doubt turn up.</p>
+<p>The third and last point, the existence of which has been indicated above, furnishes perhaps the most convincing proof for Dr. Taylor's theory. It is simply this, that Mr. E. J. Rapson has discovered of late on Persian silver sigloi, coming from the Panjab, both Kharosthi and Brahma letters. Mr. Rapson was good enough to show me specimens, belonging to the British Museum, during my late visit to England, and I can vouch for the correctness of his observation. I think, I can do not better than quote his paragraph on the Persian coins in India from the MS. of his contribution to Mr. Trübner's Grundriss der Indo-Arischen Philologie und Altertumskunde, which will appear in Vol. II, Section 3 B:-</p>
+<p>§7. "During the period of the Achaemenid rule (e. 510-331 B. C.) Persian coins circulated in the Panjāb. Gold double staters were actually struck in India, probably in the latter half of the 4th cent. B. C. [Babelon, Les Perses Achéménides, pp. IX, XX, 16, Pl. II, 16-19; 27]. Many of the silver sigloi, moreover, bear countermarks so similar to the native punch marks1 as to make it seem probable that the two classes of coins were in eirculation together; and this probability is inereased by the occurrence on sigloi, recently acquired by the British Museum, of Brāhma and Kharosthi letters."*</p>
+<p>[66] This appears to me sufficient to establish the conclusion that the Kharosthi did exist in India during the Akhaemenian times and did not originate after the fall of the empire. At the same time we learn that before 331 B. C. the Kharosthi and the Brahma letters were used together in the Panjab, just as was the case in the 3rd and 2nd centuries B. C.</p>
+<p>In conclusion I may offer a suggestion regarding the name of the script of Gandhara. The Buddhist tradition derives the term Kharosthi from the name of its inventor who is said to have been called Kharostha "Ass'-lip". I am ready to accept this as true and historical, because the ancient Hindus have<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">28</a></sup><sup id="fnref:p131-2"><a class="footnote-ref" href="#fn:p131-2">29</a></sup> very curious names-apparently nicknames.1 Thus we find already in the Veda's three men, called Sunahsepa, Sunahpuccha and Sunolāngūla "Dog's-tail", and Sunaka "Little-Dog" is the progenitor of a very numerous race. Again a Kharijangha "She-Ass'-Leg" is according to a Gana in Panini's Grammar likewise the father of a tribe or family.<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">30</a></sup> The Origin of the ancient Brahma Numerals.</p>
+<p><em>Scan pages 110–132 of the <a href="https://archive.org/details/onoriginofindian00bhuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p110-1">
+<p>The bracketed figures refer to the pages of the first edition of this article in the Wiener Zeitschrift für die Kunde des Morgenlandes, (Vienna Oriental Journal) vol. IX.&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>Disputed e. g. by Lassen, Niese, J. Oppert and G. Rawlinson, assumed to be historical by Droysen, Dunker and others,&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>Ante p. 5 ff.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>See Ph. Berger, Histoire de l'Écriture dans l'Antiquité, p. 218 ff., where M. Berger pertinently remarks with respect to the last inscription, that it puts us on the road to India.&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-2">
+<p>As Prof. Euting kindly points out to me, a similar inference has already been drawn from the above passage by the authors of the Kurzgef. Commentar z. d. heil. Schriften d. N. u. A. Test., hg. v. H. Strack und O. Zöckler; Alt. Test., Abth. 8, p. 159.&#160;<a class="footnote-backref" href="#fnref:p114-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>Ante p. 86 f.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>Ante p. 43f., note 3.&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>Arranged by Dr. W. Cartellieri and etched by Messrs, Angerer &amp; Göschl of Vienna.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>According to Dr. Taylor these two characters are also, reflected in the Kharosthi. But the sign opposite Theth in his Table, The Alphabet, vol. II, p. 236, is a late vra, and Ain, cannot be O, as he doubtfully suggests. M. Halovy identifies Theth with the letter, which used to be read tha, but is in reality tha and a derivative from ta, see below.&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-3">
+<p>In this as well as in other respects I have to acknowledge Professor Enting's kind assistance, who sacrificed a good deal of time in order to verify the Semitic signs, which I had selected for comparison, in the Plates of the Corp. Inser. Sem. and carefully went with me through my Table during a personal interview in Strassburg.&#160;<a class="footnote-backref" href="#fnref:p117-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-4">
+<p>Journ. Asiatique 1885, p. 251 ff.&#160;<a class="footnote-backref" href="#fnref:p117-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>Edict III, 9 in raja, IV, 16 in raja, V, 19 in raja, V, 24 in praja, VIII, 35 in raja, XII, 1 in raja. there can be no doubt that the Kharosthi letter is a modification&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>It occurs even in the Papyri though these offer mostly more advanced, rounded forms.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>Prof. A. Kuhn long ago expressed his belief that etymologically sa is derived from ka through a palatal xa.&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>The la of the Edicts almost invariably shows the broken line. The later inscriptions offer instead a curve open below.&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>Compare the end of 1. 1 of the facsimile in M. Ph. Berger's Histoire de l'Ecriture, p. 217.&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-2">
+<p>Compare also the sign from the Lion of Abydos, Enting, Col. 7.&#160;<a class="footnote-backref" href="#fnref:p125-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-3">
+<p>Compare also Euting, Col. 7, b.&#160;<a class="footnote-backref" href="#fnref:p125-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-4">
+<p>Anto p. 72. top of the vertical.&#160;<a class="footnote-backref" href="#fnref:p125-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>The sign in the table is really the.&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-2">
+<p>There are also examples, in which the stroke is made straight.&#160;<a class="footnote-backref" href="#fnref:p126-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>Anto p. 76 f.&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-2">
+<p>Aute p. 76.&#160;<a class="footnote-backref" href="#fnref:p127-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>Ante p. 77 ff. of the Persian empire. If the ruins of the eastern Persian provinces are ever scientifically explored and ancient Aramaic inscrip-&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>In the third case Sir A. Cunningham's copy of the Shāhbāzgarhī Edicts</p>
+<p>in the Corpus Inscr. Ind., vol. I, Pl. II, gives the mma correctly.&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-2">
+<p>There is only one exception in the Mansehra version Ed. V, 24, karta-</p>
+<p>bhikare.&#160;<a class="footnote-backref" href="#fnref:p130-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-3">
+<p>Compare also the Grundriss, I, 11, [Skt.] 14.&#160;<a class="footnote-backref" href="#fnref:p130-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>Babelon, op. cit., p. XI attributes these countermarks to other provinces of Asia.&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-2">
+<p>Compare now his article in the Journal Royal Asiatic Society 1895, p. 865 ff. Bühler, Indian Studies. 111.&#160;<a class="footnote-backref" href="#fnref:p131-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>But compare now the interesting article of Professor A. Ludwig in the Gurupūjākaumudī p. 68. Professor A. Ludwig takes kharottha to be the original form of the name and kharostha a false transliteration into Sanskrit. And be considers kharottha to be the Indian representative of a possible, though not actually found, Aramaic harūtthā הרותהא "engraving, writing". In favour of Professor A. Ludwig's view that kharostha may be due to the false transliteration of a foreign word it may urged that its derivative kharosthi, more usually spelt kharosti and even kharosti or kharostri (Mahāvastu p. 135, l. 5), occurs only in Northern Buddhist texts and that these are full of similar blunders in the conversion of Pali words into Sanskrit. If the actual and frequent occurrence of harūtthā should be proved hereafter, I should be quite ready to give up my conjecture in favour of his. Regarding other derivations of the name Kharostha see, A. Weber, Indische Streifen, vol. III, p. 8f.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="iv-the-derivation-of-the-brahmi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. IV. The Derivation of the Brähmī.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. IV. The Derivation of the Brähmī.
+</div>
+</div>
+</a>
+<a href="appendix-ii-the-origin-of-the-ancient-brahma-numerals.html" class="md-footer__link md-footer__link--next" aria-label="Next: Appendix II. The Origin of the ancient Brahma Numerals.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Appendix II. The Origin of the ancient Brahma Numerals.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

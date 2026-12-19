@@ -1,0 +1,915 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-wg1054-text/chapter-45.html">
+<link rel="prev" href="chapter-44.html">
+<link rel="next" href="chapter-46.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>41. तिङन्ते आत्मनेपदप्रक्रिया - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#411" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+41. तिङन्ते आत्मनेपदप्रक्रिया
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1942 -Siddhanta Kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रास्ताविकम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+कामुदीस्थविषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+तत्त्वबोधिनीव्याख्यासंवलिता सिद्धान्तकोमुदी पूर्वार्धम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. संज्ञाप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. परिभाषाप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अच्संधिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. हङ्संधिमकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. विसर्गसंधिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. खादिसंधिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अजन्तपुंलिङ्गमकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अजन्तस्त्रीलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अजन्तनपुंसकलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अथ हलन्तपुँलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अव्ययप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. स्त्रीप्रत्ययप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. कारकप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अव्ययीभावः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. तत्पुरुषः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अथ बहुत्रीहिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. एकशेषः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अलक्समासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. समासाश्रयविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. अपत्याधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. अथ तद्वितेषु रक्ताद्यर्थकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. अथ तद्धितेषु शौषिकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. अथ तद्धितेषु प्राग्दीव्यतीयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. अथ तद्वितेषु ठगघिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. अथ भावकर्माथाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. इति श्रीमद्दोजिदीक्षितविरचितायां सिद्धान्तकौमुद्यां पूर्वार्धं समाप्तम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+तत्त्ववोधिनीव्याख्यासंवलिता सिद्धान्तकोसुदी उत्तरार्धम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. तिङन्ते भ्वादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. तिङन्ते अदादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. तिङन्ते जुहोत्यादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. तिङन्ते दिवाद्यः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. अथ तिङन्ते तुदादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. तिङन्ते रुधादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. तिङन्ते क्यादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. तिङन्ते चुरादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. तिङन्ते चरादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. तिङन्ते ण्यन्तप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. तिङन्ते सन्नन्तप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. तिङन्ते यङन्तप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. तिङन्ते नामघातप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. तिङन्ते कण्डादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+41. तिङन्ते आत्मनेपदप्रक्रिया
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-45.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+41. तिङन्ते आत्मनेपदप्रक्रिया
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#411" class="md-nav__link">
+<span class="md-ellipsis">
+41.1 तिङन्ते आत्मनेपदप्रक्रिया
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. अथ तिङन्ते भावकर्मप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. अथ तिङन्ते कर्मकर्तृप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. तिङन्ते लकारार्थप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. अथ पूर्वकृदन्ते कृत्यप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. क्दन्तकृत्यप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-51.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. उणादिषु प्रथमः पादः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-52.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. उणादिप द्वितीयः पादः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#411" class="md-nav__link">
+<span class="md-ellipsis">
+41.1 तिङन्ते आत्मनेपदप्रक्रिया
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-41">Chapter 41: तिङन्ते आत्मनेपदप्रक्रिया<a class="headerlink" href="#chapter-41" title="Permanent link">&para;</a></h1>
+<h2 id="411">41.1 तिङन्ते आत्मनेपदप्रक्रिया<a class="headerlink" href="#411" title="Permanent link">&para;</a></h2>
+<p>तिङन्ते आत्मनेपदप्रक्रिया ]</p>
+<p>तत्त्वबोधिनीव्याख्यासंवलिता ।</p>
+<p>344 विनिमये द्योत्ये कर्तर्यात्मनेपदं खात् । व्यतिलुनीते ।</p>
+<p>२६८७ । क्रीडोऽनुसंपरिभ्यश्च । ११ हार १। चा- अन्यस्य योग्यं रूवनं अन्यः करोतीत्यर्थः । 'असोरहोपः'</p>
+<p>दाङः । अनुकीडते । संक्रीडते । परिक्रीडते । आक्रीडने । २४६९, व्यतिस्ते । व्यतिषाते । व्यतिषते । 'तालस्त्योः-'</p>
+<p>अनोः कर्मप्रवचनीयान्न,</p>
+<p>उपसगेंण समा साहचयांत्। २१९१ इति सलोपः, व्यतिसे । 'धि च' २२४९.</p>
+<p>गण्वकलनकोडति । तेन सहेखर्थः । ‘तृतीयार्थे’ ५४९ व्यतिध्वे। 'ह एति' २२५०, व्यतिहे। व्यत्यसे। व्यत्यास्त।</p>
+<p>इत्यनोः कर्मप्रवचनीयत्वम् ॥ अ समोऽक्रजने ॥ व्यतिषीत । व्यतिराते ३ । व्यतिभाते ३ । व्यतिबभे ।</p>
+<p>संक्रीडते । कृजने तु-संक्रीडति चक्रम् ॥ छ आगमेः २६८१ । न गतिहिंसार्थेभ्यः । १।३। १५। व्यति-</p>
+<p>क्षमायास ॥ ण्यन्तस्येदं ग्रहणस् । आगमयस्व तावत् । गच्छन्ति । व्यतिव्रन्ति ॥ क्ष प्रतिषेधे हसादीनामप-</p>
+<p>मा त्वरिष्ठा इत्यर्थः ॥ 🛞 शिक्षेर्जिज्ञासायन्य । धनुषि संख्यानम । इसादयो इसप्रकाराः शब्दक्रियाः । व्यति-</p>
+<p>शिक्षते । धनुर्विषये ज्ञाने शक्तो अवितुमिच्छतीत्पर्थः ॥ हसन्ति । व्यतिजल्पन्ति । 🛞 हरतेरप्रतियेधः ।</p>
+<p>‘&amp; आशिषि नाथः’ आशिष्येवेति नियमार्थं वार्तिक- संप्रहरन्ते राजानः ।</p>
+<p>मित्युक्तम् । सर्पिषो नाथते । सर्पिसें स्यादित्याशास्ते २६८२ । इतरेतरान्योऽन्योपपदाचा शा श का क्ष</p>
+<p>इत्यर्थः । कथं तहिं ‘नाथसे किस पतिं न सूनृताम्’ इति? परस्परोपपदाचेति वक्तव्यम् । इतरेतरसान्योन्यस</p>
+<p>'नाधसे' इति पाठ्यम् ॥ क्ष हरतेर्गतताच्छील्ये । गतं परस्परस्य वा व्यतिलुनन्ति ।</p>
+<p>प्रकारः । पैतृकमश्वा अनुहरन्ते, मातृकं गावः । पितुर्मा- २६८३ । नेर्विदाः । १।३। १७। निविशते ।</p>
+<p>तुख्र गतं प्रकारं सततं परिशीलयन्तीखर्थः । ताच्छील्ये २६८४ । परिव्यवेभ्यः क्रियः । १।३। १८। अकर्त्रभि-</p>
+<p>किम्। मातुरनुहरति ॥ 🛞 किरतेईषेजीविकाकुलाय- प्रायार्थमिदम् । परिकीणीते । विकीणीते । अवकीणीते ।</p>
+<p>करणेष्विति वाच्यम् । हर्षादयो विषयाः । तत्र हर्षो २६८५। विपराभ्यां जोः । १। ३। १९। विजयते ।</p>
+<p>विक्षेपस्य कारणम् । इतरे फले । पराजयते ।</p>
+<p>२६८८। अपाचतण्पाच्छक्रनिष्वालेखने । ६। १। २६८६ । आङो दोऽनास्यविहरणे । १। ३। २०।</p>
+<p>१४२। अपात्किरतेः सुद स्यात् ॥ &amp; सुडापिहर्षादि- आङ्पूर्वाददातेर्मुखविकसनादुन्यत्रार्थे वर्तमानादात्मनेपदं</p>
+<p>ष्वेव वक्तव्यः । अपस्किरते वृपो हृष्टः, कुक्टो स्यात् । विद्यामादत्ते । 'अनाख-' इति किम् । मुखं व्याद-</p>
+<p>भक्षार्थी, श्वा आश्रयार्थीं च। हर्पादिष्विति किस् । अप- दाति । आखग्रहणमविवक्षितम् । विपादिकां व्याददाति ।</p>
+<p>किरनि कुसमस् । इह तङ्सुटो न, हर्पादिमात्रविवक्षायां पादुस्फोटो विपादिका । नदी कृलं व्याददाति । क्ष</p>
+<p>यद्यपि तङ् प्राप्तस्तथापि ‘सुडभावे नेप्यते’ इत्याहः । पराङ्गकर्मकाञ्च निषेधः । व्याददते पिपीलिकाः</p>
+<p>गजोऽपकिरति ॥ 🛞 आङि नुप्रचछयोः । आनुते । पतङ्गस्य मुखम् ।</p>
+<p>आप्रच्छते ॥ 🖶 शप उपालम्भे । आकोशार्थात्स्वहिते- सिंदे कर्तृप्रहणसत्तरार्थम् ॥-व्यतिस्ते इति । यच्परलाभावान्न षः ॥-व्यतिस इति । 'उग्मर्रप्र दुर्भ्यान्न-' इति नेह षलम्, सकारस्यास्यवयवलाभावात्। ‘आदेग्नप्रत्यययोः’ इति षत्तं तु ‘सायदायोः’ इति निषिद्धम्, एकदेशविकृतन्यायेन प्रखयमात्रस्य पदलात् ॥ २६८१ न गतिहिंसार्थेभ्यः । अर्थशब्दः प्रखेकमभिसंवध्यते । कर्मव्यतिहारे यदात्मनेपदं तस्य निषेधः । अर्थप्रहणसामर्थ्यात् ये शब्दान्तरमनपेक्ष्य गतिहिंसयोर्वतन्ते त एवह गृह्यन्ते । इरतिरत्पुक्तर्भतृत् हिंसायां प्रवर्तते इति ‘हरतेरप्रतिषेधः’ इति वार्तिकमर्थग्रहणलभ्यमेवेत्याहुः ॥ २६८२ इतरेतरा-। नन्वितरेतरादिशव्दैरेव कर्मव्यतिहारस्य वोतितलात्तद्योतकमात्मनेपदं न प्राप्नोतीति किमर्थो निषेधः १ अत्राहुः---लौकिके व्यवहारे लाघवानादरादा- त्मनेपदं प्रसज्येतेति, निषेधोऽयमारभ्यते । अत एव व्यतिळुनीत इल्पादौ कर्मव्यतिहारचोतनाय ‘वि-अति’ इत्युपसर्गवात्मनेपदं च समुचिख प्रयुज्यत इति ॥ २६८३ नेर्विद्याः । नेः किम् १ प्रविशति । अर्थवद्रहणलक्षणप्रतिपरोक्तपरिभाषाभ्यां नेरुपसर्गस्य ग्रहणम् । तेनेह न--'मधूनि विशन्ति अमराः' । 'इत्युक्ला मैथिरी भर्तुरद्वे निविशती भयात्' इत्यत्र तु 'अज्ञानि विशती' इति पाठ्यम् । न च पदसंस्कारपक्षे लड्के निविशतीति पाठेऽप्यदोष इति वाच्यम् । लं करोति-भवान् करोपीत्यादि- प्रयोगस्यापि लदुक्तरीला साधुलापत्तेः, 'वा लिप्सायाम्' इलादेवैंयर्थ्यापत्तेश्व । स्यादेतत् — 'नवाम्वुदश्यामतनुर्न्यविक्षत' इल्य- त्रात्मनेपदं न स्यात् । अटा व्यवधानात् । न च खाङ्गमव्यवधायकमिति वाच्यम् । अज्ञभक्तस्याटो विकरणविज्ञिष्टस्यावय- वलेऽपि धातोरनवयवलादिति चेत् । अत्राहुः-- ‘लावस्थायामडागमः’ इति भाष्यमते न कथिदोधः । मतान्तरे तु उपसर्ग- नियमे ‘अेड्व्यवाये उपसंख्यानम्’ इति वार्तिकमत्तीति दिक् ॥ २६८६ आङो दो—। अकर्त्रमिप्रायार्थमिदम् । तेन ‘व्यादत्त विहगपतिर्मुखं खकीयम्' इति प्रयोग आस्यविहरणेऽपि सिद्धः । कियाफलस्य कर्तृगामिलविवक्षणात् ॥ २६८७ शिक्षेजिज्ञा- सायामिति । 'विक्ष विद्योपादाने' इलस्य नेह प्रहणम् , अनुदात्तेत्त्वादेवात्मनेपदसिद्धेः । किं तु शकेः सन्नन्तस्येति ध्वनयति<sup id="fnref:p461-1"><a class="footnote-ref" href="#fn:p461-1">1</a></sup></p>
+<p>सिद्धान्तकौमुदी ।</p>
+<p>ि उत्तरार्थे- 348</p>
+<p>तिष्ठते-उपतिष्ठति वा । लिप्सया उपगच्छतीत्यर्थः । तोऽकर्तृगेऽपि फले शपथरूपेऽथें आत्मनेपदं वक्तव्यसि-</p>
+<p>२६९३ । अकर्मकाच । १।३।२६। उपात्तिष्ठतेरकमे- सर्थः । ऋष्णाय शपते ।</p>
+<p>काटात्मनेपटं स्यात । भोजनकाळे उपतिष्ठते । सन्निहितो २६८९ । समवप्रविभ्यः स्थः । १।३।२२। सन्तिष्ठते ।</p>
+<p>भवतीत्यर्थः । 'स्ताव्वोरिच' २३८९,</p>
+<p>समस्थित । समस्थिपाताम् ।</p>
+<p>२६९४ । उद्विभ्यां तपः । १।३।२७। 'अकर्मकात्' समस्थिषत । अवतिष्ठते । प्रतिष्ठते । वितिष्ठते ॥ 🕾 आङः</p>
+<p>इत्येव । उत्तपते । वितपते । दीप्यत इत्यर्थः ॥ क्ष स्वाङ्ग- प्रतिज्ञायामृपसंख्यानम् । शब्दं निखमातिष्ठते ।</p>
+<p>कर्मकाचेति वक्तव्यम् । खमङ्गं खाङ्गं, न तु 'अड्वम्-' नित्यत्वेन प्रतिजानीते इत्यर्थः ।</p>
+<p>इति परिभाषितम् । उत्तपते वितपते वा पाणिम् । नेह- २६९०। प्रकाशनस्थेयाख्ययोश्च । १।३।२३। गोपी</p>
+<p>सुवर्णसुत्तपति । सन्तापयति विलापयति वेलर्थः । वैत्रो कृष्णाय तिष्ठते । आशयं प्रकाशयतीत्यर्थः । ‘संशय्य</p>
+<p>मैत्रस्य पाणिसत्तपति । सन्तापयतीत्पर्थः । कर्णादिपु तिष्ठते यः' । कर्णादीन्निर्णेतृत्वेनाश्रयतीत्यर्थः ।</p>
+<p>२६९५। आङो यमहनः । १।३।२८। आयच्छते । २६९१ । उदोऽन्ध्वैकर्मणि । १।३।२४। मुक्तावुत्ति-</p>
+<p>आहते । अकर्मकात्स्वाङ्गकर्मकादित्येव । नेह-परस्य शिर ष्ठते । अनूर्ध्वेति किम् । पीठादुत्तिष्ठति । अ ईहायामेव ।</p>
+<p>आहन्ति। कथं तर्हि—‘आजझे विषमविलोचनस्य वक्षः’ इति</p>
+<p>भारविः, 'आहध्वं सा रघूत्तमम्' इति भट्टिश्च । प्रमाद २६९२ । उपान्मन्त्रकरणे । १।३।२५। आमेच्या</p>
+<p>एवायमिति भागवृत्तिः। ‘प्राप्य’ इत्यध्याहारो वा। ‘ल्यब्लोपे</p>
+<p>पञ्चभी’ इति तु ल्यबन्तं विनैव तदर्थावगतिर्यंत्र तद्विषयकम् । अद्वीध्रसुपतिष्ठते। मन्नकरणे किम् । भर्तारसुपतिष्ठति यौव-</p>
+<p>'मेत्तुम्' इत्यादि तुमुन्नन्ताध्याहारो वाऽस्तु, 'समीपमेत्य' नेन ॥ 🛞 उपादेवपूजासङ्गतिकरणमित्रकरणपश्चि- ष्विति वाच्यम् । आदित्यमुपतिष्ठते । कथं तर्हि—</p>
+<p>इति वा । ‘स्तुत्यं स्तुतिभिरर्थ्याभिरूपतस्थे सरस्वती ।’</p>
+<p>२६९६ । आत्मनेपदेष्वन्यतरस्याम् । २। ४। ४ ४। इति । देवतात्वारोपात्, नृपस्य देवतांशत्वाद्वा । गङ्गा</p>
+<p>हनो वधादेशो लुङि आत्मनेपदेषु परेषु । आवधिष्ट। यसुनामुपतिष्ठते । उपश्चिष्यतीत्यर्थः । रथिकानुपतिष्ठते ।</p>
+<p>आवधिषातास् । मित्रीकरोतीलर्थः । पन्थाः सुव्रमुपतिष्ठते । प्रामोतीलर्थः ॥</p>
+<p>२६९७। हनः सिच्च । १। २। १४। किल्यात् । अनुना- 🛿 वा लिप्सायामिति वक्तव्यम् । भिक्षुः प्रभुमुप-</p>
+<p>सिकलोपः, आहत । आहसाताम् । आहसत । तीति । अत्र हर्षे सत्यपि आलेखनाभावात् सुटोऽप्राप्तिः ॥—कृष्णाय शपते इति । 'श्वाघहुङ्-' इति संप्रदानसंज्ञा । ‘नीवीं प्रति प्रणिहिते तु करे प्रियेण सख्यः शपासि यदि किंचिदपि स्तरामि’ इत्यन्न तु खाशयं प्रकाशयामीत्यर्थो विव- क्षितो न तु शपथ इति न तब्लिाहुः ॥ २६९० प्रकाशन—। प्रकाशनं-ज्ञापनम् । स्थेयः-विवादपदनिर्णेता, तिष्ठन्तेऽस्मिन् विवादपदनिर्णयार्थमिति व्युत्पत्तेः । वाहुलकादधिकरणे 'अचो यत्' । 'स्थेयो विवादस्थानस्य निर्णेतरि पुरोहिते' इति मेदिनी । कर्णादिष्विति अधिकरणे सप्तमी । तेषां स्थेयलं 'तिष्ठते' इलात्मनेपदेन चोल्यते । तमेवार्थमाह---कर्णादीनिति । प्रकाशनेत्यादि किम् १ चैत्रे तिष्ठति ॥ २६९१ उदोऽन्ध्वैकर्मणि । स्य इलनुवर्तते । ऊर्ध्वदेशसंयोगानुकूलं यत्कर्म तदूर्ध्वकर्म। ‘उदोऽनूध्वैं’ इत्युक्तेऽप्यनूर्ध्वक्रियायां वर्तमानादुत्पूर्वात्तिष्ठतेर्लस्यात्मनेपदमित्यर्थों लभ्यत एव । तथापि परिस्पन्दार्थलाभाय कर्मपदमिखभिप्रेत्याह-ईद्रायामेवेति । इच्छापूर्विका चेष्टा-ईहा । सा च ग्रामाच्छतमिखत्र नास्ति ॥ २६९२ उपान्मन्त्र करणे । मन्त्रः करणं यत्र-मन्त्र करणं=स्तुतिः, तत्र वर्तमानादुपपूर्वात्तिष्ठतेरात्मनेपदं स्यात् ॥---आग्नेय्येति । अग्निदेवताकया ऋचा प्राप्तीधम्-अन्निविशेषं स्तौतीखर्थः । अत्र केचित्-'श्लोकै राजानं स्तौति' इखर्थे 'श्लोकैरुपतिष्ठते' इति प्रयोगो नेष्यते, ऐन्द्रा गाईपलसुपतिष्ठते-आमेय्या आम्नीध्रमिति वैदिकविषय एव सवैंहदाहृतलात् । तथा च तिष्ठतेरथे यदा मन्त्रः करणं तदा तब्ति व्याख्येयम् । उपतिष्ठत इत्यस्य तु समीपावस्थानमेवार्थः । न च तत्र यष्ट्यादिवन्मन्त्रस्य करणलं न संभवतीति वाच्यम् । उपस्थानखरूपे तस्योपयोगाभावेऽपि तत्कार्ये स्तुतावुपयोगादुपस्थानकरणलं मन्त्रस्य न विहन्यते । ‘आभीध्रम्’ इति द्वितीया तु करणलान्यथाऽनुपपत्तिलभ्येन स्तोतुमिलनेनान्वेति । एवं च ‘आमेय्या आमीध्रं स्तोतुं तत्समीपे तिष्ठति’ इसेव वाक्यार्थः । आदिसमुपतिष्ठते इसत्र तु तत्समीपावस्थानस्यासंभवात् ‘आदिसं स्तोतुं तदभिमुखतया तिष्ठति’ इसर्थं इलाहुः ॥—गङ्गा यमुनामिति । एतेन यमुनैव प्राचीना, गङ्गातु पश्चायमुनया सह मिळितेति प्रतीयते ॥ २६९४ खाङ्ग- कर्मकाचेति । चकारेणाकर्मकस्य संग्रहः ॥---न त्वद्रवमिति । अन्यथा 'चेत्रो मैत्रस्य-' इलादि वक्ष्यमाणं न सङ्गच्छेतेति भावः ॥ २६९५ आङो यमहनः॥—प्राप्येति । तथा च हन्तेरकर्मकृतया 'आजन्ने-आहध्वम्' इत्यात्मनेपदं युक्तमित्यर्थः ॥ --भेत्तुमित्यादीति । एवं च त्यव्लोपपत्रम्याः प्रसक्तिरेव नास्तीति भावः ॥--समीपमेत्येति । विषमविलोचनस्य समीपमेख वक्ष आजन्ने । खकीयमेव वक्षो मह्न इव सन्तोषातिज्ञयादारफालयांचके इल्पर्थात्खाज्ञकर्मकलमस्लेवेति भावः ॥ २६९६ आत्मनेपदेष्त्रिति । तङीखेव सुवचम् ॥ ‘समो गम्यृच्छिप्रच्छिस्वरखतिंत्रिदिभ्यः’ इति वृत्तिस्थं पाठमु- तिङन्ते आत्मनेपदप्रक्रिया ]</p>
+<p>तत्त्वबोधिनीव्याख्यासंवलिता ।</p>
+<p>840 २६९८। यमो गन्धने । १। २। १५। सिच् कित्सात् ।</p>
+<p>अथासिन्नकर्मकाधिकारे हनिगम्यादीनां कथमकर्मकता? गन्धनं-सूचनं परदोपाविष्करणम् । उदायत । गन्धने</p>
+<p>इति चेत्, राणु- किम् । उदायंस्त पादम् । आकृष्टवानित्यर्थः ।</p>
+<p>धातोरर्थान्तरे वृत्तेर्धात्वर्थनोपसंग्रहान । २६९९। समो गम्युच्छिभ्याम् । १।३।२९। 'अकर्म-</p>
+<p>प्रसिद्धेरविवक्षातः कर्मणोऽकर्मिका क्रिया॥ क्राक्ष्याम्' इत्येव । संगच्छते ।</p>
+<p>वहति भारम् । नदी वहति । स्पन्दने इत्यर्थः । जीवति ।</p>
+<p>नृत्यति । प्रसिद्धेर्थथा । मेघो वर्पति । कर्मणोऽविव- २७००। वा गमः । १। २। १३। गमः परौ झलादी</p>
+<p>क्षातो यथा-- 'हितान्न यः संद्युणुते स किंप्रसुः' ॥ 🖶 छिङ्सिचौ वा कितौ सः । सङ्गसीष्ट, सङ्गंसीष्ट । समगत ।</p>
+<p>उपसगीदस्यत्यत्वोर्वेति वाच्यम् । 'अकर्मकात्' इति समगंस्त । समृच्छिष्यते । अकर्मकाभ्यां किम् । ग्रामं</p>
+<p>निवृत्तम् । बन्धं निरस्यति-निरस्यते । समूहति-समूहते । सङ्गच्छति ॥ 🕸 विदिप्रच्छिखरतीनामपसंख्यानम ।</p>
+<p>२७०२। उपसर्गाद्धस्व ऊहतेः । श्राश्वरा यादौ वेत्तेरेव ग्रहणम् । संवित्ते । संविदाते ।</p>
+<p>क्विति । त्रहा समुद्धात् । अग्निं समुद्ध । २७०१ । वेत्तेर्विभाषा ।७।१।७। वेत्तेः परस्य झादेश-</p>
+<p>२७०३ । निसमुपविभ्यो हः । १।३।३०। निह्नयते खातो रुडागमो वा खात्। संविद्रते, संविदते। संविद-</p>
+<p>२७०४। स्पर्धायामाङः । १। ३। ३ १। कृष्णश्राणूरमा- तामू, संचिदताम् । समविद्रत, समविदत । संपृच्छते ।</p>
+<p>ह्वयते । स्पर्धायां किम् । पुत्रमाह्वयति । संखरते ॥ 🛞 अर्तिश्रदशिभ्यश्चेति वक्तव्यम् ।</p>
+<p>२७०५ । गन्धनावसंपणसेवनसाहसिक्यप्रति- अतींति द्वयोर्प्रहणम् । अङ्गिधौ वियतेंरेवेत्युक्तम् । मा</p>
+<p>यत्नप्रकथनोपयोगेपु कुञः । १। ३। ३२। गन्धनं-हिंसा । सस्त, मा सम्पाताम्, मा सम्पत-इति, समाते, समा-</p>
+<p>उत्कुरुते । सूचयती सर्थः । सूचनं हि प्राणवियोगानुकूल- षांताम्, समार्धत-इति च भ्वादेः । इयर्तेस्तु-मा समरत,</p>
+<p>त्वाद्धितेव । अवक्षेपणं-भत्सेनम् । इयेनो वर्तिकामुदा- मा समरेताम्, मा समरन्त-इति; समारत, समारेताम्,</p>
+<p>कुरुते । अत्संयतीत्यर्थः । हरिस्र रकुरुते, सेवते । परदा- समारन्त-इति च। संशृणुते। संपश्यते। ‘अक्मेकात्’इत्येव।</p>
+<p>रान्प्रकुरुने, तेषु सहसा प्रवतंते । एघो दकस्योपस्कुरुते, अत एव 'रक्षांसीति पुरापि संद्युणुमहे' इति सुरारिप्रयोगः</p>
+<p>गुणमाधत्ते । गाथाः प्रकुरुते, प्रकथयति । शतं प्रकुरुते, -आमादिक इत्याहः । अध्याहारो वा ‘इति कथयन्त्रः’ इति ॥</p>
+<p>धर्मार्थं विनियुङ्के । एषु किन् । कटं करोति । पेक्ष्य भाष्यस्थं पाठमनुसरति २६९९ समो गम्युच्छिभ्यामिति ॥—संगच्छत इति । सङ्गतं भवतीसंर्थः ॥२७०० वा गमः। 'असंयोगाहिट् कित्' इखतः किदनुवर्तते, 'इको झल्' इखतो झल्प्रहणं, 'लिङ्सिचां' इखतो लिङ्सिचाविति चानुवर्तते । कित्त्वपक्षे 'अनुदात्तोपदेश-' इति मलोपः । 'समृच्छिष्यते' इति ऌटः प्रयोगस्तु तौदादिफऋच्छेरत्र प्रहणं न तु ऋच्छादे- शस्येति ध्वननार्थम् ॥---ग्रामं संगच्छतीति । 'तचैक्यं समगच्छत' इल्रत्र तु एकं जातमिल्यर्थाद्रमेरकर्मकलमेवेति तङ् । एकमेव-ऐक्यम् । सार्थे प्यञ् ॥--विदिप्रचिछ-। परकैपदिसाहचर्यादाइ---चेन्टेरेवेति । विन्दतिहिं सारितेत् । सत्ताविचारणार्थयोस्तु अनुदात्तेत्त्वादेव सिद्धम् । न च निरनुवन्धपरिभाषयैव वेत्तेर्ग्रहणं स्यादिति वाच्यम् । 'छग्विकरणा- sलुग्विकरणयोः’ इति परिभाषया तु विन्दतेर्प्रहणप्रसङ्गात् ॥ २७०१ वेत्ते विभाषा । ‘शीङो स्ट्’ इलतो रुडनुवर्तते, ‘अदभ्य- स्तात्' इलतः अदिलगुवर्खं पष्ट्यन्तलेन विपरिणम्यत इलाह-अतेः रुडागम इति ॥-अड्डिधौ त्विति । 'सतिं- शास्त्यतिं-' इति छप्तविकरणेन शासिना साहचर्यादिति भावः ॥--मा समृतेति । 'उश्व' इति कित्त्वम् । नाड्योगादड- भावः ॥---समातेति । ननु सिज्लोपसासिद्धलात् 'आटश्च' इति वृद्धौ कृतायां 'हस्वादङ्गान्' इति सिज्लोपाप्रवृत्त्या समार्धेति रूपं स्यान् । न च हस्वाद्विहितस्येति व्याख्यानादिष्टसिद्धिरिति वाच्यम् । विहितविशेषणे मानामावान् । 'उदायत' 'आहत' इलाद्यसिध्यापत्तेश्व । अत्र केचित्-'सिज्लोप एकादेशे सिद्धो वाच्यः' इलनेन पूर्व सिज्लोपे पश्चात् वृद्धिभवति । एकादेशे इति विषयसप्तम्याश्रयणात् । न चैचमध्येप्टेति न सिध्येत् , तत्राप्युक्तरीला पूर्व सिज्लोपे वृद्धौ सलामध्येतेति रूपप्र- सङ्गादिति वाच्यम् । 'वार्णादाङ्गं बलीयः' इति पूर्वमेव गुणे कृते सिज्लोपो न प्रवर्तते इति 'आटश्व' इति वृद्धौ कृतायाम- ध्येष्टेति रूपस्य निर्वाधलात् । समार्तेलात्र तु 'उश्व' इति कित्त्वेन गुणाप्रवृत्त्या पूर्वमेव सिज्लोपे पश्चात् 'आटश्व' इति वृद्धिरिति वैषम्यमित्याहुः । अन्ये त--सिज्लोपानन्तरं यत्रैकादेशः प्रसज्यते तत्रैव सिज्लोपः सिढः---यथा 'अग्रहीत्' इति । न चात्र तादशो विषयोऽस्ति । किं च 'वार्णादझं वलीयः' इति पूर्वमेव गुणे कृते इत्यादि यदुक्तम् , तदसत् । समानाश्रये हि वार्णादङ्गं बलीयः । अन्यथा यौरिवाचरति दावतीखत्र यण् न स्यान् किं तु ‘पुगन्त-’ इति गुण एव स्यात् । तथा च समार्ष्टेलेव वक्तव्ये समार्तेति लेखकप्रमादः-इलाहुः ॥ २७०५ गन्धनं हिंसेति । गन्ध अर्दने । अर्द हिंसायामिल्यनयोथरादौ पाठादिति भावः । सहसा वर्तते-साहसिकः । 'ओुजःसहोम्भसा∽' इति ठक् । तस्य कर्म साहसिक्यम् । ब्राह्मणादिला- त्य्यञ् ॥—परदारानित्यादि । तान्वश्वीकरोतीत्यर्थः । साहत्तिक्यं न धालर्थः । तथाहि सति परदारानिति कर्मणोऽनन्वयः स्यात् किं तु प्रयोगोपाधिरित्सभिप्रेसाह--तेषु सहसेति ॥-एघो दकस्येति । एधशब्दोऽकारान्तः ‘अवोदैधौद्म-’ इति</p>
+<p>५८ सि० कौ०</p>
+<p>सिद्धान्तकौमुदी ।</p>
+<p>उत्तरार्घे- 846</p>
+<p>२७१३ । आङ उद्गमने । १।३।४०। आक्रमते सूर्यः । २७०६ । अधेः प्रसहने । १।३।३३। प्रसहनं क्षमाऽ-</p>
+<p>उदयत इत्यर्थः ॥ 🛞 ज्योतिरुद्रमन इति वाच्यम् ॥ भिभवश्च, 'षह मर्षणेऽभिभवे च' इति पाठात् । शत्रु</p>
+<p>नेह-आक्रामति धूमो हर्म्यतलात् । मधिकुरते । क्षमत इत्यर्थः, अभिभवतीति वा ।</p>
+<p>२७१४। वेः पादविहरणे । १।३।४१। साधु विक्रमते २७०७ वेः ज्ञब्द मर्मणः । १।३।३४। स्वरान्विकुरुते ।</p>
+<p>वाजी । पादविहरणे किम् । विकामति सन्धिः । द्विधा उचारयतीत्यर्थः । शब्दुकर्मणः किम् । चित्तं विकरोति कामः ।</p>
+<p>भवति, स्फुटतीत्यर्थः । २७०८। अकर्मकाच्च । १।३।३५। ‘वेः क्रुजः’ इत्येव ।</p>
+<p>२७१५। प्रोपाभ्यां समर्थाभ्याम् । १।३।४२। समर्थौ छात्रा विकुर्वते । विकारं लभन्ते इत्पर्थः ।</p>
+<p>तुल्यार्थों । शकन्ध्वादित्वात्पररूपम् । प्रारम्भेऽनयोस्तु- २७०९। संमाननोत्सञ्जनाचार्य करणज्ञानभूति-</p>
+<p>ल्यार्थता । प्रक्रमते । उपक्रमते । समर्थाभ्यां किम् । विगणनव्ययेषु नियः । १।३।३६। अत्रोत्सञ्जनज्ञानवि-</p>
+<p>प्रकामति । गच्छतीत्यर्थः । उपकामति । आगच्छतीत्यर्थः । गणनव्यया नयतेर्वाच्याः । इतरे प्रयोगोपाधयः । तथा</p>
+<p>२७१६। अनुपसर्गाद्वा । १।३।४३। कामति-कमते । हि--- शास्त्रे नयते । शास्त्रस्थं सिद्धान्तं शिष्येभ्यः प्रापय-</p>
+<p>अप्राप्तविभाषेयम् । वृत्त्यादौ तु-नित्यमेव । तीलर्थः । तेन च शिष्यसंमाननं फलितम् । उत्सञ्जने-</p>
+<p>२७१७। अपह्नवे ज्ञः । १। ३। ४४। शतमपजानीते । दण्डसन्नयते । उत्क्षिपतीत्यर्थः । माणवकसुपनयते ।</p>
+<p>अपलपतीत्यर्थः । विधिना आत्मसमीपं प्रापयतीत्यर्थः । उपनयनपूर्वकेणा-</p>
+<p>२७१८। अकर्मकाच । १। ३। ४५। सार्पिषो जानीते। ध्यापनेन हि उपनेतरि आचार्यत्वं कियते । ज्ञाने-तत्त्वं</p>
+<p>सर्पिषा उपायेन प्रवर्तते इत्यर्थः । नयते । निश्चिनोतीत्वर्थः । कर्मकारानुश्नयते । भुतिदानेन</p>
+<p>२७१९ । संप्रतिभ्यामनाध्याने । १। ३। ४६। शतं खसमीपं प्रापयतीत्यर्थः । विगणनम्-ऋणादेर्निर्यातनम्।</p>
+<p>संजानीते । अवेक्षत इत्यर्थः । शतं प्रतिजानीते । अङ्गी- करं चिनयते। राज्ञे देवं आगं परिशोधयतील्पर्थः । शतं</p>
+<p>करोतीत्यर्थः । विनयते । धर्मार्थं विनियुद्ध इत्यर्थः ।</p>
+<p>‘अनाध्याने’ इति योगो विभज्यते । तत्सामर्थ्यात् २७१० । कर्तृस्थे चारारीरे कर्मणि । ५। ३। ३७।</p>
+<p>‘अक्रमेकाच’ २७१८ इति प्राप्तिरपि वार्यते । मातरं नियः कर्तृस्थे कर्मणि यदात्मसमीपं प्राप्तं तच्छरीरावयवभिन्ने</p>
+<p>मातुर्वा संजानाति । कर्भणः शेषत्वविवक्षायां षष्ठी । एव स्यात् । सूत्रे शरीरशब्देन तदवयवो लक्ष्यते । कोधं</p>
+<p>२७२०। आसनोपसंभाषाज्ञानयतविमत्यपम- विनयते, अपगमयति । तत्फलस्य चित्तप्रसादस्य कर्टृग-</p>
+<p>न्त्रलेषु वदः । गरा४७। उपसंभाषोपमत्रणे धातोर्वाच्ये, त्वात् 'स्वरितजित-' २१५८ इत्येव सिद्धे नियमार्थमिदम्।</p>
+<p>इतरे प्रयोगोपाधयः । शास्त्रे वदते । भासमानो बवीती- तेनेह न-गडं विनयति । कथं तर्ि-- 'विगणय्य नयन्ति</p>
+<p>त्यर्थः । उपसंभाषा-उपसान्त्वनम् । भृत्यानुपवदते । पोरुषम्' इति । कर्तृगामित्वाविवक्षायां भविष्यति ।</p>
+<p>सान्त्वयतीत्यर्थः । ज्ञाने -शास्त्रे वदते । यत्ने-क्षेत्रे वदते । २७११।वृत्तिसर्गतायनेषु क्रमः। १।३।३८। वृत्तिः</p>
+<p>विमतौ-क्षेत्रे विवन्दते । उपमन्त्रणम्-उपच्छन्दनम्। -अप्रतिबन्धः। ऋचि ऋमते बुद्धिः, न प्रतिहन्यत इत्यर्थः।</p>
+<p>उपवद्ते । प्रार्थयत इत्यर्थः । सर्गः-उत्साहः । अध्ययनाय क्रमते । उत्सहते इत्यर्थः ।</p>
+<p>२७२१। व्यक्तवाचां समुचारणे । १।३।४८। मनु- कमन्तेऽसिन् शास्त्राणि । स्फीतानि भवन्तीलर्थः ।</p>
+<p>ष्याणां संभूयोचारणे वदेरात्मनेपदं स्यात् । संप्रवद्नते २७१२ । उपपराश्याम् १।३।३९। वृत्त्यादिष्वाभ्या-</p>
+<p>ब्राह्मणाः । नेह-संप्रवद्गित खगाः । मेव कमेर्न तूपसर्गान्तरपूर्वात् । उपकमते । पराकमते ।</p>
+<p>२७२२ । अनोरकर्मकात् । १।३।४९। व्यक्तवाग्विष- नेह-संक्रामति ।</p>
+<p>याद्चुपूर्वाद्कर्मकाहदुंशात्मनेपदं खात् । अनुवदते कठः निपातितः । एधाश्व उदकं च एषां समाहारः । यद्वा एधरशब्दः सकारान्तः । तथा च-एधांसि च दकं चेति विग्रहः । दक- शब्दोऽप्युदकवाच्येवेति-अर्थोऽत्र न भिद्यते । उक्तं च हलायुधे- 'प्रोक्तं प्राज्ञैर्भुवनममृतं जीवनीयं दकं च' इति ॥ २७०९ संमानन-॥--उपनयनपूर्वकेणेति । उपनयनं-बटुसंस्कारः । तस्य परगामिलात्परस्मेपदे प्राप्ते अनेनात्मनेपदं विधीयते । नह्यपनयनमात्रेण आचार्यलं भवति किं तु तत्पूर्वकाध्यापनेनेत्याचार्यकरणस्य प्रयोगोपाधिलं परंपरया ज्ञेयम् । ‘उपनीय दददेद- माचार्यः स उदाहतः’ इति स्मृतिः ॥ २७१० कर्तृ स्थे-॥-कर्मणीति । आत्मगामिनि कियाफले इलर्थः ॥ २७११ वृत्ति- सर्ग-। तायृ सन्तानपालनयोः । तायनं-स्फीतता । तदाह--रफीतानीति । प्रत्रद्धानीखर्थः २७१४ वेः पाद्-। यद्यपि क्रमेः पादविक्षेप एवार्थस्तथापि धातूनामनेकार्थलादेवमुक्तम् ॥ २७८५ प्रोपाभ्याम्-। 'प्रोपाभ्यां प्रारम्भे' इत्येव सुवचम् ॥--- उपकामतीति । वृत्त्याद्यर्थेष्वेव 'उपपराभ्याम्' इति प्रवृत्तेर्नं त्रात्मनेपदं शङ्कामिति भावः ॥ २७१६ वृत्त्यादौ त्विति । न च वृत्त्यादिसूत्रं सोपसर्गे नारितार्भत्तच्यु व्यक्तिकनेईत्व व्येऽपि विभावैवास्लिति वाच्यम् । उपपराभ्यामिति नियमस्योक्तलात् ॥ २७१८ अकर्मकाच्च। 'अनुपसर्गाज्ज्ञः' इत्यनेनैव सिद्धे सर्पिषोऽनुजानीते इत्यादिसोपसर्गार्थमिदं सूत्रम् ॥ २७२० भास- नोपसंभाषा-। एपु किम् ? यत्किंचिद्वदति ॥ २७२२ अनुवदते कठ इति । अनुः-साहश्ये । तेन 'कलापस्य' इति तिङम्ते आत्मनेपदप्रक्रिया ]</p>
+<p>तत्त्वबोधिनीव्याख्यासंवलिता ।</p>
+<p>849 कलापस्य । अकर्मकात्किम् । उक्तमनुवद्ति । व्यक्तवाचां</p>
+<p>२७३२। नानोर्ज्ञः । १। ३। ५८। पुत्रमनुजिज्ञासति ।</p>
+<p>पूर्वसूत्रस्यैवायं निषेधः, ‘( प ) अनन्तरस्य-' इति न्यायात् । किस् । अनुवदति वीणा ।</p>
+<p>तेनेह न-सर्पिषोऽनुजिज्ञासते । सर्पिपा प्रवतितुमिच्छ- २७२३ । विभाषा विग्रलापे । १। ३। ५०। विरुद्धोक्ति- रूपे व्यक्तवाचां समुचारणे उक्तं वा स्वात् । विप्रवदन्ते-</p>
+<p>तीत्पर्थः । 'पूर्ववन्सनः' २७३४ इति तङ्, 'अक्मेकाच</p>
+<p>२७१८' इति केवलाद्विधानात्। विम्रवदन्ति वा वैद्याः ।</p>
+<p>२७३३। प्रत्याङ्भ्यां श्रुवः । १। १। ५९। आभ्यां २७२४। अवाझः । १। ३। ५ १। अवगिरते । ‘गृणाति-</p>
+<p>सन्नन्ताच्छ्रव उक्तं न स्यात् । प्रतिद्युश्रूपति । आशुश्रूपति । स्त्ववपूर्वो न प्रयुज्यत एव' इति भाष्यम् ।</p>
+<p>कर्मप्रवचनीयात्स्यादेव । देवदत्तं प्रतिशुश्रूपते । २७२५। समः प्रतिज्ञाने । १।३।५२। शब्दं निसं</p>
+<p>‘रादेः शितः’ २३६२ । ‘म्रियतेर्ऌङलिङोश्च’ संगिरते । प्रतिजानीत इत्यर्थः । प्रतिज्ञाने किम् । संगि-</p>
+<p>२५३८। व्याख्यातम्। रति ग्रासम् ।</p>
+<p>२७३४। पूर्ववत्सनः । १।३।६२। सनः पूर्वो यो घातु- २७२६ । उद्श्वरः सकर्मकात् । १। ३। ५३। धर्ममु-</p>
+<p>स्तेन तुल्यं सन्नन्तादण्यात्मनेपदं स्यात् । एदिधिषते । शिश- चरते । उल्लङ्घय गच्छतीत्यर्थः । सकर्मकात्किम् । बाष्पसु-</p>
+<p>यिषते। निविविक्षते । पृर्ववरिकम् । बुभूपति । ‘शदेः-’ बरति । उपरिष्टाद्रच्छतीत्यर्थः ।</p>
+<p>२३६२ '२५२८' इत्यादिस्त्रद्वये 'सनो न' इत्यनुवर्ध २७२७। समस्ततीयायुक्तात् । १।३।५४। रथेन</p>
+<p>वाक्यभेदेन व्याख्येयम् । तेनेह न-शिशत्सति । मुमूर्षति । संचरते ।</p>
+<p>‘आम्प्रत्ययवत्क्रजोऽनुप्रयोगस्य’</p>
+<p>२२४० २७२८। दाणश्च सा चेचतुध्यंथें । ११३। ५५। संयू-</p>
+<p>एधांचके । र्वादाणस्ट्रतीयान्तेन युक्तादुक्तं स्यात् तृतीया चेचनुर्थ्यर्थे ।</p>
+<p>२७३४ । प्रोपाभ्यां युजेरयज्ञपात्रेषु । १।३।६४। दास्या संयच्छते । पूर्वसूत्रे 'समः' इति वष्टी । तेन सूत्रह-</p>
+<p>प्रयुङ्के । उपयुङ्के ॥ श्च खराधन्तोपर्गादिति वक्तव्यम् । यमिदं व्यवहितेऽपि प्रवर्तते । रथेन समुदाचरते । दासा</p>
+<p>उद्युङ्रे। नियुङ्के । अयज्ञपात्रेषु किम् । द्वन्द्वं न्यच्चि संप्रयच्छते ।</p>
+<p>पात्राणि प्रयुनक्ति। २७२९ । उपाद्यमः खकरणे । १। ३। ५६। खकरणं</p>
+<p>२७३६। समः क्ष्णुवः । १।३।६५। संक्ष्णुते शखम् । स्वीकारः । भार्यामुपयच्छते ।</p>
+<p>२७२७। सूजोऽनचने । १। शददा ओदनं सुद्धे । २७३०। विभाषोपयमने । १। २। १६। यमः सिच्</p>
+<p>अभ्यवहरतीत्यर्थः । ‘बुभुजे पृथिवीपालः पृथिवीमेव किहा स्पादिवाहे। रामः सीतामुपायत-उपायंस्त वा ।</p>
+<p>केवलाम्' 'वृद्धो जनो दुःखशतानि भुङ्के'। इहोपभोगो उद्वोढेस्यर्थः । गन्धनाङ्गे उपयमे तु पूर्वविप्रतिषेधान्निसं</p>
+<p>भुजेरर्थः । अनवने किम् । महीं भुनक्ति । कित्त्वम् ।</p>
+<p>२७३८। णेरणौ यत्कर्मणौ चेत्स कर्ताऽना- २७३१। ज्ञाश्चस्मृटशां सनः । ११३१७७। सन्नन्ता-</p>
+<p>ध्याने । १। ३। ६७। ण्यन्तादात्मनेपदं स्यादणो या किया नामेषां प्राग्वत् । धर्मं जिज्ञासते । ग्रुश्रूषते । सुस्मूर्षते ।</p>
+<p>सैव चेत् ण्यन्तेनोच्येत, अणो यत्कर्मकारकं स चेण्णो कर्ता दि्दक्षते । तुल्यार्थयोगे रोषठक्षणा षष्ठी ॥ २७२३ विभाषा विप्रलापे । अप्राप्तविभाषा ॥ २७२९ खकरणं स्वीकार इति । सकरणमिखत्र चिनर्न भवति, 'समर्थानां प्रथमाद्वा' इति विकल्पात् । सकरणशब्देन भार्योस्वीकारो गृह्यते इति इत्तिकृत् । भट्टिस्तु स्तीकारमात्रेऽपि प्रायुङ्ग-'उपायंस्त महास्नाणि' इति ॥--गन्धनाङ्गे इति । पूर्वविप्रतिषेधध 'नवेति विभाषा' स्त्रे भाष्ये उक्तः ॥--नित्यं कित्त्वमिति । 'यमो गन्धने' इति पूर्वसूत्रेणेखर्थः ॥ २७३१ ज्ञाश्रुस्मृ-। 'अपहवे ज्ञः' इलादिना ज्ञाधातोः, 'अर्तिश्रुटचिभ्यश्च' इति श्रुटचिभ्यां चात्मनेपदे कृते तस्मिन्विपये 'पूर्ववत्सनः' इत्यनेन सिद्वेऽपि विपयान्तरे सन्नन्तादनेन विधीयत इति ज्ञेयम् ॥ २७३४ निविविक्षत इति । 'नेर्विशः' इत्यात्मनेपदविधानात्सन्नन्तादपि आत्मनेप- दम् ॥-सनो नेत्यनवर्त्यति । 'नानोर्ज्ञः', 'पूर्ववत्सनः' इति सूत्राभ्यामिति शेषः ॥ २७३६ समः क्ष्णुवः । 'समो गम्युच्छिक्ष्णुभ्यः' इति पठनीये पृथगस्य पाठः सन्नमंकादपि विधानार्थं इति ध्वनयन्नदाहरति संकृणुते रास्त्रमिति ॥ २७३७ भूजोऽनवने । अवनं-पालनम् , अदने इति वक्तव्ये 'अनवने' इति पर्युदासस्य प्रयोजनद्वयम्----------------------------------- स्यापि विशेषावधारणहेतुलाद्रौधादिकसैव मुजेर्ग्रहणमिसेकम् , अदनादर्थादर्थान्तरेऽप्युपभोगादौ आत्मनेपदं भवतीति द्वितीयम्, साधीनां चकारेखर्थः । 'भुज पालनाभ्यवहारयोः' इलस रुघाटेरेव प्रहणमिति 'भुजो काँटिल्ये' इलसात्तुदादेः परसैपदमेव । पाणिं विभुजति । मूलानि विभुजति ॥ २७३८ णेरणौ यत्कर्म---। आत्मनेपदमित्यधिक्रियते । इहावान्तरवाक्यानि चलारि प्रतीयन्ते—‘णेरात्मनेपदम्’ इत्येकं वाक्यम् , तच स्यादिखन्तेन व्याख्यातम् । ‘अणो यत्कर्म णो चेत्’ इति द्वितीयम् । कमेशब्दः कियापरः ‘कर्तरि कर्मव्यतिहारे’ इतिवत् । तथा च-अणौ या किया सेव ण्यन्ते चेदिखर्थः । एवं स्थिते फलितमाह- सैं उ चेद् ण्यन्तेनोच्यतेति । 'स कर्ता' इति तृतीयं वाक्यम् । अणाविखादि चेच्छव्दान्तमिहानुवर्तते । क्रम्राब्दथात्र</p>
+<p>सिद्धान्तकौमुदी ।</p>
+<p>ि उत्तरार्थे-- ଚନ୍ଦ</p>
+<p>तङ्, द्वितीयामादाय क्रियासाम्यात्, प्रथमायां कर्मणो भव- स्यान त्वाध्याने । 'णिचश्च' २५६४ इति सिद्धेऽकर्त्रभि- प्रायार्थमिदम् । कर्त्रभिप्राये तु 'विभाषोपपदेन-' २७४४</p>
+<p>स्येह कर्तृत्वाच । एवम् आरोहयते हसी-इलप्युदाहरणम् ।</p>
+<p>आरोहन्ति हस्तिनं हस्तिपकाः (१) । न्यग्भावयन्तीत्पर्थः । इति विकल्पे 'अगावकर्मकात्-२७५४ इति परसौपदे च</p>
+<p>ततः---आरोहति हस्ती (२) । न्यग्भवतीत्यर्थः । ततो णिच्- परवात्मासे पूर्वविप्रतिषेधेनेदमेवेष्यते । कर्तृस्यभावकाः</p>
+<p>आरोहयन्ति (३)। आरोहन्तीखर्थः। ततः-आरोहयते(४)। कर्तृस्थकियाश्चोदाहरणम् । तथा हि--पद्यन्ति भवं</p>
+<p>न्यग्भवतीत्पर्थः । यद्वा—‘पश्यन्ति’</p>
+<p>‘आरोहन्ति’ भक्ताः(१)। चाक्षुषज्ञानविपयं कुर्वन्तीत्यर्थः। प्रेरणांशत्यागे-</p>
+<p>इति (१) प्रथमकक्ष्या प्राग्वत् । ततः कर्मण एव हेतुत्वा- पश्यति भवः (२)। विषयो भवतीत्यर्थः। ततो हेतुमण्णिच्,</p>
+<p>रोपाण्णिच्—‘दर्शयति भवः । आरोहयति हस्ती’ (२) । दुर्शयन्ति भवं भक्ताः (३) । पश्यन्तीत्पर्थः । पुनर्ण्थर्थस्यावि-</p>
+<p>पइयतः, आरोहतश्च प्रेरयतीत्पर्थः । ततो णिज्भ्यां वक्षायां-दर्शयते भवः (४)। इह प्रथमवृतीययोरवस्थयोर्द्धि-</p>
+<p>तत्प्रकृतिभ्यां च उपात्तयोरपि प्रेषणयोस्त्यागे—‘दुर्शयते । तीयचतुर्थ्योश्च तुल्योऽर्थः । तत्र तृतीयकक्ष्यायां न तङ्घ, क्रिया-</p>
+<p>आरोहयते’ (३) इत्युदाहरणम् । अर्थः प्राग्वत् । अस्मिन्पक्षे साम्येऽप्यणौ कर्मकारकस्य णौ कर्तृत्वाभावात् । चतुर्थ्यां तु</p>
+<p>द्वितीयकक्ष्यायां न तङ्, समानक्रियात्वाभावात्, णिजर्थ- कारकविशेषपरः, शब्दाविकाराश्रयणात । तदेतज्ञाचष्टे---अणौ यदित्यादिना स्यादित्यन्तेन । 'अनाध्याने' इति वाक्यानतरं व्याचष्टे--न त्विति । आध्यानम्-उत्कण्ठापूर्वकं स्मरणम् । वस्तुतस्तु पर्युदास एव लाघवादाश्रयणीयः । अस्मिन्पक्षे 'आध्या- नभन्ने' इल्पें सति फलितः-'न लाध्याने' इति नेयः । तथा च अत्र वाक्यत्रयमेवेति बोध्यम् ॥-विकल्प इति । 'परला- त्प्राप्ते' इत्युत्तरेणान्वयः ॥—पूर्वविप्रतिषेधेनेति । 'विभाषोपपदेन-' इत्यत्यावकाशः-सं यज्ञं यजति, स्वं यज्ञं यजते इलादि । णेरणाविलस्य तु-दर्शयते राजा-इलादि । तथा 'अणावकर्मकात्-' इलस्य-शेते कृष्णस्तं गोपी शाययतील्यवकाशः । ‘णेरणौ-’ इलस्य तु-लावयते केदारः खयमेवेति । तत्र हि ‘ऌ्यते केदारः’ इति द्वितीयकक्ष्यायामणावकर्मकलादिति भावः । न च 'पश्यति भवः' इतिवद्वितीयकक्ष्यायां 'छनाति केदारः' इत्येव प्रयोग इति भ्रमितव्यम् । लवनस्य कर्मणस्तकियालेन 'कर्म- वत्कर्मणा-' इति यगात्मनेपदप्रवृत्तेः । नव्यास्तु--'अणावकर्मकात्-' इत्यस्य बाधे 'दर्शयते राजा' इति भाष्यप्रयोगो मानम् । तत्र हि निवृत्तप्रेषणपक्षे दशेरणावकर्मकलाचित्तवत्कर्तृकलाच परस्मैपदप्राप्तेः ‘विभाषोपपदेन-’ इति विकल्पबाधे तु न किंचिन्मानम् । किं च ‘अणावकर्मकात्–’ इत्यस्य वाधेऽपि नास्त्येव प्रमाणम् , पूर्वोक्तभाष्यस्य परगामिनि कियाफले चरितार्थलात् । तथा च कर्तृगा• मिनि क्रियाफले परखात् ‘अणावकर्मकात्–’ इत्यस्य प्रवृत्तौ न किंचिद्वाधकमस्तीति ‘पूर्वविप्रतिषेधेनेदमेवेष्यते’ इत्येतच्चिन्त्यमि- लाहुः ॥ वस्तृतस्तु ‘णेरणौ-’ इति सूत्रस्याचित्तवत्कर्तृकेऽपि लावयते केदार इत्यादौ चरितार्थलात् ‘अणावकर्मकात्-’ इलनेन परगामिनि क्रियाफलेऽपि परलात्परसैपदे प्राप्ते ‘दर्शयते राजा’इति भाष्यप्रयोगबलात्पूर्वविप्रतिषेधाभ्युपगमेन ‘णेरणौ—’ इत्यात्म- नेपदप्रवृत्तावपि 'आत्मार्थ दर्शयते' 'खार्थं दर्शयते' इलादौ परलात् 'विभाषोपपदेन-' इलस्य प्रवृत्तौ न किंचिद्वाधकमस्ति ॥ ततोऽपि परलात् 'अणावकर्मकात्-' इति परसैपदमेव स्यादिति तद्वाधेन पूर्वविप्रतिषेधे स्वीकृते 'विभाषोपपदेन-' इत्य- स्याप्यर्थात्पूर्ववित्रतिषेधेन बाधो जात एवेति चेत्, एवं तर्हि दर्श्वयते राजेति भाष्यप्रयोगस्य केवले चरितार्थलात्सोपपद- प्रयोगे 'अणावकर्मकात्-' इति परसैपदमेवास्तु, तत्रापि पूर्वविप्रतिषेधेन 'णेरणौ' इत्यस्य प्रवृत्तौ मानाभावादिति दिक् ॥ 'कर्मवत्कर्मणा-' इलग्नेन गतार्थलशङ्कां निरस्यति-कर्त्तृस्थभावका इति । अपरिस्पन्दनसाधनसाध्यो धालर्थो भावः । सपरिस्पन्दनसाधनसाध्या तु कि.या । साधनं=कारकं, तत्साध्यलादालर्थस्य ॥ ननु 'नृत्यन्तं भवं पर्यति' इत्यत्र हरोः कर्तृस्य- भावकता न स्यात् किं तु कर्तृस्थकियकतैव स्यात् । न च साधनशब्देन लकारवाच्यं कारकं विवक्षितमिति वाच्यम् । रत्स- न्भवः पश्यतीखत्र तहोषतादवस्थ्यादिति चेत् । अत्राहुः---आरोहणादौ सपरिस्पन्द एव देवदत्तादिर्यथा साधनं तथा दर्शनश्रवणादौ न भवति किंतु स्पन्दनरहितोऽपीति नोक्तदोष इति । कर्तृस्थभावकमुदाहरति-पदयन्तीति ॥- प्रेरणांशेति । सौकर्यविवक्षयेति भावः । तत इति । खक्तप्रेरणांशकाद्धातोरित्यर्थः ॥—पुनर्ण्यर्थस्यत्यादि । न चैवं णिजपि गच्छतीति 'दर्शयते भवः' इति न सिध्येदिति वाच्यम् । उपायनिवृत्तावप्युपेयानिवर्त्तनादिति केयटोक्तेः । एवं च खार्थ एव णिजिति पर्यवसानादाह-दितीयचतुर्थ्योरिति ॥-तुल्योऽर्थ इति । न्यूनाधिकभावरहितः ॥- तत्र तृतीयेति । प्रथमादितीययोस्तु ण्यन्तलाभावात् तङः प्रसक्तिरेव नास्तीति भावः ॥-- कियासाम्येऽपीति । प्रथमकक्षया सहेखर्थः ॥-दितीयामादायेति । अणौ या किया सैव चेद् ण्यन्ते इत्यस्य न्यूनाधिकमावव्यवच्छेदप- रलमभ्युपेलेदमुक्तम् । यदा लधिकव्यवच्छेदमात्रपरलमभ्युपगम्यते तदा प्रथमामादाय तत्संभवति । इदानीं कर्तृस्य- कियाकमुदाहरति-एवमित्यादिना॥-आरोहति हस्तीति । प्रेषणांशलागे</p>
+<p>उदाहरणमिदम्</p>
+<p>॥—ततो णिजिति । निष्टत्तप्रेषणाद्धातोः प्रेषणांशविवक्षायां णिजित्यर्थः ॥ पुनर्ण्यर्थस्याविवक्षायामुदाहरणमाह—आरोहयते इति । एवं निजनप्रेयगपश्चपन्न देवनीन यारोपितप्रेषणपक्षमाह-यद्वेति ॥-हेतुत्वारोपादिति प्रयोजककर्तृतारो- पादित्यर्थः । अत्रापि सौकर्यविवक्षेव बीजम् ॥---पद्यत इति । 'पद्यतो भक्तान्' 'आरोहतो हस्तिपकान्' इति क्रमेणार्थः ॥--- आधिक्यादिति । असिन्पर्ने पौ चेत्सा क्रियेखनेन आधिक्यमात्रं व्यवच्छिद्यते न तु न्यूनलमपि । अन्यथा तृतीय- तिङन्ते आसनेपदप्रक्रिया ।</p>
+<p>तत्त्ववोधिनीव्याख्यासंवलिता ।</p>
+<p>888</p>
+<p>ङ्घामस्रोत्पादयतीलर्थः । अहिं वज्रयति । वर्जयतीलर्थः । स्याधिक्यात् । अनाध्याने किम् । सरति वनगुल्मं</p>
+<p>'लियः संमाननशालीनीकरणयोश्च' २५९२। कोकिरुः । सारयति वनगुल्मः । उत्कण्ठापूर्वकस्मृतौ</p>
+<p>व्याख्यातम् । विषयो भवतीत्पर्थः ।</p>
+<p>२७४०। सिथ्योपपदात्कृञोऽभ्यासे । १। १। १। ‘भीस्म्योहेंतुभये’ २५९४। व्याख्यातम् ।</p>
+<p>‘णेः’ इत्येव । पदं मिथ्याकारयते । स्वरादिदुष्टमसकृदुचा- २७३९ । गृधिवञ्च्योः प्रलम्भने । १। ३। ६९। प्रता-</p>
+<p>रयतीत्पर्थः। मिथ्योपपदात्किम् । पदं सुष्टु कारर्यात । रणेऽर्थे ण्यन्ताभ्यासाभ्यां प्राग्वत् । साणवकं गर्धयते</p>
+<p>अभ्यासे किस् । सकृत्पदं मिथ्या कारयति । वज्जयते वा । प्रलम्भने किस् । श्वानं गर्धयति । अभिका-</p>
+<p>'खरितजितः कर्त्रभिप्राये कियाफले' २१५८। कक्षायामपि तङ् न स्यात् । प्रकृत्युपात्तप्रेषणांशस्य लागेन न्यूनतायाः सत्त्वादिति भावः ॥ णेरिति किम् १ पश्यलारोहती- सादिनिवृत्तप्रेषणान्माभूत् ॥ न च 'णौ चेत्' इति श्रुतलात् ण्यन्तादेव सादिति वाच्यम् । अणाविससापि श्रुतलात् । तस्या- प्रिमयोगार्थमवर्यं कर्तव्यस्य स्पष्टार्थमिहैव कर्तुमौचित्याच ॥ अणौ या किया सैव चेण्ण्यन्ते इति किम् १ दर्शयति भवः, आरोहयति हस्ती-इत्यध्यारोपितप्रेषणपक्षे द्वितीयकक्षायां मा भूत् । कथं तर्हि 'करेणुरारोहयते निषादिनम्' इति माधप्रयोगः, ‘स सन्ततं दर्शयते गतस्मयः कृताधिपत्यामिव साधुवन्धुताम्’ इति भारविप्रयोगश्च संगच्छत इति चेति । अत्राद्यः--- ‘णिचश्च’ इसनेन कियाफले कर्तृगामिनि तङ्, न तु प्रकृतसूत्रेणेति ॥ अणौ यत्कर्म कारकं णौ चेत्स कर्तेति किम् १ दर्श- यन्ति भवमिति निवृत्तप्रेषणपक्षे तृतीयकक्षायां माभूत् ॥-स्मरति वनगुल्ममिति । पक्षद्वयेऽपीयं प्रथमकक्ष्या ॥- स्मरयति वनगुरुम इति । निइतप्रेषणपक्षे चतुर्थकक्ष्येयम् । अध्यारोपितपक्षे तु तृतीयकक्ष्येति ज्ञेयम् । केचित्तु-एत- त्सूत्रस्थे भाष्ये दर्शयते मृत्यान् राजेत्युदाहरणं, स्तरयत्येनं वनगुत्म इति प्रत्युदाहरणं च दृश्यते । ततश्च अध्यारोपितप्रेष- णपक्षे द्वितीयकक्ष्यायामेवानेनात्मनेपदं भवति न तु तृतीयकक्ष्यायामिति प्रतीयते । तथा च कर्मपदमावर्स तस्य कियावा- चिलं स्वीकृत्याणौ या किया सैव चेण्ण्यन्तेनोच्येतेति वाक्यान्तराभ्युपगमेऽप्येवकारेणाधिक्यं न व्यवच्छिद्यते किं तु न्यूनतैवेलस्मादेव भाष्यादवगम्यते । एवं च 'दर्शयते भवः' 'आरोहयते हस्ती' इति कर्मप्रयोगरहितं मूलप्रन्थस्योदाहरणं, 'स्सरयति वनगुन्मः' इति त्रत्युदाहरणं च भाष्यविरुद्धमेवेत्याहः ॥ अन्यैस्लविवक्षितमिह कर्मेत्युक्लाऽत्र मूळग्रन्थाविरोधेनैव भाष्यग्रन्थः समर्थितः । तेषामयमाद्यायः---गमीरायां नद्यां घोप इलत्र गभीराभिन्ननद्यासिति गभीरनदीपदार्थयोरमेद- बोधानन्तरं तीरलक्षणायां तीरस्य गभीरलाभावात्, नद्यास्त गभीरलेऽप्येकदेशान्वयासंभवाच अनर्थकमपि गभीरायामिति पदं प्राथमिकबोधमादाय सार्थकं यथा तद्वदिहापि अध्यारोपितप्रेषणापक्षे द्वितीयकक्ष्यायां कर्मण्यन्वितं, ततो णिजर्थस्येव कर्म- गोऽपि लागे णिचः कर्मपदस्य च प्राथमिकवोधमादाय सार्थक्यम् । खबोध्यसंबन्धो उक्षप्रेत्वज्युग्तन्त्रत् । विशिष्टवाक्या- र्थस्य चेह बोध्यलेन तत्संबन्धस्य बोधकतारूपस्य वाक्ये सत्त्वात् । एषैवार्थवार्दैः प्राइस्टरलक्षतायां गतिः । अन्यथा ‘वायव्यं श्वेतमालमेत भूतिकामः’ इत्यादिविधिवाक्यस्य योऽर्थवादः-‘वायुवैं क्षेपिष्ठा देवता, वायुमेव स्वेन भागधेयेनोपधा- वति' 'स एवैनं भूतिं गमयति' इलादिः, तत्र 'वायुमेव खेन भागधेयेन' 'स एवैनम्' इलादिरूपस विभक्तिभेदेन प्रयोगस बैयर्थ्य स्यादिति ॥ नन्वेतत्सूत्रस्योदाहरणं प्रत्युदाहरणं च यथाश्रुतभाष्यानुसारेण सकर्मकमेवास्तु, किमनेन विद्यमानकर्मणोऽविव- क्षितलोपपादनक्रेशेन १ इति चेत् । मैवम् । निवृत्तप्रेषणपक्षे दर्शयते भव इत्याद्युदाहरणस्य प्रत्युदाहरणस्य च कर्मरहितस्य स्त्रीकर्त- व्यतया तदैकरूप्यस्यासिमन्नपि पक्षे अकर्मकोदाहरणप्रत्युदाहरणयोः सिद्धये कर्मणोऽविवक्षितलव्याख्याया उचितलात् । किंच 'कमैवत्कर्मणा-' इत्यनेनैव सिद्धे कर्तृस्थभावकियार्थ सूत्रमिति भाष्यग्रन्थत्वारस्यादप्यकर्मकमेवोदाहरणं प्रत्युदाहरणं चायाति । न च 'कर्मवत्कर्मणा -' इति सुत्रे तुल्यशब्देनापि कर्मस्थक्रियातो न्यूनतैव व्यवच्छियते न लाधिक्यमिति स्तीकृते नास्ति भाष्यप्रन्थस्वारस्यभङ्ग इति वाच्यम् । तथा हि सति ‘कर्मवत्कर्मस्थकियः’ इत्युक्तेऽपि ‘कर्मस्था किया यस्य कर्तुः स कर्ता कर्मवत्’ इखर्थलाभात् तत्समीहितसिद्धौ कर्मणा तुल्यकिय इखस्य वैयर्थ्यापत्तेः । द्वितीयकक्ष्यायां भवे हस्तिनि च विषयत्वापादनविषयप्रेरणायाश्च न्यग्भवनविषयकप्रेरणायाश्च कमेण सत्त्वेऽपि विषयत्वापत्तिरूपाया न्यग्भवनरूपायाश्च कर्मस्थक्रियायाः सत्त्वात् । यदि तु 'कर्मणा तुल्यक्रियः' इत्येतत्सार्थक्याय तुल्यशब्देनात्र न्यूनाधिकव्यवच्छेदः क्रियत इत्युच्यते, तदा ‘कर्मवत्कर्मणे’ति सूत्रस्य द्वितीयकक्ष्यायामप्रवृत्तेः ‘कर्मवत्कर्मणेखनेनेव सिंढे’ इत्यादिभाष्यग्रन्थस्वारस्यभङ्गो भवस्येव । ततश्च अध्यारोपितप्रेषणपक्षे तृतीयकक्ष्यायामेवोदाहरणम् , न तु द्वितीयकक्ष्यायामित्यभ्युपगन्तव्यम् ॥ एतेनाध्यारोपितप्रेषणपक्षे णौ चेत्सा क्रियेखनेनाधिक्यमात्रं व्यवचिछद्यते न्यूनलं नेखत्र विनिगमनाभावात्र्यूनलव्यवच्छेद एव सीकृते, द्वितीयकक्ष्यायां तङ् दुर्वार इति न्यूनाधिकव्यवच्छेद एव प्राह्यरतेन कक्ष्याचतुष्टयपक्ष एव साधीयानिति वदन्तः परास्ताः । दर्शयते मुल्यान् राजेति भाष्योदाहरणबलेन अध्यारोपितपक्षस्यैव प्रबलखादिति दिक् ॥ २७३९ गृधि- वञ्चयोः प्रलम्भने । अर्क्त्रभिप्रायार्थ आरम्भः ॥ २७४० मिथ्योपपदात्क्वजोऽभ्यासे । इह करोतिरुचारणार्थ- लादकर्मकः । उच्चारणं-निःसरणम् । ण्यन्तस्तूचारणवृत्तिः सकर्मकः ॥--- उच्चारयतीति । निःसारयतीत्वर्थः ।</p>
+<p>सिद्धान्तकौमुदी । 882</p>
+<p>उत्तरार्धे- यजते। सुनुते । कर्त्रभिप्राये किम् । ऋत्विजो यजन्ति,</p>
+<p>तत्र 'कर्मवत्कर्मणा-' २७६६ इत्यात्मनेपदेन परेणास्य सुन्वनित ।</p>
+<p>बाधात् । शास्त्रातिदेशपक्षे तु 'कर्तरि शप्' २१६७ इत्यतः</p>
+<p>‘रोषात्’- २१५९ इत्यतश्च कर्तृंग्रहणद्वयमनुवर्त्त ‘कतैंव यः २७४१ । अपाइदः । १।३।७३। न्यायमपवदते ।</p>
+<p>कर्ता न तु कर्मकर्ता तत्र' इति व्याख्येयम् । कर्त्रभिप्राय इत्येव, अपवद्ति । ‘णिचश्च’ २५६४। कारयते।</p>
+<p>२७४६। अभिप्रत्यतिभ्यः क्षिपः । १।३।८०। 'क्षिप २७४२। समुदाङ्भ्यो यमोऽग्रन्थे । १।३।७५।</p>
+<p>प्रेरणे' स्वरितेत् । अभिक्षिपति । ‘अग्रन्थे’ इति च्छेदः । वीहीन्संयच्छते । भारमुद्यच्छते ।</p>
+<p>२७४७। प्राद्धहः । १।३।८१। प्रवहति । वस्त्रमायच्छते । अग्रन्थे किम् । उद्यच्छति वेदुम् ।</p>
+<p>२७४८। परेर्मुषः । १।३।८२। परिमृष्यति । भौवा- अधिगन्तुमुद्यमं करोतीत्यर्थः । कर्त्रभिप्राये इत्येव ।</p>
+<p>दिकस्य तु-परिमर्षति । इह 'परेः' इति योगं विभज्य २७४३। अनुपसगॉज्ज्ञः ।१।३।७६। गां जानीते।</p>
+<p>‘वहेः’ अपीति केचित्। अनुपसर्गांकिम् । स्वर्गं लोकं न प्रजानाति । कथं तर्हि</p>
+<p>२७४९ । व्याङ्परिभ्यो रमः । १। १।८३। विरमति । भट्टिः--- ‘इत्थं नृपः पूर्वमवाललोचे ततोऽनुजज्ञे गमनं</p>
+<p>२७५० । उपाच्च । १।३।८४। यज्ञदृत्तसुपरमति । सुतस्य' इति ? कर्मणि लिद् । 'नृपेण' इति विपरिणामः ।</p>
+<p>उपरमयतीत्यर्थः । अन्तर्भाविण्यर्थोऽयम् । २७४४। विभाषोपपदेन प्रतीयमाने । १।३।७७। ‘स्वरितजित-’ २१५८ इत्यादिपञ्चसूत्र्या</p>
+<p>२७५१ । विभाषाऽकर्मकात् ।१।३।८५। उपाद्रमे-</p>
+<p>यदात्मनेपदं विहितं तत्समी भोचारितेन पदेन क्रियाफलस कर्तृगामित्वे</p>
+<p>रकर्मकात्परसैपदं वा । उपरमति-उपरमते वा । निवर्तत द्योतिते ना स्यात् । स्वं यज्ञं यजति-यजते वा । स्वं कटं</p>
+<p>इत्यर्थः । करोति-कुरुते वा। स्वं पुत्रमपवदति-अपवदते वा। स्वं</p>
+<p>२७५२। बुघयुधनज्ञजनेङ्मुद्रुस्रभ्यो णेः । १।३। यज्ञं कारयति-कारयते वा । स्वं वीहिं संयच्छति-</p>
+<p>८६ । एभ्यो ण्यन्तेभ्यः परसौपदं स्यात् । 'णिचश्च' २७६४ संयच्छते वा । स्वां गां जानाति-जानीते वा ।</p>
+<p>इत्यस्यापवादः । बोधयति पद्मम् । योधयति काष्ठानि ।</p>
+<p>॥ इत्यात्मनेपदप्रक्रिया ॥</p>
+<p>नाशयति दुःखम् । जनयति सुखम् । अध्यापयति वेदम् ।</p>
+<p>प्रावयति, प्रापयतीत्यर्थः । द्रावयति, विलापयतीत्वर्थः । अथ तिङन्ते परसौपदप्रक्रिया।</p>
+<p>स्रावयति, स्वन्दयतीत्यर्थः । ‘रोषात्कर्तरि परसौपदम्’ २१५९ । अत्ति ।</p>
+<p>२७५३। निगरणचलनार्थंभ्यस्त । १।३।८७। निगा- २७४५ । अनुपराभ्यां कुञः । १।३।७९। कर्तृगेऽपि</p>
+<p>रयति । आशयति । भोजयति । चल्लयति । कम्पयति ।</p>
+<p>🛞 अदेः प्रतिषेधः । आदयते देवदत्तेन । ‘गतिबुद्धि-’ फले गन्धनादौ च परसौपदार्थमिदम् । अनुकरोति । पराकरोति । 'कर्तरि' इत्येव, भावकर्मणोर्मा भूत् । न चैव-</p>
+<p>५४१ इति कर्मःवम् ‘अ आदिखाद्योर्न’ इति प्रतिषिद्धम्। मपि कर्मकर्तरी प्रसङ्गः,</p>
+<p>कार्यातिदेशपक्षस्य मुख्यतया</p>
+<p>‘निगरणचलन-’ २७५३ इति सुत्रेण प्राप्तस्यैवायं निषेधः। असङ्घदुचारणे तु धातोर्लक्षणा, आत्मनेपदं तु द्योतकं, तेनैव द्योतितलात् ‘निल्यवीप्सयोः’ इति न द्विवैचनम् ॥------------------------------------ यजन्तीति । दक्षिणादिकं तुन यागफलम् । खर्गकामो यजेतेत्यादिना खर्गाद्युदेशेन यागादिविधानात्खर्गादिरेव फलमिति भावः ॥ २७४२ समुदाङ्भ्यो-। 'आबो यमहनः' इत्येव सिद्धे आब्पूर्वकस्य वचनं सकर्मकार्थमिति ध्वनयन्नुदाहरति-वस्त्रमायच्छत इति॥ २७४३ अनुपसर्गाज्ज्ञः। 'अकर्मकाच' इत्येव सिद्धे सकर्मकार्थ आरम्भः ॥ २७४४ विभाषोपपदेन-। उपपदेन फलस्य कर्तृगामिले द्योतिते तङोऽप्राप्तावप्राप्तविभाषेयम् । कर्तृगामिनि कियाफले निले प्राप्ते प्राप्तविभाषेलन्ये ॥--सं यञ्च- मिति। खमित्युपलक्षणम् । खार्थं यज्ञं यजति । आत्मार्थं यज्ञं यजति इत्यावपि बोध्यम् ॥ इत्यात्मनेपदप्रक्रियाप्रकरणम् ॥ शेषात्कर्तरि---॥ 'अनुदात्तक्ति-' इत्यादिष्वात्मनेपदमेवेति नियमान्न तत्र परसौपदस्य संभवः । तथा च कर्तरि परसैपदमिखनेन परसैपदमेवेति नियमिते तद्भिज्ञानामेव तद्भविष्यतीति शेषग्रहणं स्पष्टप्रतिपत्त्यर्थमिखाहुः । 'अनुदात्तब्तिः-' इत्यादिष्वेवात्मनेपर्मिति नियमात् ‘शेषात्कर्तरि--’ इत्यनेन परस्मैपर्मेव तत्र भविष्यतीति परस्मैपर्ग्रहणं स्पष्टप्रतिपत्त्यर्थमिति केचित् ॥ २७४५ अस्य बाधादिति । ‘अनुपराभ्यामू-’ इलस्पेलर्थः । अत एव ‘कर्मवत्कर्मणा-’ इति सूत्रे कार्यातिदेशो- Sयमिति वक्ष्यति । शास्त्रातिदेशपक्षे 'कर्मवत्कर्मणा-' इत्यनेनात्मनेपदं न विधीयते किं तु तद्विधायकं 'भावकर्मणोः' इति शास्त- मतिदित्र्यते, तस्य च पूर्वलात्परेण 'अनुपराभ्याम्-' इलनेन बाधमाशङ्गाह-शास्त्रातिदेश इत्यादि ॥ २७४६ स्वरि- हे दिल्ल । तथा च कर्तृगामिनि कियाफलेऽपि परसैपदार्थः सूत्रारम्भ इति भावः ॥ २७४८ परेर्म्ट्रषः । खरितलात्पदद्वये प्राप्तेऽ- यतारम ॥---पहिंद भेत. ति 'आ घ्यादा' इति वैकल्पिकलाणिजभावः ॥ २७५० उपाच । 'व्याङ्पर्युपेभ्यः-' इति नोक्तम्, उत्तरफन उन्त्य नेवाउदात्तर्भया स्यादिति ॥ २७५३ निगरणचलनार्थं भ्यश्च । निगरणं-भक्षणम् । युदुसूणां चलनार्थानाम-</p>
+<p><em>Scan pages 461–468 of the <a href="https://archive.org/details/wg1054">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p461-1">
+<p>रूपसिद्धर्थमिति भावः ॥--मात्रनुहरतीति । सादश्यमात्रमत्र विवक्षितं न तु प्रकारताच्छील्यम् ॥ २६८८ गजोऽपकिर-&#160;<a class="footnote-backref" href="#fnref:p461-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-44.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 40. तिङन्ते कण्डादयः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+40. तिङन्ते कण्डादयः
+</div>
+</div>
+</a>
+<a href="chapter-46.html" class="md-footer__link md-footer__link--next" aria-label="Next: 42. अथ तिङन्ते भावकर्मप्रक्रिया">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+42. अथ तिङन्ते भावकर्मप्रक्रिया
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,493 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-in-ernet-dli-2015-354653-text/chapter-14.html">
+<link rel="prev" href="chapter-13.html">
+<link rel="next" href="chapter-15.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. তব্যয়শব্দপ্রকরণম্ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. তব্যয়শব্দপ্রকরণম্
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Siddhanta Kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. সংজ্ঞাপ্রকরণম্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. পরিভাষাপ্রকরণম্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. অচসন্ধিঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. উদ্রসন্ধিঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. আহলবিঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. হলসকিঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বিসগসন্ধিঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ষাদিসন্ধি প্রকরণম্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. অজন্তপুৎ লিঙ্গ প্রকরণম্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. অজন্তন্ত্রীলিঙ্গন্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. অজন্তক্লীবলিঙ্গপ্রকরণম্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. হলন্তপুৎলিঙ্গ প্র পম্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. হলন্তক্লীবলিঙ্গপ্রকরণম্-
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. তব্যয়শব্দপ্রকরণম্
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-14.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. তব্যয়শব্দপ্রকরণম্
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 তব্যয়শব্দপ্রকরণম্
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ন্ত্রী প্রত্যয় প্রকরণম্
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 তব্যয়শব্দপ্রকরণম্
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14">Chapter 14: তব্যয়শব্দপ্রকরণম্<a class="headerlink" href="#chapter-14" title="Permanent link">&para;</a></h1>
+<h2 id="141">14.1 তব্যয়শব্দপ্রকরণম্<a class="headerlink" href="#141" title="Permanent link">&para;</a></h2>
+<p>তব্যয়শব্দপ্রকরণম্।</p>
+<p>১। স্বরাদিনিপাতমব্যয়ম্। ১।১।৩৭</p>
+<p>স্বরাদয়ো নিপাতাশ্চাব্যয়সংজ্ঞা: স্থ্যঃ। স্বর্, অন্তর্, প্রাতর্, পুনর্, সমুতর, উচ্চৈস, নীচৈস্, শনৈস্, ঋধক্, ঋতে, যুগপৎ, আরাৎ, পৃথক্, ছস্. শ্বস্. দিবা, রাত্রো, সায়ম্, চিরম্, মনাক্, ঈষৎ, জোষম্, তৃষ্ণীম্, वहिम्, अवम्, नमग्ना, निकषा, अग्नम्, दूथा, नक्तम्, नक्ष्, टिर्ली, टेक्वा, अक्वा, সামি. বৎ. ব্রাক্ষণবৎ ক্ষত্রিয়বৎ, সনা, সনৎ, সনাৎ, উপধা, তিরস্, অন্তরা, অন্তরেণ, জ্যোক্, কম্, শম্, সহসা, বিনা, নানা, স্বস্তি, স্বধা, অলম্, বষট্, শ্রোষট, বোষট, অন্তৎ, অস্তি, উপাংশু, ক্ষমা, বিহায়সা, দোষা, মুষা, মিথ্যা, মুধা, পুরা, মিথো, মিথস্, প্রায়স্, মুহুস্, প্রবাহুকম্, প্রবাহিকা, আর্য্যহলম্, আভীক্ষম্, সাকম্, সার্দ্মম্, নমস্, হিরুক্, ধিক্, অথ, অম্, আম্, প্রতাম্, প্রশান্, প্রতান্, মা, মাঙ্। আকৃতিগণোহয়ম্ (ক) চ, বা, হ, অহ, এব, এবম্, নূনম্, শশ্বৎ, যুগপৎ, ভূয়স্, কুপৎ, কুবিৎ, নেৎ, চেৎ, চণ, কচ্চিৎ, যত্র, নহ, হন্ত, মাকিঃ, মাকিম্, নকিম্, নকিঃ, মাঙ্, নঞ্, যাবঁৎ, তাবৎ, হৈ, দৈ, দৈ, রৈ, শ্রোষট, বোষট, স্বাহা, স্বধা, তুম্, তথাহি, খলু, কিল, অথ, স্নষ্ঠু, স্ম, আদহ, উপসর্গবিভক্তিস্বরপ্রতিরপকাশ্চ, व्यवम् उम् वरः यूः, वरिक्रीता, व, वा, इ, त्रे, फें, छे, এ, . . . . . . . . . . . . . . . . .. শুকম্, স্থাকথাচ, পাট্, প্যাট্, অঙ্গ, হৈ, হে, ভোঃ, অয়ে, ঘ, বিষু, একপদে, পুৎ, আতঃ। চাদিরপ্যাকৃতিগণঃ। ১। স্বরাদয়শ্চ নিপাতাশ্চেন্ডি সমাহারম্বন্থঃ। নমু চাদিখেব স্বরাদীন পঠিড়া প্রকৃতস্ত্রং পরিত্যজ্ঞা ভদ্ধিতশ্চাসব্বেত্যাদি স্কৃতভুষ্টমমপি চাদয়োহমৰ্ইত্যস্নাদ উদ্ধিং কুডাব্যমপ্রদেশেষু নিপাতশব্দেনৈব ব্যৰহ্ৰিয়তামিতি চেন্ন। স্বস্তি বাচয়তি, স্বঃ পশুতি, স্বঃ পততীত্যাদৌ কৰ্মাদিকায়কযোগেন সত্ত্বাচকত্বাৎ তেৰা: নিশাতসংজ্ঞানাপতেঃ। চাদীনা: অসব্বাচিনামেব নিপাতসংজ্ঞান ডু সত্ববাচিনাম্। ব্যাদীনা: ত সন্ধৰাচিনামসন্ধৰাচিনাং চাব্যয়সংজ্ঞেষাত ইতি ব্যবস্থানাপত্তেন্চ। তথা প্ৰাগ্ৰীধরান্নিপাতাঃ স্বরাদীনি চাদরোংসম্বইতি স্বত্র্যতাম। তথা হি সতি স্বরাদীনাং সত্ববচনানামপি নিপাতসংজ্ঞা সেংস্থতীতি চেন্ন। (ক) কামম, প্রকামম, ভূয়স, সাপ্রতম, পরমম্, সাক্ষাৎ, সাচি, সত্যম্, মঞ্জু, আভি, সম্বদ্, অবশুষ্, সপদি, বলবৎ, প্রাহুস্, আবিস্, অনিশম্, নিত্যদা, অজন্রম্, রোগসী, ওম্, ভুং, ভুবং, খটিতি, খগিতি, তরসা, হন্ঠু, হুষ্ঠু, হু, অঞ্জনা, মিথু, ভাজক্, চিরায়, চিররতিিায়, চিরস্ক, চিরস্ক, চিরস্ক, हित्रन, हित्रां९। व्यल्डम्, व्याग्र्यरु, व्यन्नम्, द्रात्न, वत्रम्, द्रुपि, रापि, राउ९, आंरहांचि९, माम्, क्रम्, শুকম, অনুকম, শশ্বৎ, ব, দিষ্টা, চটু, চাটু, হম্, ইব, আদাজে, ইত্যাদি। 205 এবং হি নিপাত একাজনাঙিতি প্রগৃহুসংজ্ঞা ব্যাদীনামণ্যেকাচাং প্রসন্ধ্যেত। তো হি ব্যাদির কিমোৎ দক্ষিণাদালিত্যদাবেকাচৌ তদ্ধিতৌ কনপভূতর একাচ: কুৎপ্রত্যরাশ্চ সস্তি। তসিলাদিত্তদ্ধিত এবাচ- পর্যান্ত ইতি হুত্রত্ত কুল্মকারসন্ধ্যাক্ষরান্ত ইতি হুত্রত চ স্বরাদিগণপঠিতত্বাৎ। যদ্যপাত্র মূলে অ্বরাদির গণস্থত্রবয়মিদং ন পঠিতং, তেথাপি প্রাচাং পাঠে ত্বস্তীত্যন্থপদমের স্ফুটীকরিষ্যতে। স্বরাদীন্দুদাহরতি। শ্বরিত্যাদিন। শ্বরিতি স্বর্গে পরলোকে চ। অন্তরিতি মধ্যে। প্রাতরিতি প্রত্যাবে। পুনরিত্যপ্রথমে বিশেষে চ। সমুতরিত্যস্তর্দ্ধানে। বরাদ্যাঃ পঞ্চ রেফান্তাঃ। তেন বর্ষ্যাতি প্রাতরত্রেত্যাদাবৃত্বং ন ভবতি। সান্তত্বে হি স্তাদেব দোব:। উচ্চৈস মহতি। নীচৈস আলে। শনৈস ক্রিয়ামান্দো। ঋধক সত্যেহপি। বিয়োগনী প্রসামী প্যলাঘবে বিত্যক্ত। খতে বর্জনে। যগপদিত্যেক কালে। আরাদ দর- সমীপয়োঃ। পৃথক ভিন্নে। হুম অতীতেহস্থি। খোহনাগতেহস্থি। দিবা দিবদে। রাত্রাবিতি নিশি। সায়মিতি নিশামখে। চিরমিতি বহুকালে। মনাক ঈষৎ ইমাবল্পে। জোষং স্থথে মৌনে চ। তৃঞ্জীমিতি মৌনে। বহিস অবস ইমৌ বাছে। সময়েতি সমীপে মধ্যে চ। নিরুষেতান্তিকে। স্বয়মিতি আক্সনেডার্থে। রখেতি ব্যর্থে। নন্তমিতি রাত্রো। নঞ্ ইতি নিবেধে। হেতাবিতি নিমিন্তে। ইন্ধেতি প্রাকাণ্ডে। অন্ধেতি ফটাবধারণয়ো:। তত্ত্বাতিশয়ন্বোরিত্যন্তে। সামীতার্দ্ধ- জ্ঞপুসিতয়ো:। বৎ। তেন তুল্যমিত্যাদিভির্কিহিতো যো বতিপ্রত্যয়: স ইহ গৃহতে। তদাহ। ব্রাহ্মণাবৎ কল্রিয়বদ ইতি। প্রত্যয়মাত্রস্ত সংজ্ঞাপ্রয়োজনাভাবাৎ প্রত্যয়ান্তমুদাহতম। যন্ত উপসগা- চ্ছন্দসি ধাৰুৰ্থে বিহিতঃ স ইহ ন গৃহুতে। যদুষ্টো নিবতো যামীত্যত সন্বধৰ্মস্ত লিকসন্ধ্যান্বয়ন্ত দর্শনাৎ। অত্র বদস্তি ডন্ধিতন্চাসব্ববিভক্তিরিতার তসিবতী ইতি বতিপ্রতারোহপি পরিগণ্যতে। তচ্চ ন কর্ত্রব্যম। স্বরাদিপাঠেনের গতার্থতাৎ। ব্রাদিয় বা বদিতি ন পঠনীয়মিতি। সনা সনৎ সনাদ এতে নিত্যে। উপধেতি ভেদে। তিরস অন্তর্জো তির্যাগর্ধপরিভবে চ। অন্তরেতি মধ্যে বিনার্থে চ। অন্তরেণেতি বর্চ্চনে। জ্যোগিতি কালভুয়ন্তে প্রশ্নে শীভ্রার্থে সম্প্রতার্থে চ। কমিতি বারিমুদ্ধনিন্দাস্থথেষু। শমিতি স্বথে। সহসেতাকি স্মিকাবিমর্শরো:। বিনেতি বর্চ্জনে। নানেতানেকবিনার্থরো:। স্বস্তীতি মঙ্গলে। স্বধা পিতৃদানে। অলং ভূষণপর্য্যাপ্তিশক্তিবারণনিষেধেয়। বষট বৌষট শ্রৌষট এতে হবিদ্ধানে। অন্তদন্তার্থে। অন্তীতি সন্তামান্। উপাংবিত্যপ্রকাশোচ্চারণরহন্তরো:। ক্ষমিতি ক্ষান্তৌ। বিহায়সেতি বিয়দর্থে। দোষেতি রাত্রৌ। মুষা মিথ্যেত্যেতৌ বিতথে। মুধেতি ব্যর্থে। ইত উদ্ধং ক্তাতোহস্থনকস্থন:। কুন্মকারসন্ধাক্ষরান্ত:। অব্যয়ীভাবশ্চেতি। গণস্তৃত্তত্বয়মষ্টাধ্যায়ীছস্ত্র্যা সমা- নার্থকমিহ ন পঠিতম। চেদপি প্রাচীনগণগাঠে তদন্তীতি বোধ্যম। বৈয়ার্থ্যং তু পরিহরিষ্যতে। পুরেত্য- বিরতে চিরাতীতে ভবিষ্যলাসলে চ। মিথো মিথস এতৌ রহঃসহার্থয়োঃ। প্রায়সিতি বাহল্যে। মুহুসিতি পুনরর্থে। প্রবাহকমিতি সমানকালে উদ্ধার্থে চ। প্রবাহিকেতি পাঠান্তরম। আর্য্যহলমিতি বলাৎকারে। শাকটায়নস্তু আর্য্যেতি প্রতিবন্ধঃ। হলমিতি প্রতিবেধবিবাদয়োরিত্যাহ। আজীক্ষমিতি পৌনঃপুঞ্চে। সাকং সান্ধমেতো সহার্ধে। নমস্ নতো। হিরুক্ বর্জনে। ধিঙ্রিন্দাভৎসনয়ো:। ইত উল্ব' তসিলাদয়ন্তদ্ধিত এধাচপৰ্য্যন্তঃ শস্তসী কৃত্বস্বচ্স্যচ্ আস্ থালোচ্যর্থান্চেতি প্রাচীনগণ- भार्ट्रश्चोजि (तांधाम । जनिनांनीजां (मत्र ग्रम्थः । शक्रमांखनिनिजा त्रज्ञ এधा क्रिजाकरेखः कृत्व क्रुका ष তक्तिठाखमखाः वर्त्तामिषु (तांक्तत्राः। ७था वस्त्रज्ञार्थाष्ट्रम्। প্রতিযোগে পঞ্চমান্তসিः। তেনৈকদিক। তদিল্চেত্যয়মণি তদিঃ। ক্রিয়াজ্যাবৃত্তিগণনে কৃত্বস্থচ্। দ্বিতিচতুর্ভ্যঃ স্থচ্। ইণ আসিরিড্যাণাদিস্থরেণ বিহিত আসি:। প্রত্নপূর্ববিখেমাথাল্ ছলসি। সম্পদ্যকর্তরি চি:। বিভাষা সাতিকাৎক্ষে। দেরে তা চেত্যেতদন্তা অপি গ্রাহা ইতি। অমৃ শেগ্রেছরে চ। আমৃ অগ্রীকারে। অম চ ছন্দসি। কিমের্স্তিঙব্যার্র্রি কাসপ্রত্যয়াদিঞ্চিষ্ঠ বিহিতা অপি অনামৌ গৃহেতে ইত্যেকে। প্রতং নয়প্রতরাং যরাচতরাং কারহামীস। অপ্রানা। প্রশান সমানার্থে। প্রতান বিস্তারে। মা মাঙএডে) নিবেধাশৰরো:। আরুতিগণ ইতি। তেনান্ডেংপি জেরা:। তথা হি। কামম। ৰাচ্ছলো। প্রকামমিতাতিশরে ভুন্ন ইতি পুনরর্থে। সাম্রাতমিতি স্থাযো। পরমিতি কিন্তুর্থে। সাক্ষাৎ প্রত্যকে।</p>
+<p>অব্যয়শব্দপ্রকরণম ৷</p>
+<p>२५२ সাচীতি তির্ব্যগর্থে। পতামিত্যদ্ধাঙ্গীকারে। বজ্ঞ আন্ত এতৌ লৈছো। সম্বৎ বর্ষে। অবশুং নিশ্চরে। উবেতি রাত্রো। ওমিত্যঙ্গীকারে ব্রহ্মণি চ। ভূরিতি পৃথিব্যাম্। ভূব ইত্যস্তরিকে। খটিতি ঝগিতি তরসা এতে শৈব্যে। হণ্ঠু প্রশংসায়াম্। হণ্ঠু নিকৃষ্টে। হং পূজায়াম্। কু ইতি কংসিতেষদর্থরো:। অঞ্চসেতি তত্বশীঘার্থরো:। মিথু ইতি দাবিত্যর্থু। অন্তমিতি বিনাশে। দ্বানে ইতিযুক্তে। বরমিতি ঈযদ্রৎকর্ষে। হুদি শুরুপক্ষে। বদি কুঞ্চপক্ষে ইত্যাদি। চাদীমুদাহরতি। চেত্রাদিনা। চেতি সমুচ্চয়াশ্বাচরেতরেতরবোগসমাহারেরু। বা স্তাদ্বিকল্পোশরোরিবার্থেহপি সমুচ্চন্নে। ছেতি প্রসিন্ধৌ। আছেতি পূজারাম্। এবেত্যবধারণে২নবক্&gt;ণ্ডৌ চ। এবমিত্যুক্তপরামর্শে। নুনমিতি নিক্ষয়ে তকে চ। শবদিতি পৌন:পক্সে। নিত্যে সহার্থে চ। যুগপদিত্যেককালে। ভয়স পুনরার্থ আধিক্যে চ। কুপদিতি প্রশ্নে প্রশংসারাং চ কুবিদিতি মুর্থ প্রশংসারাং চ। নেদিতি শঙ্কারাং প্রতিষেধবিচারসমূচ্চয়েষ্ চ। চেদিতি পদ্যর্থে। চণ্ অন্নং চেদর্থে। পামুবন্ধন্ত নিপাতৈর্য্যদ্যদিহন্ত- ক্বিল্লেচ্চেচ্নণিতি বিশেষণার্থঃ। সমুচ্চয়াদৌ ত্বন্যুবন্ধকঃ। কচ্চিদিতীষ্টপ্রশ্নে। যত্রেতি অনবক»- প্তমর্গর্শচর্য্যে । নাবকলমামি ন মর্ষরে গর্হে আশ্চর্য্যে বা যত্র ভবান বুষলং যাজরেও। নহেতি প্রত্যারস্তে। হন্তেতি হর্ষে বিষাদেংসুকম্পারাং বাক্যারন্তে চ। মাকিং মাকীং নকিরিতি ত্রয়োংপি বৰ্জনে। মাঙনঞী স্বরাদিযুক্তী। ইহ পাঠস্ত নিপাতহার্থস্তনাহ্যদান্ডজং ফলং সিধ্যতীতি কেচিৎ। তদসং। ফিট্ম্বরেণাপীষ্টসিদ্ধে:। অত্যে ডাহ:। সত্ত্বচনানামপ্যব্যয়সংজ্ঞার্থং ম্বরাদিপাঠ ইতি। তদসং। লক্ষ্মীবাচকস্তাপি মাশবন্তাবায়তাপত্রে:। তম্মাদ্রভয়ত্র পাঠন্চিন্ত্যপ্ররোজন:। যাবতা- বদেতৌ সাকল্যাবধিমানাবধারণেষু। সাকল্যে, যাবৎ কার্য্যং তাবৎ কৃতম্। অবধৌ, যাবলগন্তব্যং তাৰন্তিষ্ঠ। মানে, যাবদ্দত্তং তাবস্তুক্তম। অবধারণে, যাবদমত্রং তাবদ ব্রাহ্মণানামন্ত্রমন্ব। জৈ বিশেষ- বিতর্করোঃ। দৈ বিতর্কে। চৈ ইতি পাঠান্তরমু। রৈ দানে অনাদরে চ। রৈ করোতি দদাতীত্যর্থ:। ছং রৈ কিং করিয়সি। শ্রৌৰট বৌষট এতৌ হবির্দ্ধানে। স্বাহা দেবতান্ডো দানে। স্বধেতি পিতৃত্য:। শ্রৌষড়াদীনামনেকাচামুভয়ত্র পাঠঃ স্বরভেদার্থ:। তুমিতি তৃঙ্কারে। গুরুং তক্তত্য হংকুত্য। তথাহীতি নিদর্শনে। খলু ইতি নিবেধবাক্যালঙ্কারনিক্ষয়েয়। কিলেতি বার্ত্তায়ামলীকে চ। অথেতি মঙ্গলানন্তরারন্ত এখকাৎস্ন্র্যাধিকারপ্রতিজ্ঞাসমুচ্চয়েষ্। অয়ং স্বরাদাবণি। তেন মঙ্গলবাচকস্ত সন্ধার্থ- জেহপ্যব্যবন্থ নিধ্যতি। অতএব এহর্ষঃ, উদস্ত কুন্তাঁরথ শাতকুন্তজাশ্চতুকচাকুত্বি বেদিকোদরে। ৰথা কুলাচায় থাবনীজ্ঞজাং পুরন্ধি বর্গঃ স্নপমামভূব তামিতি। অত্র হি অথ স্নপমাংবভূবেতাত্ত মঙ্গলং লপনং চকারেতার্থঃ। নিপাতন্ত বরপেণৈর মঙ্গলং মৃদঙ্গধনিবৎ। হণ্টু বরভেদার্থং পাঠঃ। মেতাতীতে পাদপুরণে চা আদহেত্যুপক্রমহিংসাকুৎসনের। আদহ স্বধামলিত্যত্র তু পদকারা আদিতি পৃথক পদং পঠস্তি। অবদন্তমিতি। ইহ অবস্থামুপসর্গদচ উপসর্গান্ত ইতি ন ভবতি। অহমিতি হুবল্পপ্রতি- রপকমহংকারে। এবং গেয়ে কেন বিনীতৌ বামিতি। যুবামিতার্থঃ। স্থবস্তপ্রতিরপকমব্যয়ম। অস্তীতি তু তিওন্তপ্রতিরপকম্। এবং ছামন্মি বচ্মীত্যত্রামীত্যহমর্থে তিওন্তপ্রতিরপকম্। আহেত্য- ৰাচেত্যৰ্থে। আসেতি বভুবেত্যৰ্থে ইত্যাদি বোধ্যম্। অহংযুসিতি। আহং শুভমোষু স্। যদি তু দ্বাহীনাবিতি মপর্যান্তন্তাহাদেশে শেবে লোপে চ কৃতে নিপ্পন্নো বোহহংশব্দস্তস্মাছাম্প্রত্যায়: ক্রিয়েত। তর্হি হুপো লুকি অন্মহাসিতি স্থিতে মদীয় ইত্যদৈবে মপগ্যস্তস্ত মাদেশে সতি মহারিতি স্তাদিতি ভাব:। জন্তিকীরেতি। তিওস্তত্বে তু বহুত্রীহিসমাদোহয়ং নোপপদ্যতইতি ভাবঃ। অ ইতি সন্ধোধনেহধিক্ষেপে নিবেধে চ। আ ইতি বাক্যস্মরণয়ো:। ই সম্বোধনজুগুপ্সাবিস্ময়েয়। ঈ উ উ এ এ ও ও সম্বোধনে। পশু সম্যগর্থে। পশুমন্তমানা:। শুকং শৈদ্র্যে। যথাকথাচেত্যনাদরে। পাট্প্রভুতয়: সপ্ত সম্বোধনে। খেতি ছিংসাপ্রাতিলোম্যপাদপুরণের। বিষু নানার্থে। একপদে ইত্যেক স্নাদিত্যথেঁ। পুৎ কুৎসান্নামু। আনত ইতি ইতোহপীত্যর্থে। আকৃতিগণ ইতি। তদ্যথা তত্তদিতি হেতৌ। আক্ষোম্বিদ্বিকরে। সীম সর্বতোভাবে। ক্তমতিশয়ে। অনুক্ষিতর্কে। শংবদ অন্তঃকরণে আভিমুধ্যে চ। ব পাদপুরণে ইবার্থে চ। দিষ্টোত্যানন্দে। চটু চাটু প্রিরে বাক্যে। ছবিতি তৎর্গনে। ইবেতি সাদৃশ্রে। অন্ধান্থে</p>
+<p>২। তদ্ধিতশ্চাসব্ববিভক্তিঃ। ১।১।৩৮।</p>
+<p>যন্মাৎ সর্কা বিভক্তির্নোৎপদ্যতে স তদ্ধিতান্তোহব্যয়ং স্থাৎ। পরি-</p>
+<p>কর্ত্তব্যম্। ে তসিলাদয়: প্রাক্ পাশপঃ। গণনং</p>
+<p>শস্প্রভূতয়ঃ</p>
+<p>প্রাক্ ইতি ইদানীমিত্যৰ্থে। ইত্যাদি। অত্ৰ স্বরাদিচাদ্যোরাকৃতিগণবাবিশেষ্থেংশি যেৰাং নিপাতন্বর ইষ্টতে চাদির্। অন্তে তু ব্বরাদির্। ব্বরহারতাজন্তুতরত্র বোধ্যা:।</p>
+<p>১। স্বরাদিগণ ও নিপাতের অব্যয়সংজ্ঞাহর। স্বরাদি যথা। স্বর্১। আবস্তর্২। প্রাতর ৩। পুনর ৪। সহুতর ৫। উচ্চিদ্ ৬। নীচৈস্ ৭। শনৈস্ ৮। ঋষক ৯। ঋতে ১০। যুগপৎ ১১। আরাৎ ১২। পৃথক্ ১৩। হুস্ ১৪। শ্বস্ ১৫। দিবা ১৬। রাত্রৌ ১৭। সায়ম্ ১৮। চিরম্ ১৯। মনাকৃ ২০। ঈষৎ ২১। জোষম ২২। তৃষ্ণীম ২০। বহিদ ২৪। অবদ ২৫। সময়া ২৬। নিক্ষা ২৭। স্বয়ম ২৮। বুথা ২৯। নক্তম ৩০। নঞ্ ৩১। হেতৌ ৩২। ইদ্ধা ৩৩। আদ্ধা ৩৪। সামি ৩৫। বং ৩৬। ব্রান্দাণবৎ ক্ষত্রিয়বৎ সমা ৩৭। সন২ ৩৮। সনাৎ ৩৯। উপধা ৪০। তিরস্ ৪১। অন্তরা ৪২। অন্তরেণ ৪৩। জ্যোক্ ৪৪। কম্ ৪৫। শম্ ৪৬। সহসা ৪৭। বিনা ৪৮। নানা ৪৯। স্বস্তি ৫০৭ স্বধা ৫১। অলম ৫২। বষ্ট ৫৩। শ্রোষ্ট ৫৪। বৌষ্ট ৫৫। অতথ ৫৬। অন্তি ৫৭। উপাংশু ৫৮। ক্রমা ৫৯। বিছারসা ৬০। দোষা ৬১। মূষা ৬২। মিথ্যা ৬০। মুধা ৬৪। পুরা ৬৫। মিথো ৬৬। মিথস ৬৭। প্রায়স ৬৮। মুহুস্ ৬৯। প্রবাছকম্ ৭০। প্রবাহিকা ৭১। আর্য্য- হলম্ ৭২। অভীক্ষম্ ৭৩। সাকম্। ৭৪। সার্জম্ ৭৫। নমস্ ৭৬। হিরুক্ ৭৭। ধিক ৭৮। অধ ৭৯। অম্৮০। আম্৮১। প্রতাম্৮২। প্রশাম্৮০। প্রতান ৮৪। মা৮৫। মাঙ্৮৬। এইগুলি আরুতিগণ। চ ১। বা২। হত। আহে ৪। এব ৫। এবম্৬। নৃনম্৭। শখৎ ৮। যুগপৎ ৯। ভূয়দ্ ১০। কুপৎ ১১। স্থপৎ ১২। কুবিৎ ১৩। নেৎ ১৪। চেৎ ১৫। চণ্ ১৬। কচিচৎ ১৭। যত্র ১৮। নহ ১৯। হস্ত ২০। মাকিম্ ২১। মাকীম্ ২২। নকিম্ ২৩। নকীম্ ২৪। নকির্২৫। মাঙ্২৬। নঞ্২৭। যাবৎ ২৮। তাবৎ ২৯। দ্বৈ ৩০। দ্বৈ ৩১। রৈ ৩২। শ্রৌষট্ ৩৩। বষট্ ৩৪। স্বাহা ৩৫। স্বধা ৩৬। বৌষট্ ৩৭। তুম্ ৩৮। তথাহি ৩৯। থলু ৪০। কিল ৪১। অথ ৪২। হুঠু ৪৩। স্থ ৪৪। আদহ ৪৫। এবং উপসর্গ, স্থপ্, স্বর ও বিভক্তিপ্রতিরূপকের ও অবায়সংজ্ঞা হয়। উপসর্গ- প্রতিরূপক যথা, অবদত্তম্, স্থপ্-অহম্, স্বর-যুং, এবং বিভক্তি-অন্তিক্ষীরা ৪৬। 🛚 🛥 ৪৭। आ १४ : ३ १३ : जे ०० : उ ०३ : उ ०२ : এ ०३ : अ ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ०० : जे ० পশু ৫৭। শুকুম্ ৫৮। যথা ৫৯। কথাচ। ৬০। প্যাট ৬১। পাট ৬২। আঙ্গ ৬০। হৈ ৬৪। হে ৬৫। তো ৬৬। অয়ে ৬৭। ঘ ৬৮। বিষু ৬৯। এক- পদে ৭০। পু২ ৭১। আতঃ ৭২। এই গুলি চাদি। ইহারাও আরুতিগণ।</p>
+<p>অব্যয়শব্দ প্রকরণম।</p>
+<p>243 সমাসান্তেভ্যঃ। অমৃ। আমৃ। কুত্বোহর্থাঃ। তসিবতী। নানাঞাবিতি। তেনেহ ন পচতিকল্পম। পচতিরপম।</p>
+<p>৩। কুন্মেজন্তঃ। ১।১।৩৯।</p>
+<p>কুদুযো মান্ত এজন্তুম্চ তদন্তমব্যয়ং স্থাৎ। স্মারংস্মারম্। জীবসে। পিবধৈা।</p>
+<p>৪। ক্রাতোহস্থন্কস্থনঃ। ১।১।৪০।</p>
+<p>এতদন্তমব্যয়ং স্থাৎ। রুত্বা। উদেতোঃ। বিস্থপঃ। ২। সর্ব্বেতি। বচনত্রয়ান্মিকেতার্থ:। নোৎপদ্যত ইতি। কিস্তেকবচনমেবোৎপদ্যত ইতি ভাব:। তদ্বিত: কিম। এক:। দ্বৌ। ত্রয়:। অসব্বেত্যাদি কিম্। ঔপগব:। নমু পঞ্চালা: গোদৌ বরণা ইত্যাদাৰতিপ্রসঙ্গঃ। ন চ লুববোগাপ্রখ্যানাদিতি বদতাং নৈবাং তদ্বিতাস্তত্বমন্ত্রীকুতমিতি নাতিপ্রসঙ্গ ইতি বাচ্যম। এবমাপি পচতিকল্প পচতিরপমিত্যাদাবতিব্যাপ্তেদ্র র্বান্নভাদিত্যাশস্কাহ। পরিগণিতত্বর্ত্তব্যমিতি। তসিলাদয় ইতি পঞ্চমান্তসিলিতি বিহিতো যন্তসিল তদাদয়ো যাপ্যেপাশবিতি- বিহিতপাশপপ্রত্যরপর্যন্তা ইত্যর্থঃ। শস্প্রভূতর ইতি। বহুরার্থাদিতিবিহিতো বং শন্তদাদয়: সমাসান্তা ইতি হুত্রপর্যন্তা:। কুত্বোহর্থ ইতি। সংখ্যায়া: ক্রিয়াভ্যাবৃত্তিগণনে কুত্বস্থুজিতি বিহিতা: কুত্বস্থু- জাদমন্ত্র:। তদ্রিবতী ইতি। ন চ তসে: পরিগণনং ব্যর্থম্। শস্প্রভূতিত্বাদেব প্রতিবোগে পঞ্চম্যাত্ত- সিরিতাক্ত লাভালিতি বাচ্যম। ডেনৈকদিক তসিন্চেত্যেতদর্থম। তথা তন্তাবশুকড়াৎ।</p>
+<p>তেন তুল্যমিতি ৰতি:। নানাঞাৰিতি। বিনঞ্জ্যাং নানাঞ্জে নমহেতিবিহিতো। পচতিৰুদ্ধমিতি। অব্যরসংজ্ঞায়াং হি সত্যাং হপে। লুক স্তাদিতি ভাব:। ৩। অত্র মেরস্ত ইত্যেতচ্ছুত্তবাৎ কৃত এব বিশেষণম্। নতু কুদস্তস্তাঞ্চত্ত। অন্তথা প্রতামৌ প্রতামঃ। লবমাচটে গৌ ৰিপি ণিলোপে বস্তোটি বুদ্ধৌ লো: অত্রাপি প্রসন্ধ্যেতেতি ভাব:। ভব্তি ফ্রেডৎ প্রজ্যরলকণেন কুম্বস্তমেজস্তং চ প্রায়তে ইতি তদাহ। কুদ্যোমাস্ত ইতি। স্মারংস্মারমিতি শ্বরতেরাভীক্ষ্যে শস্থল্ চেতি শমূল্ বৃদ্ধি: । রপরন্থং নিতাবীপ্সরোরিতি বিত্তম্ । জীবসে ইতি । তৃমর্থে সেসেনিভাসে প্রত্যায়:। পিবধ্যৈ ইতি। তুমর্থে ইত্যনেনৈব শধ্যৈ প্রত্যায়:। পাছেতিপিবাদেশ:। বেন বিধিত্তদন্তভেত্যনেনৈৰ সিদ্ধে হতে অন্তগ্ৰহণমৌগদেশিকপ্ৰতিগন্তাৰ্থম্। তেনেহ ন। আধয়ে চিকীৰ্ধৰে। লক্ষণপ্রতিপদোক্তসন্নিপাতপরিভাব্যত্যাং সিদ্ধে তরোরনিত্যত্বজ্ঞাপনায়েদমিতি মনোরমায়াং স্থিতম। এতচ্চাব্যরাদাপস্থপ ইত্যা অব্যয়াৎ পরস্ত হলো বুগিতি যথাক্রতব্যাখ্যামভিপ্রেত্যোক্তম। অব্যয়া- ছিছিতভেতিব্যাখ্যানে ত্বাধরে ইত্যাদৌ অব্যরসংজ্ঞারামনিষ্টান্তরমূহুম্।</p>
+<p>২। যাহা হইতে সকল বিভক্তি উৎপন্ন না হয়, এতাদৃশ তদ্ধিতপ্রতান্নান্ত শব্দের জব্যরসংজ্ঞা হয়। তাহাদের প্রতিগণন কর্ত্তব্য যথা। পাশপ প্রত্যয়ের পূর্বস্থিত তসি- লাদি, সমাসাস্তের পূর্ব্বে শস্ প্রভৃতি বিভক্তি ও অম্, আম্, রুত্বোর্থ, তদি, বতি, না, নাঞ্ ইত্যাদি প্রত্যয়ান্তের অব্যয়সংজ্ঞা হয়। সেইহেতু “পচতি করং, পচতি রপম, ইত্যাদিস্থলে, অব্যয় হইবে না।</p>
+<p>৩। রুৎপ্রত্যম্বিহিত মকারাস্ত ও এজন্তশ্যব্দর অব্যয়সংজ্ঞা হয়। যথা। স্মারং- শ্বারম। জীবসে। পিবধৈ।</p>
+<p>সিকান্তকৌমুদী। રહર</p>
+<p>অব্যয়ীভাবশ্চ। ১।১।৪১।</p>
+<p>অধিহরি।</p>
+<p>৬। অক্রাদাপৃত্বপঃ। ১।৪।৮২।</p>
+<p>অব্যয়াদ্বিহিতস্থাপঃ স্থপশ্চ লুক্ স্থাৎ। তত্র। শালায়াম্। অত্র বিহিতবিশেষণাল্লেহ। অত্যুচ্চৈসোঁ। অব্যয়সংজ্ঞায়াং যদ্যপি তদন্তবিধি- রন্তি তথাপি ন গোণে। আবৃগ্রহণং ব্যর্থমলিঙ্গন্থাৎ।</p>
+<p>সদৃশং ত্রিযু লিঙ্গেযু সর্ববাস্থ চ বিভক্তিযু।</p>
+<p>বচনেষু চ সর্বেষু যন্ন ব্যেতি তদব্য য়ম্॥</p>
+<p>ইতি শ্রুতির্লিঙ্গকারকসংখ্যাভাবপরা।</p>
+<p>বষ্টি ভাগুরিরল্লোপমবাপ্যোরুপসর্গয়োঃ॥</p>
+<p>কৃত্বেতি সমানকর্ত্বরোরিত্যাদিনা জ্ঞা। উদেতোরিতি। উৎপূর্ব্বাদিশো ভাষলকরে ছেশি- ·জ্যাদিনা তোহন। বিহুপ ইতি। হুপিডুদো: কহন্।</p>
+<p>৫। অবায়সংজ্ঞ: তাৎ। ইহ লুকি মুখস্বরোপচাররোনির্ত্তী চেতি গণনং কর্ত্তব্যম্। লুকুয়ণ- হরণম্। উপাথি। অব্যয়াদিতি হুপো লুক্। মুখস্বরনিতৃত্তৌ উদাহরণম্। উপাথিমুখঃ। প্রত্যশ্বিমুখঃ। মুখ: আকমিত্যন্তরপদাস্তোদান্তত্বে প্রাপ্তে নাব্যমদিকশন্দেত্যাদিনা প্রতিবেধ: । তথা চ বহুরীহে প্রকৃত্যেতি পূর্বাপদপ্রকৃতিষর এব ভবতি। পূর্বাপদং চ সমাসম্বরেণাস্তোদান্তম। বিদর্গন্থানিকন্ত সকারত উপচার ইতি প্রাচাং সংজ্ঞা। তন্নিবৃত্তাবুদাহরণম্। উপপয়ংকারঃ। উপপয়ংকামঃ। ইহ অতঃ কৃৰমীতি প্রাপ্তং সহুং অনব্যরন্তেতি পর্যুদন্ততে। পরিগণনং কিম্। উপাগ্ন্যধীরান। ইহ স্থ্যমন্ত্রিতইতি পরাঙ্গবন ষাঠমামন্ত্রিতন্ত চেত্যাহ্যদান্তবং যথা তাৎ। পরাঙ্গবন্তাবে হি অব্যন্নানাং প্রতিবেধ উপসংখ্যান্তঃ। উপাগ্স্থধীয়ানেত্যাদো মা ভুদিতি। তথা উপাগ্নিকমিত্যাদাবৰায়সৰ্ব্বনিয়ামিত্যৰুচ্চ ন। উপকুত্তমন্তঃ। ধিতানব্য রস্তেতি বর্ত্তমানে অরুদ্বি বদজস্তস্তেতি বিহিতো যো মুম্ তন্তেই প্রতি- বেধো ন। উপকুজীভূতঃ। ইহ অস্ত চাবিতীবস্ত প্রতিবেধো ন। উত্ববিধী হি অব্যয়স্ত চাবি- তীত্ব: নেতি প্রতিষেধ উচ্যতে। দোৰাভূতমহঃ দিবাভূতা রাত্রিরিত্যত্র মা ভূদিতি। ভাদেতৎ। স্বরাদিত্বেনৈব সিদ্ধডান্তজিতক্ষেত্র্যাদি চডুংস্ত্রী ব্যর্থা। তত্ত্র হি তসিলাদিন্তজ্বিত এখাচ্পব্যন্ত ইত্যাদিনা চ্যর্থান্চেত্রন্তেনাসিপ্রত্যয়মৌণাদিকং বর্জয়িত্বা তদ্ধিতন্চাসর্ঝবিভক্তিরিতাস্তার্থ: সংগৃহুতে। কৃষকারসন্ধান্ধরান্ত ইত্যনেন কৃষেজন্ত ইত্যস্তার্থ: সংগৃহতে। জাতোহস্থন্কস্থনোহব্যরীভাবস্চেতি হুত্রময়ং তু ষরপেণৈব পঠ্যতইতি। অত্রাহ:। পুনর্বচনমনিত্যমজ্ঞাপনার্থম্। তেন প্রাগুক্তলুড্মুখন্ব- রোপচারা ইতিপরিগণনং লভ্যতে। পুরা হুর্য্যজ্ঞানেতোরাধেয়ে। পুরা ক্রুক্ত বিহুপো বিরপ্সমিত্যা- দিসিদ্ধরে ন গোকাব্যরেতাত্রাব্যরপ্রতিযেধে তোংস্থন্কস্থনোরপ্রতিষেধ ইতি বক্ষ্যতে। তদপ্যবেদৈর লভ্যন্তে ইতি।</p>
+<p>&lt;। ক্রা, তো, অস্তন্ও কস্তন্ প্রত্যেয়ান্ডের অব্যয়সংজ্ঞা হয়। যথা। রুজা। উদ্বেতো:।</p>
+<p>বিস্থপঃ।</p>
+<p>অব্যয়ীভাবসমাসাস্তের অব্যয়সংজ্ঞা হয়। যথা অধিহরি।</p>
+<p>অব্যয়শব্দ প্রকরণম।</p>
+<p>260</p>
+<p>আপং চৈব হলজানাং যথা বাচা নিশা দিশা।</p>
+<p>অবগাহঃ। পিধানম। অপিধানম।</p>
+<p>বগাহঃ।</p>
+<p>ইতাবায়ানি। ৬। শ্যন্দত্রিয়ার্বেতি স্তর্জান্নগত্রামুবর্ত্ততইত্যাহ। লুক স্তাদিতি। অব্যয়মিতি মহাসংজ্ঞাকরণ- মক্ষ্মপ্রভাবিজ্ঞানার্থন (-) ল ব্যেন্ডি বিবিধং বিকারং ন গচ্ছতি। সম্বধন্দ্রান লিঙ্গসংখ্যাদীন ন গৃহাতীতি মাবৎ। তেনাড়াচ্চেনৌ অড়াচ্চেস ইত্যাদিসিন্ধি:। অতিক্রান্ত প্রধানত্বেন সর্ধর্মপরিগ্রহাদব্যরসংজ্ঞায়। অত্রাভাবাৎ। নদ্বেষম্প্রচ্চিঃ শব্দগ্রাব্যরহানপায়াৎ স্থপো লুক হর্কার ইত্যত আহ। বিহিতবিশেষ- গানিতি। অত্যচৈসাবিতি। নরত্যাদয়: ক্রাস্তান্যার্থে দিতীয়ান্তেন সমস্তন্তে। উচ্চি: শব্দস্বধিকরণশস্তি- প্রধান ইতি কর্ম্মন্বাযোগান্ন তস্ত দ্বিতীয়াস্ততা। সতাম। শক্তিপ্রধানাস্তপি কানিচিদব্যয়ানি বন্তি- বিবরে শক্তিমৎ প্রধানানি কচিদ ভবস্তি। যথা দোষামন্তমহঃ। দিবামন্তা রাত্রিরিতি। ততন্চ প্রক্রিয়াদশায়ামুচ্চৈঃশব্দস্ত দ্বিতীয়ান্তবং সম্ভবতীতি দিক। নমু বরাদিযু উচ্চেঃশব্দঃ পঠ্যতে।</p>
+<p>তত্র কথং তদন্তস্থ প্রদক্ষ ইতি চেন্ন। অন্তর্থসংজ্ঞায়ৈর তদন্তবিধেবপি জ্ঞাপনাৎ। অস্তথা উপসর্জনে প্রস- লাভাবেন তন্নিবত্তার্থীয়া অন্বর্থসংজ্ঞান। বৈরর্থ্যাপত্রে:। তেন পরমন্বঃ পরমোচৈরিত্যালে সন্বধন্নাপরিগ্রহান্ধ- ব্যরত্ব সিদ্ধন্ন তদেতদাহ। অব্যয়সংজ্ঞারাং যদ্যপীত্যাদি। অব্যয়াদাপো প্রথচনানর্থকাং লিঙ্গাভাবা- দিতি বার্ত্তিকং মনসি নিধায়াহ। আব্গ্রহণং ব্যর্থমিতি। স্ত্রস্তোন্ডিসম্ভবন্তু ব্রিয়ামিতি স্তরে স্ত্রীসমা- নাধিকরণাদিতি পক্ষং গৃহীত্বেতি বোধ্য:। স চ ন হিতঃ। ভুতমিয়ং ব্রাক্ষণীত্যাদাবতিব্যাপ্তে:। বদি তু আৰু ইতি হুত্রানস্তরং হুপো ধাতৃপ্রাতিপদিকরো: অব্যয়াদিতি হুত্র্যতে। তদা হুবগ্রহণমপি ব্যর্থম। হুপ ইত্যন্থবন্তিসম্ভবাদিতি নব্যা:। অলিঙ্গড়ে আধর্ষণপ্রণববিদ্যাগত শ্রুতিবিরোধমাশব্যাহ।</p>
+<p>সদশ- ‘ মিতি। এতেরু বর ব্যেতি কিন্তু সদৃশং একপ্রকারং তদব্যয়মিতি যোজনা। যন্থা। যন্মার ব্যেতি তদব্যরম। লিঙ্গকারকেতি। বিভক্তিবচনশক্ষে) সংখ্যাকারকপরাবিতি ভাব:।</p>
+<p>যদাপাবায়ীভাবন্ত লিঙ্গসংখ্যাকারকবোগোহন্তি। তথাপি বচনাদবায়ত্বমৃ। অব্যয়বিশেষে কার্য্যান্তরমাহ। বন্ধীতি। ভাগু- রিরাচার্যা:। আপ: চৈবেতি। বহীতাদ্রুযজাতে। যথা বাচেতি। পরিগণনমিদমিতোকে। অক্তে ভূদাহরশমাত্রমিত্যাহ:। বগাহ ইতি। অপিনা সাহচর্য্যাদাদিরেবাকারো লুপ্যতে। নাস্ত্য ইতি ভাব:।</p>
+<p>ইতাবায়ানি। ， ৬। অব্যম্বের উত্তর বিহিত আপ্ ও স্থপের লুক হয়। যথা “তত্র শালায়াং” এস্থলে তত্ত্র পদের বিভক্তির লুক হইয়া অব্যয়সংজ্ঞা হইয়াছে। এইরূপ অথশন্দ। “অত্যুক্টৈসে?” এথানে বিহিত বিশেষণহেত বিভক্তির লোপ হইল না। অব্যয়সংজ্ঞার তদন্তবিধি থাকিলেও গৌণার্থে লোপ হইবে না। অলিঙ্গত্বহেত আপগ্রহণ নির্থক।</p>
+<p>যাহারা তিন লিঙ্গে, সকল বিভক্তি, ও বচনে বিরুত হয় না, তাহাদিগকে অব্যয় বলে। শ্রুতি বলিয়াছেন যে, অব্যয়শন্দ লিঙ্গ, কারক, ও সংখ্যাভাবপর। ভাগুরি মুনি, অব ও অপি এই হুই উপসর্গের অকারলোপ, এবং হলন্তশন্দের আপ্ ইচ্ছা করেন। ষণা, বাচা, নিশা ও দিশা। বগাহ:। অবগাহ:। পিধানম। অপিধানম।</p>
+<p>অবায়শন্দ সমাপ্ত। and the second</p>
+<p><em>Scan pages 260–266 of the <a href="https://archive.org/details/in.ernet.dli.2015.354653">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-13.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. হলন্তক্লীবলিঙ্গপ্রকরণম্-">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. হলন্তক্লীবলিঙ্গপ্রকরণম্-
+</div>
+</div>
+</a>
+<a href="chapter-15.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. ন্ত্রী প্রত্যয় প্রকরণম্">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. ন্ত্রী প্রত্যয় প্রকরণম্
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

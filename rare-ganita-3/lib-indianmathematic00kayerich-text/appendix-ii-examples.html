@@ -1,0 +1,751 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-indianmathematic00kayerich-text/appendix-ii-examples.html">
+<link rel="prev" href="appendix-i-extracts-from-texts.html">
+<link rel="next" href="chronology.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX II / EXAMPLES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-ii-examples_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX II / EXAMPLES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Mathematics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-orientalists-who-exploited-indian-history-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I. / THE orientalists who exploited Indian history and
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-a-d-400-600.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III / A.D. 400 то 600.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-a-d-600-1200.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV. / A D 600-1200
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-19-we-have-in-the-above-notes-given-in-outline-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V. / 19. We have, in the above notes, given in outline the
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-according-to-the-hindus-the-modern-place-value.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VI. / According to the Hindus the modern place-value -
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-of-the-personalities-of-the-indian-mathematicians.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VII. / Of the personalities of the Indian mathematicians
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VIII / 26
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-29-that-the-most-important-parts-of-the-works-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. IX. / 29. That the most important parts of the works of the
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i-extracts-from-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I / EXTRACTS FROM TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX II / EXAMPLES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-ii-examples.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX II / EXAMPLES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-ii-examples_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II / EXAMPLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chronology.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHRONOLOGY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-ii-examples_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II / EXAMPLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-ii-examples">APPENDIX II / EXAMPLES<a class="headerlink" href="#appendix-ii-examples" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-ii-examples_1">APPENDIX II / EXAMPLES<a class="headerlink" href="#appendix-ii-examples_1" title="Permanent link">&para;</a></h2>
+<p>1. One-half, one-sixth, and one-twelfth parts of a pole are immersed respectively under water, clay, and sand. Two hastas are visible. Find the height of the pole ?</p>
+<p>Answer-8 hastas.</p>
+<p>S. 23.</p>
+<p>2. The quarter of a sixteenth of the fifth of three-quar ters of two-thirds of half a dramma was given to a beggar by a person from whom he asked alms. Tell how many cowries the miser gave if thou be conversant in arithmetic with the reduction termed sub-division of fractions?</p>
+<p>Answer-1 cowrie.</p>
+<p>L. 32.</p>
+<p>(1.280 text{ cowries}=1 text{ dramma}).</p>
+<p>3. Out of a swarm of bees one-fifth settled on a blossom of kadamba, one-third on a flower of sīlīndhrī, three times the difference of those numbers flew to a bloom of kutaja. One bee, which remained, hovered and flew about in the air, allured at the same moment by the pleasing fragrance of a jasmine and pandanus. Tell me, charming woman, the number of bees?</p>
+<p>L. 54, V. 108.</p>
+<p>Answer-15.</p>
+<p>4. The third part of a necklace of pearls broken in an amorous struggle fell on the ground. Its fifth part was seen resting on the couch, the sixth part was saved by the lady and the tenth part was taken up by her lover. Six pearls<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">1</a></sup> remained on the string. Say, of how many pearls the necklace was composed ?</p>
+<p>Answer-30</p>
+<p>S. 26.</p>
+<p>5. A powerful, unvanquished, excellent black snake which is 32 hastas in length enters into a hole 71 añgulas in frac{5}{14} of a day, and in the course of a quarter of a day its tail grows by 2frac{3}{4} añgulas. O ornament of arithmeticians, tell me by what time this same enters fully into the hole ?</p>
+<p>Answer-764/5 days.</p>
+<p>M. v, 31.</p>
+<p>(24 añgulas=1 hasta.)</p>
+<p>6. A certain person travels at the rate of 9 yojanas a day and 100 yojanas have already been traversed. Now a messenger sent after goes at the rate of 13 yojanas a day. In how many days will he overtake the first person ?</p>
+<p>Answer-25</p>
+<p>M. vi. 327.</p>
+<p>7. A white-ant advances 8 yavas less one-fifth in a day and returns the twentieth part of an añgula in 3 days. In what space of time will one, whose progress is governed by these rates of advancing and receding proceed 100 yojanas?</p>
+<p>Answer-98042553 days.</p>
+<p>(8 yavas=1 angula, 768000 angulas=1 yojana).</p>
+<p>8. Twenty men have to carry a palanquin two yojanas and 720 dināras for their wages. Two men stop after going two krośas, after two more krośas three others give up, and after going half the remaining distance five men leave. What wages do they earn ?</p>
+<p>M. vi. 231.</p>
+<p>Answers-18, 57, 155, 490.</p>
+<p>(4 krośas=1 vojana).</p>
+<p>9. It is well known that the horses belonging to the sun's chariot are seven. Four horses drag it along being<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">2</a></sup> harnessed to the yoke. They have to do a journey of 70 yojanas. How many times are they unyoked and how many times voked in four ?</p>
+<p>Answer-Every 10 yojanas, and each horse travels</p>
+<p>M. VI. 158. 40 yojanas.</p>
+<p>10. If a female slave sixteen years of age brings thirty-two, what will one twenty cost ?</p>
+<p>L 76.</p>
+<p>Answer-253.</p>
+<p>Three hundred gold coins form the price of 9 damsels of 10 years. What is the price of 36 damsels of 16 years ?</p>
+<p>M. V. 40.</p>
+<p>Answer-750.</p>
+<p>The price of a hundred bricks, of which the length, thickness and breadth respectively are 16, 8 and 10, is settled at six dināras, we have received 100,000 of other bricks a quarter less in every dimension. Say, what we ought to pay ?</p>
+<p>C. 285.</p>
+<p>Answer-25311.</p>
+<p>13. Two elephants, which are ten in length, nine in breadth, thirty-six in girth and seven in height, consume one drong of grain. How much will be the rations of ten other elephants which are a quarter more in height and other dimensions ?</p>
+<p>Answer—12 dronas, 3 prasthas, 1frac{1}{2} kudavas.</p>
+<p>C. 285.</p>
+<p>(64 kudavas=16 prasthas=1 drona).</p>
+<p>One bestows alms on holy men in the third part of a day, another gives the same in half a day and a third distributes three in five days. In what time, keeping to these rates, will they have given a hundred ?</p>
+<p>C. 282.</p>
+<p>Answer-17#.<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">3</a></sup></p>
+<p>15. Say, mathematician, what are the apportioned shares of three traders whose original capitals were respectively 51, 68 and 85, which have been raised by commerce conducted by them in joint stock to the aggregate amount of 300 ?</p>
+<p>Answer-75, 100, 125.</p>
+<p>L. 93.</p>
+<p>16. One purchases seven for two and sells six for three. Eighteen is the profit. What is the capital ?</p>
+<p>Answer-18 div (frac{3/6}{2/7} - 1) = 24.</p>
+<p>Bakhshāli Ms. 54.</p>
+<p>17. If a pala of best camphor may be had for two nishkas. and a pala of sandal wood for the eighth part of a dramma and half a pala of aloe wood also for the eighth of a dramma, good merchant, give me the value of one nishka in the proportions of 1, 16 and 8; for I wish to prepare a perfume ?</p>
+<p>Answer—Prices—Drammas 14frac{2}{9}, frac{8}{9}, frac{8}{9} + frac{4}{9}, frac{64}{9}, frac{32}{9}</p>
+<p>L. 98.</p>
+<p>(16 drammas=1 nishka).</p>
+<p>18. If three and a half mbar{a}nas of rice may be had for one dramma and eight of beans for the same price, take these thirteen kākinīs, merchant, and give me quickly two parts of rice and one of beans : for we must make a hasty meal and depart, since my companion will proceed onwards ?</p>
+<p>Answer -frac{7}{12} and frac{7}{24}.</p>
+<p>L. 97, V. 115.</p>
+<p>(64 kākinīs=1 dramma).</p>
+<p>If the interest on 200 for a month be 6 drammas, in what time will the same sum lent be tripled ?</p>
+<p>Answer-66% months.</p>
+<p>C. 287.</p>
+<p>20. If the principal sum with interest at the rate of five on the hundred by the month amount in a year to one thousand, tell the principal and interest respectively ?</p>
+<p>L. 89.</p>
+<p>Answer-625, 375.<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">4</a></sup></p>
+<p>21. In accordance with the rate of five per cent. (per mensem) two months is the time for each instalment; and paving the instalments of 8 (on each occasion) a man became free in 60 months. What is the capital ?</p>
+<p>Answer-60</p>
+<p>M. vi. 64.</p>
+<p>22. Five hundred drammas were a loan at a rate of interest not known. The interest of that money for four months was lent to another person at the same rate and it accumulated in ten months to 78. Tell the rate of interest on the principal?</p>
+<p>C. 288.</p>
+<p>Answer-60.</p>
+<p>Subtracting from a sum lent at five in the hundred the square of the interest, the remainder was lent at ten in the hundred. The time of both loans was alike and the amount of interest equal?</p>
+<p>Answer-Principal 8.</p>
+<p>V. 109.</p>
+<p>There is 1 part of 1 varna, 1 part of 2 varnas, 1 part of 3 varyas, 2 parts of 4 varyas, 4 parts of 5 varyas, 7 parts of 14 varyas, and 8 parts of 15 varyas. Throwing these into the fire make them all into one and then what is the varua of the mixed gold ?</p>
+<p>Answer-10frac{1}{2}.</p>
+<p>M. vi, 170.</p>
+<p>[The term varna corresponds to 'carat' or measure of 'purity of gold.']</p>
+<p>25. Gold 1, 2, 3, 4 suvarnas, and losses 1, 2, 3, 4 māshakas.</p>
+<p>The average loss is frac{1.1+2.2+3.3+4.4}{1+2+3+4}=3.</p>
+<p>Bakhshāli Ms. 27.<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">5</a></sup></p>
+<p>26. Of two arithmetical progressions with equal sums and the same number of terms the first terms are 2 and 3, the increments 3 and 2 respectively and the sum 15. Find the number of terms ?</p>
+<p>Answer-3</p>
+<p>Bakhshāli Ms. 18.</p>
+<p>27. A merchant pays octroi on certain goods at three different places. At the first he gives frac{1}{3} of the goods, at the second frac{1}{4}, and at the third frac{1}{5}. The total duty paid is 24. What was the original amount of the goods ?</p>
+<p>Bakhshāli Ms. 25.</p>
+<p>Answer-40.</p>
+<p>28. One says : "Give me a hundred and I shall be twice as rich as you, friend !'' The other replies : "If you deliver ten to me I shall be six times as rich as you. Tell me what was the amount of their respective capitals ?</p>
+<p>Answer-40 and 170.</p>
+<p>V. 106, 156.</p>
+<p>29. A gives a certain amount, B gives twice as much as A, C gives 3 times as much as B, D gives 4 times as much as C and the total is 132.</p>
+<p>Answer-A gives 4, etc.</p>
+<p>Bakhshāli Ms. 54.</p>
+<p>Four jewellers possessing respectively 8 rubies, 10 sapphires, 100 pearls and 5 diamonds, presented each from his own stock one apiece to the rest in token of regard and gratification at meeting; and thus they became owners of stock of precisely the same value. Tell me, friend, what were the prices of their gems respectively ?</p>
+<p>Answer-24, 16, 1, 96 [These are relative values only].</p>
+<p>L. 100.</p>
+<p>31. The quantity of rubies without flaw, sapphires, and pearls belonging to one person, is five, eight and seven<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">6</a></sup> respectively. The number of like gems belonging to another is seven, nine and six. One has ninety, the other sixty-two rupees. They are equally rich. Tell me quickly, then, intelligent friend, who art conversant with algebra, the prices. of each sort of gem ?</p>
+<p>V. 105 &amp; 156.</p>
+<p>Answer-14. 1. 1. etc.</p>
+<p>[Bhāskara ' assumes ' relative values.]</p>
+<p>32. The horses belonging to these four persons respectively are five, three, six and eight; the camels belonging to them are two, seven, four and one; their mules are eight, two, one and three; and the oxen owned by them are seven, one, two and one. All are equally rich. Tell me severally, friend, the rates of the prices of horses and the rest?</p>
+<p>Answer-85, 76, 31, 4, etc.</p>
+<p>V. 157.</p>
+<p>Say quickly, friend, in what portion of a day will four fountains, being let loose together fill a cistern, which, if opened one by one, would fill it in one day, half a day, the third and the sixth parts respectively ?</p>
+<p>Answer-1.</p>
+<p>L. 95.</p>
+<p>34. The son of Prithā, angered in combat, shot a quiver of arrows to slay Karna. With half his arrows he parried those of his antagonist; with four times the square-root of the quiverful he killed his horse; with six arrows he slew Salya ; with three he demolished the umbrella, standard and bow; and with one he cut off the head of the foe. How many were the arrows which Arjuna let fly ?</p>
+<p>Answer-100.</p>
+<p>L. 67, V. 133.</p>
+<p>35. For 3 payas 5 palas of ginger are obtained, for 4 panas 11 palas of long pepper and for 8 panas 1 pala of<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">7</a></sup> pepper. By means of the purchase money of 60 panas quickly obtain 68 palas?</p>
+<p>M. vi. 150.</p>
+<p>Answer-Ginger 20, long pepper 44, pepper 4.</p>
+<p>36. Five doves are to be had for three drammas; seven cranes for five ; nine geese for seven and three peacocks for nine. Bring a hundred of these birds for a hundred drammas for the prince's gratification?</p>
+<p>V. 158-9; M. vi, 152.</p>
+<p>Answer-Prices 3, 40, 21, 36,</p>
+<p>Birds 5, 56, 27, 12.</p>
+<p>(This class of problem was treated fully by Abú Kāmilel-Misri (c. 900 A.D.). See H. Suter: Das Buch der Seltenheit. etc. Bibliotheca Mathematica 11 (1910-11), pp.100-120.</p>
+<p>37. In a certain lake swarming with red geese the tip of a bud of a lotus was seen half a hasta above the surface of the water. Forced by the wind it gradually advanced and was submerged at a distance of two hastas. Calculate quickly, O mathematician, the depth of the water ?</p>
+<p>Answer-1,5.</p>
+<p>L. 153 : V. 125.</p>
+<p>38. If a bamboo measuring thirty-two hastas and standing upon level ground be broken in one place by the force of the wind and the tip of it meet the ground at sixteen hastas, say, mathematician, at how many hastas from the<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">8</a></sup></p>
+<p>39. A snake's hole is at the foot of a pillar 9 hastas high and a peacock is perched on the summit. Seeing a snake, at a distance of thrice the pillar, gliding towards his hole, he pounces obliquely on him. Say quickly at how many hastas from the snake's hole do they meet, both proceeding an equal distance?</p>
+<p>L. 150.</p>
+<p>Answer-12.</p>
+<p>40. From a tree a hundred hastas high, a monkey descended and went to a pond two hundred hastas distant, while another monkey, jumping a certain height off the tree, proceeded quickly diagonally to the same spot. If the space travelled by them be equal, tell me quickly, learned man, the height of the leap, if thou hast diligently studied calculation ?</p>
+<p>Answer-50</p>
+<p>L. 155; V. 126.</p>
+<p>The man who travels to the east moves at the rate of 2 yojanas, and the other man who travels northward moves at the rate of 3 yojanas. The latter having journeyed for 5 days turns to move along the hypotenuse. In how many days will he meet the other man ?</p>
+<p>Answer-13</p>
+<p>M. vii, 211.</p>
+<p>42. The shadow of a gnomon 12 añgulas high is in one place 15 añgulas. The gnomon being moved 22 añgulas further its shadow is 18. The difference between the tips of the shadows is 25 and the difference between the lengths of the shadows is 3. Find the height of the light ?</p>
+<p>Answer-100.</p>
+<p>C. 318; Ar. 16; L. 245.</p>
+<p>43. The shadow of a gnomon 12 añgulas high being lessened by a third part of the hypotenuse became 14 añgulas. Tell, quickly, mathematician, that shadow?</p>
+<p>Answer-22frac{1}{2}.</p>
+<p>V. 141.<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">9</a></sup></p>
+<p>44. Tell the perpendicular drawn from the intersection of strings mutually stretched from the roots to summits of two bamboos fifteen and ten hastas high standing upon ground of unknown extent ?</p>
+<p>Answer-6.</p>
+<p>L. 160.</p>
+<p>45. Of a quadrilateral figure whose base is the square of four and the face two hastas and altitude twelve, the flanks thirteen and fifteen, what is the area?</p>
+<p>S. 77.</p>
+<p>Answer-108.</p>
+<p>46. In the figure of the form of a young moon the middle length is sixteen and the middle breadth is three hastas. By splitting it up into two triangles tell me, quickly, its area ?</p>
+<p>Answer-24.</p>
+<p>S. 83.</p>
+<p>47. The sides of a quadrilateral with unequal sides are 13 times 15, 13 times 20 and the top side is the cube of 5 and the bottom side is 300. What are all the values here beginning with that of the diagonals ?</p>
+<p>Answers-315, 280, 48, 252, 132, 168, 224, 189, 44100.</p>
+<p>M. vii, 59.</p>
+<p>If A^2 + B^2 = C^2, and a^2 + b^2 = c^2 then the quadrilateral Ac, Bc, aC, bC is cyclic and the diagonals are Ab + aB and Aa + Bb, the area is frac{1}{2}(ABc^2 + abC^2), &amp;c. In the present case A = 15,</p>
+<p>B = 20, C = 25; a = 5, b = 12, c = 13. The diagonals are</p>
+<p>315, 280; the area 44100. For full details see the Lbar{imath}/bar{a}vatbar{imath},</p>
+<p>§ 193.</p>
+<p>48. O friend, who knowest the secret of calculation, construct a derived figure with the aid of 3 and 5 as elements, and then think out and mention quickly the numbers measuring the perpendicular side, the other side and the hypotenuse ?</p>
+<p>M. vii, 94.</p>
+<p>Answer-16, 30, 34.</p>
+<p>That is construct a triangle of the form 2mn, m^2 - n^2, m^2 + n^2, where m = 5, n = 3.<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">10</a></sup></p>
+<p>49. In the case of a longish quadrilateral figure the perpendicular side is 55, the base is 48 and then the diagonal is 73. What are the elements here ?</p>
+<p>Answer-3. 8.</p>
+<p>M. vii. 121.</p>
+<p>50. Intelligent friend, if thou knowest well the spotless Līlāvatī, sav what is the area of a circle the diameter of which is measured by seven, and the surface of a globe or area like a net upon a ball, the diameter being seven, and the solid content within the same sphere ? Answer-Area 38 #### ; surface 153 1158 ; volume 179 1485</p>
+<p>L. 204.</p>
+<p>In a circle whose diameter is ten, what is the circumference ? If thou knowest, calculate, and tell me also the area?</p>
+<p>Answer- 1.000. 1/6250.</p>
+<p>S. 85.</p>
+<p>52. The measure of Rāhu is 52, that of the moon 25, the part devoured 7.</p>
+<p>Answer-The arrow of Rāhu is 2, that of the moon 5.</p>
+<p>This is an eclipse problem and means that circles of diameters 52 and 25 intersect so that the portion of the line joining the two centres common to the two circles is 7. The common chord cuts this into segments of 5 and 2.</p>
+<p>The combined sum of the measure of the circumference, the diameter and the area is 1116. Tell me what the circumference is, what the calculated area, and what the diameter ?</p>
+<p>Answer-108, 972, 36.</p>
+<p>M. vii, 32.</p>
+<p>The rule given is circumference = sqrt{12} (combined sum + 64) - sqrt{64} which assumes that pi = 3.<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">11</a></sup></p>
+<p>54. The circumferential arrows are 18 in number. How many are the arrows in the quiver ?</p>
+<p>Answer-37.</p>
+<p>M. 289.</p>
+<p>The rule given is n = frac{(c+3)^2 + 3}{12} where c is the number of arrows in the outside laver.</p>
+<p>55. Tell me, if thou knowest, the content of a spherical piece of stone whose diameter is a hasta and a half?</p>
+<p>S. 93.</p>
+<p>Answer—1frac{25}{3}.</p>
+<p>The rule given is v=d^3left(frac{1}{2}+frac{1}{24pi}right).</p>
+<p>A sacrificial altar is built of bricks 6 añgulas high. half a hasta broad and one hasta long. It is 6 hastas long, 3 hastas broad and half a hasta high. Tell me rightly, wise man, what its volume is and how many bricks it contains.</p>
+<p>Answer-9, 72.</p>
+<p>S. 96.</p>
+<p>24 añgulas=1 hasta.</p>
+<p>57. If thou knowest, tell me quickly the measure of a mound of grain whose circumference is 36 and height 4 hastas?</p>
+<p>&#36; 102.</p>
+<p>Answer-144.</p>
+<p>The rule used assumes that pi=3.</p>
+<p>58. In the case of a figure having the outline of a bow, the string measure is 12, and the arrow measure is 6. The measure of the bow is not known. Find it, O friend.</p>
+<p>Answer -sqrt{360}.</p>
+<p>M. vii. 75.</p>
+<p>59. In the case of a figure having the outline of a bow the string is 24 in measure, and its arrow is taken to be 4 in measure. What is the minutely accurate value of the area ?</p>
+<p>M. vii, 72.</p>
+<p>Answer-1/5760.</p>
+<p>The rule used is S = frac{acsqrt{10}}{10}.<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">12</a></sup></p>
+<p>60. Multiplier consisting of surds two, three and eight multiplicand the surd three with the rational number five. Tell quickly the product ?</p>
+<p>Answer sqrt{9} + sqrt{450} + sqrt{75} + sqrt{54}.</p>
+<p>V 32.</p>
+<p>61. What is the number which multiplied by five and having the third part of the product subtracted, and the remainder divided by ten; and one-third, one half and a quarter of the original quantity added gives two less than seventy ?</p>
+<p>Answer-48.</p>
+<p>L. 51</p>
+<p>The solution may be summarised this: f'(x)=68, f(3)=17/4 therefore x = frac{3 times 68}{17/4} = 48.</p>
+<p>The eighth part of a troop of monkeys squared was skipping in a grove and delighted with their sport. Twelve remaining were seen on the hill amused with chattering to each other. How many were there in all ?</p>
+<p>Answer-48 or 16.</p>
+<p>V. 139.</p>
+<p>The fifth part of the troop less three, squared, had gone to a cave and one monkey was in sight, having climbed on a branch. Say how many there were ?</p>
+<p>Answer-50 or 5.</p>
+<p>V. 140.</p>
+<p>"But," Bhaskara says, "the second is not to be taken for it is incongruous. People do not approve a negative absolute number."</p>
+<p>64. Say quickly what the number is which added to five times itself divided by thirteen becomes thirty ?</p>
+<p>Answer-6.5.</p>
+<p>V. 168.</p>
+<p>65. A certain unknown quantity is divided by another. The quotient added to the divisor and the dividend is fifty-three. What is the divisor ?</p>
+<p>Answer-5, 8.</p>
+<p>M. vi. 274.<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">13</a></sup></p>
+<p>66. What number is that which multiplied by nought and added to half itself and multiplied by three and divided by nought amounts to the given number sixty-three ?</p>
+<p>Answer—14. This assumes that frac{0}{0}=1.</p>
+<p>L. 46.</p>
+<p>67. What four numbers are such that their product is equal to twenty times their sum, say, learned mathematician who art conversant with the topic of the product of unknown quantities ?</p>
+<p>Answer-5, 4, 2, 11.</p>
+<p>V. 210.</p>
+<p>Bhāskara puts arbitrary values for three of the quantities and gets</p>
+<p>11 for the fourth.</p>
+<p>68. If you are conversant with operations of algebra tell the number of which the fourth power less double the sum of the square and of two hundred times the simple number is ten thousand less one?</p>
+<p>V. 138</p>
+<p>Answer-11.</p>
+<p>This may be expressed by x^4-2(x^2+200x)=9999. It is the only case in which the fourth power occurs.</p>
+<p>69. The square of the sum of two numbers added to the cube of their sum is equal to twice the sum of their cubes ?</p>
+<p>Answer-1, 20; 5, 76, etc.</p>
+<p>V. 178.</p>
+<p>70. Tell me, if you know, two numbers such that the sum of them multiplied respectively by four and three may when added to two be equal to the product of the same numbers ?</p>
+<p>Answer-5, 10 and 11, 6.</p>
+<p>V. 209, 212.</p>
+<p>Say quickly, mathematician, what is the multiplier by which two hundred and twenty-one being multiplied and sixty-five added to the product, the sum divided by a hundred and ninety-five becomes cleared ?</p>
+<p>L. 253; V. 65.</p>
+<p>Answer-5, 20, 35 &amp;c.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">14</a></sup></p>
+<p>72. What number divided by six has a remainder of five. divided by five has a remainder of four, by four a remainder of three and by three one of two ?</p>
+<p>Br. xviii, 7 ; V. 160.</p>
+<p>Answer-59.</p>
+<p>73. What square multiplied by eight and having one added to the product will be a square ?</p>
+<p>V. 82.</p>
+<p>Here 8u^2 + 1 = t^2 and u = 6, 35, etc. t = 17, 99, etc.</p>
+<p>74. Making the square of the residue of signs and minutes on Wednesday multiplied by ninety-two and eightythree respectively with one added to the product an exact square ; who does this in a year is a mathematician.</p>
+<p>Br. xviii, 67.</p>
+<p>(1) 92 u^2 + 1 = t^2 (2) 83 u^2 + 1 = t^2.</p>
+<p>Answer-(1) u=120, t=1151. (2) u=9, t=82.</p>
+<p>75. What is the square which multiplied by sixty-seven and one being added to the product will yield a square-root; and what is that which multiplied by sixty-one with one added to the product will do so likewise ? Declare it, friend, if the method of the ' rule of the square ' be thoroughly spread, like a creeper, over thy mind ?</p>
+<p>V. 87.</p>
+<p>(1) 67 u^2 + 1 = t^2. (2) 61 u + 1 = t^2. Answers—(1) u=5967, t=48842. (2) u=226,153,980, t = 1,766,319,049.</p>
+<p>76. Tell me quickly, mathematician, two numbers such that the cube-root of half the sum of their product and the smaller number, and the square-root of the sum of their<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">15</a></sup> squares, and those extracted from the sum and difference increased by two, and that extracted from the difference of their squares added to eight, being all five added together may yield a square-root-excepting, however, six and eight?</p>
+<p>V 190</p>
+<p>&lt;math display="block"&gt;sqrt[3]{(xy+y)/2} + sqrt{x^2+y^2} + sqrt{x+y+2} + sqrt{x-y+2} + sqrt{x^2-y^2+8} = t^2</p>
+<p>Answers—x=8; 1677/4; 15128, etc.; y=6, 41; 246, etc.<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">16</a></sup></p>
+<p>CHRONOLOGY.</p>
+<p>Circ</p>
+<p>B.C. 530 Pythagoras</p>
+<p>290 Enclid</p>
+<p>250 Archimedes</p>
+<p><em>Scan pages 67–82 of the <a href="https://archive.org/details/indianmathematic00kayerich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p67-1">
+<p>L=the Lilāvatī, V=Vija Gaņita, both by Bhāskara, M=Mahāvira, S=Sridhara, C=Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>L=the Lilāvatī, V=Vija Gaņita, both by Bhāskara, M=Mahāvira, S-Sridhara, C=Chaturveda&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>L=the Lilāvati, V=Vija Gaņita, both by Bhāskara, M=Mahāvira S = Sridhara, C = Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>L=the Lilāvatī, U=Vīja Ganita, both by Bhāskara, M=Mahāvira, S=Sridhara, C=Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>L=the Lilāvati, V=Vija Gaņita, both by Bhāskara, M=Mahāvira, S=Sridhara, C=Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>L=the Lilāvati, V=Vija Gaņita, both by Bhāskara, M=Mahāvira, S=Sridhara, C=Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>L=the Lilāvatī, V=Vija Gaņita, both by Bhāskara, M=Mahāvira, S=Sridhara, C=Chaturveda. root it is broken ? Answer-12. L. 148.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>L=the Lilāvati, V=Vīja Gaņita, both by Bhāskara, M=Mahāvira, S = Sridhara, C = Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>L=the Lilāvatī, V=Vīja Gaņita, both by Bhāskara, M=Mahāvira, S = Sridhara, C = Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>L= the Lilāvatī, V= Vija Gaņita, both by Bhāskara, M= Mahāvira, S = Sridhara, C = Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>L=the Lilāvati, V=Vija Gaņita, both by Bhāskara, N=Mahāvira, S = Sridhara, C = Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>L=the Lilāvatī, V=Vija Gaņita, both by Bhāskara, M=Mahāvira, S=Sridhara, C=Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>L=the Lilāvati, V=Vija Gaņita, both by Bhāskara, M=Mahāvira, S = Sridhara, C = Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>L=the Lilāvatī, V=Vīja Gaņita, both by Bhāskara, M=Mahāvira, S = Sridhara, C =Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>L=the Lîlāvatī, V=Vija Gaņita, both by Bhāskara, M=Mahāvīra, =Sridhara, C=Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>L=the Lilāvati, V=Vija Gaņita, both by Bhāskara, N=Mahāvira, S = Sridhara, Q = Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-i-extracts-from-texts.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX I / EXTRACTS FROM TEXTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX I / EXTRACTS FROM TEXTS
+</div>
+</div>
+</a>
+<a href="chronology.html" class="md-footer__link md-footer__link--next" aria-label="Next: CHRONOLOGY.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+CHRONOLOGY.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

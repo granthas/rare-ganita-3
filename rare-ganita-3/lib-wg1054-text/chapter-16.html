@@ -1,0 +1,1104 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-wg1054-text/chapter-16.html">
+<link rel="prev" href="chapter-15.html">
+<link rel="next" href="chapter-17.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. कारकप्रकरणम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. कारकप्रकरणम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1942 -Siddhanta Kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रास्ताविकम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+कामुदीस्थविषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+तत्त्वबोधिनीव्याख्यासंवलिता सिद्धान्तकोमुदी पूर्वार्धम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. संज्ञाप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. परिभाषाप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अच्संधिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. हङ्संधिमकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. विसर्गसंधिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. खादिसंधिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अजन्तपुंलिङ्गमकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अजन्तस्त्रीलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अजन्तनपुंसकलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अथ हलन्तपुँलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अव्ययप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. स्त्रीप्रत्ययप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. कारकप्रकरणम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-16.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. कारकप्रकरणम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 कारकप्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अव्ययीभावः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. तत्पुरुषः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अथ बहुत्रीहिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. एकशेषः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अलक्समासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. समासाश्रयविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. अपत्याधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. अथ तद्वितेषु रक्ताद्यर्थकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. अथ तद्धितेषु शौषिकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. अथ तद्धितेषु प्राग्दीव्यतीयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. अथ तद्वितेषु ठगघिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. अथ भावकर्माथाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. इति श्रीमद्दोजिदीक्षितविरचितायां सिद्धान्तकौमुद्यां पूर्वार्धं समाप्तम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+तत्त्ववोधिनीव्याख्यासंवलिता सिद्धान्तकोसुदी उत्तरार्धम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. तिङन्ते भ्वादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. तिङन्ते अदादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. तिङन्ते जुहोत्यादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. तिङन्ते दिवाद्यः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. अथ तिङन्ते तुदादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. तिङन्ते रुधादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. तिङन्ते क्यादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. तिङन्ते चुरादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. तिङन्ते चरादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. तिङन्ते ण्यन्तप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. तिङन्ते सन्नन्तप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. तिङन्ते यङन्तप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. तिङन्ते नामघातप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. तिङन्ते कण्डादयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. तिङन्ते आत्मनेपदप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. अथ तिङन्ते भावकर्मप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. अथ तिङन्ते कर्मकर्तृप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. तिङन्ते लकारार्थप्रक्रिया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. अथ पूर्वकृदन्ते कृत्यप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. क्दन्तकृत्यप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-51.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. उणादिषु प्रथमः पादः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-52.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. उणादिप द्वितीयः पादः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 कारकप्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13">Chapter 13: कारकप्रकरणम्<a class="headerlink" href="#chapter-13" title="Permanent link">&para;</a></h1>
+<h2 id="131">13.1 कारकप्रकरणम्<a class="headerlink" href="#131" title="Permanent link">&para;</a></h2>
+<p>तत्त्वबोधिनीव्याख्यासंबलिता । कारकप्रकरणम् ]</p>
+<p>१३१ त्राद्याधिक्ये संख्यामात्रे च प्रथमा स्वात् । उच्चेः । रिच्छिन्नो व्रीहिरित्यर्थः । प्रलयार्थे परिमाणे प्रकृत्यर्थोऽभे- नीचैः । कृष्णः । श्रीः । ज्ञानम् । अलिङ्गा नियत- देन संसर्गेण विशेषणम्, प्रत्यत्रार्थस्टु परिच्छेर्यपरिच्छे- छिङ्गाश्च प्रातिपदिकार्थमात्र इत्यस्योदाहरणम् । अनियत-</p>
+<p>दकभावेन बीहाँ विशेषणसिति विवेकः । वचनं संख्या । छिङ्गास्तु छिङ्गमात्राधिक्यस्य । तटः । तटी । तटम् ।</p>
+<p>एकः । द्वा । बहवः । इहोक्तार्थत्वाद्विभक्तेरप्राप्तो परिमाणमात्रे-द्रोणो वीहिः । द्रोणरूपं यत्परिमाणं तत्प- वचनम् । )त्प्रथमा न स्यात् । न च ‘पूर्वापर-’ इलादिना वीरशब्दस्य समासविधानं प्रथमोत्पत्तौ लिङ्गमिति वाच्यम् । द्वितीयाद्यन्ता- नामपि वीरपुरुषमानयेखादौ तद्विधानस्य चरितार्थलादिति चेन्न । संसर्गस्य वाक्यार्थलेन बहिरङ्गलात् प्रथमप्रवत्तसं- स्कारबाधानुपपत्तेः पदसंस्कारपक्षस्यैवेहाभ्यपगमात् । मात्रपदेन कर्माद्याधिक्ये प्रथमा न भवेत्तथापि लिङ्गपरिमाणप्रह- णाहिज्ञाधिक्ये परिमाणाधिक्ये च भवेदेवेलाह - छिङ्गमात्राद्याधिक्ये इति । यद्यपि लिज्ञमात्रे परिमाणमात्रे इलेवाक्ष- रार्थसाथापि प्रातिपदिकार्थ विना लिङ्गादिप्रतीतेरसंभवादिति तदाधिक्य इत्युक्तम् ॥---उच्चेरिति । पदलादिह रुलविसगौं भवतः । किं च अस्य प्रथमान्तलाद् ग्राम उच्चैस्तव स्तं, ग्राम उच्चैस्ते स्वमिति 'सपूर्वायाः-' इति सूत्रेण तेमयादेशयोर्विकल्पसि- दिरपि फलम् ॥—कृष्ण इति । यद्यपि नीलद्रव्येऽयमनियतलिङ्गः, तथापि वासुदेवे भगवति नियतपुंलिङ्ग इति भावः ॥— ज्ञानमिति । भावे त्युट् ॥--तटः तटी तटमिति । द्विकपक्षे नियतलिङ्गं न प्रकृत्यर्थः । त्रिकपक्षे तु यद्यपि प्रकृत्यर्थः, तथापि तत्तलिङ्गस्य पाक्षिकोपस्थितिकलान्न प्रातिपदिकार्थेत्यनेन गतार्थता ॥-द्रोण इति । न चेह प्रातिपदिकार्थमात्र इत्येव प्रथमाऽस्लिति वाच्यम् । तथा सति परिच्छेवपरिच्छेदकभावस्य संसर्गविधया भानायोगात् । नामार्थयोरभेदसंसर्गस्य व्यत्प- न्नलात् ॥---वीहिरिति । जातावेकवचनम् । व्यक्तिविवक्षायां तु द्रोणो वीहय इति भवलेव ॥---अभेदेनेति । न च प्रकृतिप्रत्ययार्थयोरभेदान्वयो दुर्लभः, पचति पाचकः औपगव इत्यादौ सर्वत्र भेदान्वयस्यैव दष्टलादिति वाच्यम् । देवता- र्थकतदितादावमेदान्वयस्य दृष्टलात् । ऐन्द्रं हविरित्यत्र हि इन्द्रदेवताकं हविरिति वोधः सवैंरेवाभ्युपगम्यत इति नास्ति शङ्काऽवसर इति भावः ॥---वचनं संख्येति । वाच्यवाचकयोरभेदाध्यवसायेन तथैव पूर्वाचार्याणां व्यवहारादिति भावः ॥ ---अप्राप्तो वचनसिति । सूत्रे वचनग्रहणमित्यर्थः । वस्तुतस्तु सूत्रे मात्रग्रहणं व्यर्थम् । विशेषविहितैः 'कर्मणि द्वितीया' इल्यादिभिर्बाधितलेन कर्मादौ प्रथमाया अप्रवृत्तेः । 'कर्मणि' द्वितीया' इल्यादिषु कर्मणि' द्वितीयैव, कर्तृकरणयोस्तृतीयैव, नान्या विभक्तिरित्येवमर्थनियमाभ्युपगमात् । न च 'कर्मण्येव द्वितीया, कर्तृकरणयोरेव तृतीया, नान्यत्र' इति प्रत्ययनिय- मपक्षे प्रथमाया अपि कर्मादौ प्रवृत्तिसंभवान्मात्रग्रहणमावरुयकमेवेति वाच्यम् । प्रत्ययनियमपक्षे हि प्रातिपदिकार्थ एव प्रथमा नान्यत्रेत्यर्थपर्यवसानात्कर्मादौ प्रथमाया अप्रवृत्तेवेचनग्रहणमपि व्यर्थम् । ‘न केवला प्रकृतिः प्रयोक्तव्या’ इति निषेधादेव प्रथमोत्पत्तिसिद्धेः । न चैवं ‘द्विशब्दाद्वहशब्दाचैकवचनम् , एकशब्दाद्विवचनम्’ इत्येवमव्यवस्था स्यादिति वाच्यम् । अनन्वितार्थकविभक्तिप्रयोगापेक्षया अनुवादकविभक्तिप्रयोगस्य न्याय्यखात् । गौर्वाहीक इतिवत् द्रोणशब्दस्य तत्परिमिते उपचारात् द्रोणो त्रीहिरिखपि सिद्धमिति मनोरमायां परिमाणप्रहणमपि प्रखाख्यातम् ॥ नन्वसिन् पक्षे द्रोण- परिच्छिज्ञाभिन्नो त्रीहिरिखमेदान्वयः । नामार्थयोरमेदान्वयात् । 'परिमाणं प्रखयार्थः' इति पक्षे तु द्रोणरूपं यत्परिमाणं तत्परिच्छिन्नो वीहिरिति प्रत्ययार्थनामार्थयोर्भेदान्वयः, तथा च फलमेदे कथं प्रत्याख्यानमिति चेत् । अत्राहः----शाब्दबो- धप्रयुक्तं वैलक्षण्यमिहानाहत्य परिमाणप्रहणं प्रत्याख्यातम् । अत एव औपगवादौ ‘तस्पेदम्’ इत्यनेनेवाण्प्रत्ययसिद्धेः 'तस्यापत्यम्' इति सूत्रं किमर्थमित्याक्षेपः, मलर्थायेनिनैव सिद्धेः 'परिवृतो रथः' इत्यधिकारे 'पाण्डुकम्बलादिनिः' इतीनि- प्रखयविधानं किमर्थमिलाक्षेपश्च वक्ष्यमाणः संगच्छते । यदि तु सर्वत्रैव शाब्दबोधप्रयुक्तं वैलक्षण्यं स्वीक्रियते तर्हि 'बाध- नार्थ कृतं भवेत्’ इति समाधानस्याणो बाधनार्थमिनिप्रत्ययविधानमिति समाधानस्य च वैयर्थ्यापत्तेरिति ॥ नर्नुं कचित् पत्रकं प्रातिपदिकार्थः, कचित् त्रिकं, कचिद्धिकं प्रातिपदिकार्थं इत्यादि, व्यवह्रियते । त एते पक्षाः केषामभिमताः कथं वा तेषामुपपत्तिरिति चेत् । अत्र व्याचख्युः--खार्थद्रव्यलिङ्गसंख्याकारकात्मकः पत्रकम्प्रातिपदिकार्थः, दधि मध्विखादौ विनाऽपि विभक्तिं प्रातिपदिकादेव तावतामर्थानां प्रतीतेः । वृक्षौ वृक्षाः वृक्षं वृक्षेणेखादौ यद्यपिं विभक्त्यन्वयेऽपि प्रती- यन्ते. न इयता प्रकृत्यर्थलहानिः. द्योतकलेनैवोपयोगादिति भाष्यकारा मन्यन्ते । आदितश्चतुष्कमिति कैयटः । ‘तत्रोपपदं सप्तमीस्थम्' इलत्र चतुष्कपक्षे पत्रकपक्षे वा कारकम्प्रातिपदिकार्थं इत्यमिधानात् । आदितस्रिकमिति वृत्तिकारः । अन्वयव्यतिरे- काभ्यां संख्याकारकादेविभक्त्यर्थलनिश्चयात् । यद्यपि दधि मधु इलादौ विनाऽपि विभक्तिं संख्या कारकं च प्रतीयते नेयता वृक्षो वृक्षा इत्यादावपि विभक्तयर्थलं हीयते । न हिं गर्गा इत्यादौ विनाऽपि यत्रं अपत्यं गम्यत इति तदपि प्रक्व-<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">1</a></sup></p>
+<p>सिद्धान्तकौमुदी । १३२</p>
+<p>कियया आमुमिष्टतमं कारकं कर्मसंज्ञं स्यात् । कर्तुः किम । ५३४। संबोधने च । २। ३।४७। इह प्रथमा स्यात् ।</p>
+<p>मापेष्वश्वं बधाति । कर्मण ईप्सिता मापाः, न तु कर्तुः । हे राम ॥ इति प्रथमा ॥</p>
+<p>तमनग्रहणं किन् । पयसा ओदनं मुक्ते । कर्मे खनुवृत्तौ</p>
+<p>अथ द्वितीया ।</p>
+<p>पुनः कर्मग्रहणमाधारनिवृत्यर्थम् । अन्यथा गेहं प्रविशती- ५३५। कारके । १। ४। २३। इसधिकस,</p>
+<p>त्यत्रैव स्वात ।</p>
+<p>५३७। अनभिहिते । २। ३। १। इत्यधिकृत्य, ५३६। कर्तुरीप्सिततमं कर्म ।१।४।४९। कर्तुः स्वर्थः । न वाऽविभरिसादौ अन्तरेणापि प्रख्यं कर्ता प्रतीयत इति भेत्तेत्यादावपि कर्ता प्रकृत्यर्थ एवेति युज्यते वक्तुम् । अतस्त्रिकमेव प्रातिपदिकार्थः, संख्याकर्मादयस्तु विभक्तयर्था इति ॥ लिङ्गं टाबादिवाच्यमिति पक्षे आदितो द्विकमेवेत्यन्ये । तत्र खार्थों विशेषणम् । द्रव्यं विशेष्यम् । लिङ्गं स्रीलादि । संख्या एकलादिः । कारकं कर्मादि ॥ ५३४ संवोधने च । मात्रत्र- हणात्तत्प्रखाख्यानपक्षेऽपि प्रातिपादिकार्थं एव प्रथमेति नियमाद्वा संबोधनाधिक्येऽप्राप्तावस्यारम्भः । इह संवोधनं प्रकृत्यर्थं प्रति विशेष्यं, क्रियां प्रति विशेषणम् । तथा च 'व्रजानि देवदत्त' इत्यादौ 'एकतिङ्वाक्यम्' इति वाक्यत्वे सिद्धे 'आमन्त्रि- तस्य च' इति निघातो भवति, कियां प्रखविशेषणले तु भिन्नवाक्यलान्नैतत्सिध्येत् । 'समानवाक्ये निघातयुष्मदस्मदादेशा वक्तव्याः' इति वार्तिकात् । तथा चोक्तम्---'संबोधनपदं यच्च तत् कियायां विशेषणम् । त्रजानि देवदत्तेति निघातोऽत्र तथा सति' इति । एवं च राम मां पाहीति वाक्यस्य रामसंबन्धिसंवोधनविषयो मत्कर्मकं रक्षणमर्थः । त्रजानि देवदत्ते- खत्र तु देवदत्तसंबन्धिसंबोधनविषयो मत्कर्तृकं गमनमर्थः ॥ इति प्रथमा ॥ ५३६ कर्त्तरीप्सिततमं कर्म । कर्तुरिति 'कत्य च वर्तमाने’ इति कर्तीरे षष्ठी । आप्नोतेः सन् द्विलम् ‘आप्ज्ञप्युधामीत्’, ‘अत्र लोपोऽभ्यासस्य’ इत्यभ्यासलोपः ‘मतिवु- दिपूजार्थेभ्यश्व’ इति वर्तमाने क्तः । मतिरिहेच्छा, न तु वुद्धिः, पुनर्वुद्धिग्रहणात् । ततः ‘अतिशायने तमबिष्ठनां’ इत्यति- शये तमप् । एवत्र कत्री आम्मिन्यमाणननं कर्मेलर्थः । कर्ता च धातूपात्तव्यापाराश्रयः । स च केनापुमिन्छतीति करणा- काङ्खायां विशेषणीभूतेन व्यापारेणेखर्थाङभ्यते, तदाह-क्रिययेति । क्तप्रखयेनोपस्थितं वर्तमानलं चेह न विवक्षितम् । तेन कटं इतवान् करिष्यतीलादि सिदम् ॥----कार् कमिति । एतच 'कारके' इलधिकाराह्रभ्यते । तत्र हि व्यलयेन प्रथमार्थे सप्तमी । प्रतिसूत्रं वाक्यं भित्त्वा कारकसंज्ञाऽनेन विधीयते । तद्यथा--अपाये ध्रुवं कारकसंज्ञं स्यात् । ततोऽपादा- नम् । उक्तं कारकमपादानं स्यात् । पुनः कारकशब्दानुवृत्तिसामर्थ्याद्विशेषसंज्ञाभिः सह समावेशसिद्धिः । तेन स्तम्बेरम इसत्राधिकरणलात्सप्तमी । कारकलाद् ‘गतिकारकोपपदात् कृत्’ इति कृदुत्तरपदप्रकृतिस्वरश्च सिध्यति । अन्यथा ‘तत्पु- रुषे तुल्यार्थ-' इलादिना पूर्वपदप्रकृतिखरः स्यात् । न चात्रोपपदस्वरेणान्यथासिद्धिः शङ्क्या । 'स्तम्वकर्णयोः' इति निर्देशात् । प्रातिपदिकस्रोपपदलेऽपि सप्तम्यन्तस्यातथालात् । यद्यपीह थाथादिस्तरेणैवान्तोदात्तलं सिध्यति, तथाप्यप्प्रत्ययसाहचर्येण एरच एव तत्रोपादानान्नास्ति थाथादिखरेण तत्सिद्धिरित्याहुः ॥ अन्वर्था चेयं संज्ञा-करोतीति कारकमिति । तेन 'त्राह्मणस्य पुत्रं पन्थानं पृच्छति' इत्यत्र कियानन्वयिनो न भवति । त्राह्मणो ह्यत्र पुत्रविशेषणं न तु कियान्वयीति ॥---पुरासेनि । भुजिकियां प्रति पयसः प्रकृष्टोपकारकलेऽपि ओदन एवात्र ईप्सिततमः, पयस्तु संस्कारकलात्करणम् । न ह्यसौं केवल- पयसः पानेन संतुष्यति, किं तु तत्संस्कृतेनौदनेन । यदा तु पय एव ईप्सिततममस्य भवति, तदा कर्मलं भवत्येव-पयः पिग्तीति ॥-कर्मेत्यनुवृत्ताविति । 'अधिशीङ्स्थासां कर्म' इति सूत्रात् ॥ ५३७ अनभिहित इति । ननु वहुपटुरि- खादौ बहुच्प्रखयेनोक्तार्थलात् कल्पबादयो यथा न प्रवर्तेन्ते तथा क्रियते कट इस्वादावपि तिदादिनिरुक्ता-गैलद्रितीया न भविष्यति । किं च कटं करोतीसादौ सावकाशा द्वितीया कृतः कट इत्यादौ निरवकाशया प्रथमया बाधिप्यते । न च त्रक्षः उक्ष इलादौ प्रथमाया अवकाशः । तत्रापि प्रतीयमानामस्तिक्रियां प्रति कर्तृलेन तृतीयाप्रसङ्गात् । अश्वोच्येत— नीलमिदं न तु रक्तमित्यादौ विशेषणान्तरनिर्वतितात्पर्यके अस्तिक्रियाया अनावश्यकलात् प्रथमाया अस्त्येवावकाश इति, तर्हि उभयोः सावकाशले परलात् प्रथमैव स्यात् । तथा चानभिहिताधिकारो वृथैवेति चेत् । अत्राहुः---‘संख्या विभक्त्यर्थः’ इति पक्षे सूत्रारम्भ आवश्यकः । तथा हि---सूत्रारम्भे ‘कर्मणि द्वितीया’ इत्यस्यानभिहिते कर्मणि यदेकलं तत्र द्वितीयैकवचनमिखर्थः । सूत्रानारम्भे च कर्मणि यदेकलं तत्र द्वितीयैकवचनमिति हि वाक्यार्थः । तथा च सति कृतः कट इलादौ क्तेन कर्ममात्रोक्तावपि तदेकलस्यानुक्ततया अम् दुर्घारः स्यात् । न च परलात् प्रथमैव स्यादिति वाच्यम् । कर्तव्यः कट इलादौ ततोऽपि परलेन ऋचोगलक्षणषष्ठीप्रसङ्गात् । ‘कारकं विभक्त्यर्थः’ इति पक्षे तु कारकस्य क्तप्रलयादिनैवोक्त- लात् प्रातिपदिकार्थे प्रवृत्तायाः प्रथमाया एकलादिबोधनसंभवाचामादिविभक्तेरप्रवृत्तौ ‘अनभिहिते’ इति सूत्रं प्रलाख्यात- माकरे इति । कारकं प्रातिपदिकार्थं इति पक्षे तु ‘अनभिहिते’ इलस्य ‘अद्योत्से’ इल्पर्थः । तथा च क्तप्रलयादिभिरयोत्से</p>
+<p>तत्त्वबोधिनीव्याख्यासंबलिता । कारकप्रकरणम् ]</p>
+<p>833 ५३८। कर्मणि द्वितीया । २। ३। २। अनके कर्मणि</p>
+<p>विषष्ठक्षोऽपि संवर्ध्य स्वयं रेक्कर्डाटर,।</p>
+<p>सांप्रतमित्यस्य हि युज्यत इत्यर्थः । हितीया स्वात् । हरिं भजति । अभिहिते तु कर्मणि प्राति- पदिकार्थमात्र इति प्रथमैव । अभिधानं च प्रायेण तिङ्कु-</p>
+<p>५३९। तथायुक्तं चानीप्सितम्। १। १। ४। ५०। त्तद्वितसमासेः । तिङ्-हरिः सेव्यते । कृत्-लक्ष्म्या</p>
+<p>ईण्सिततमवत्त्रियया युक्तमनीण्सितमपि कारकं कमैसंज्ञं सेवितः । तद्धितः-शतेन कीतः शत्यः । समासः-प्राप्त आ-</p>
+<p>स्यात् । आमं गच्छन् तृणं स्पृशति । ओदनं अञ्जानो नन्दो यं स प्राप्तानन्दः । कचिन्निपातेनाभिधानम् । यथा-</p>
+<p>विषं अङ्के। कर्मणि द्वितीयेत्यादिवाक्यार्थः । तत्राप्येकेन द्योतिते द्योतकान्तरं न प्रवर्तेत इत्यभ्युपगमे लनभिहिताधिकारो नातीवोप- युज्यत इति दिक् ॥ ५३८ हारिं भजतीति । भजनकियया हरौ प्रीतैरुत्पादात्प्रीतिविशिष्टतया कियाव्याप्यलेन हरिः कर्म, तद्विशिष्टं भजनं वाक्यार्थः । हरिनिष्ठप्रीलानुकूल एकदेवदत्तादिनिष्ठो वर्तमानो व्यापार इति निष्कृष्टोऽर्थः । हरिः सेव्यत इत्यत्राप्येवमेव, 'कियाप्रधानमाख्यातम्' इति सिद्धान्तात् । धातूपस्थिता किया तिडर्थ प्रति विशेष्या, न तु कृदर्थ प्रतीव विशेषणमिति हि तस्यार्थः । अत एव पाचको व्रजतीतिवत्पचति व्रजतीति नैकं वाक्यम् । पाककर्तृकर्तृकं गमनं हि पाचको वजतीलस्यार्थः । एककर्तृका पचिक्रिया, एककर्तृका गमिक्रियेति पचतिवजल्योः पृथगेवार्थः । एवं च प्रथमान्तविशेष्यको बोध इति नैयायिकोद्धोषो भाष्यायनुसारिभिर्नादर्तव्यः । तन्मते हि पाककर्ता व्रजनानुकुलकृतिमानिति पाचको वर्जतीत्य- स्यार्थः । पचतित्रजस्रोस्त पाकानुकूला कृतिर्त्रजसर्थं इस्रेवंरूपेण वाक्यार्थपर्यवसानात् , तस्य च भाष्यादिग्रन्थविरो- धात् ॥ किं च हरिं भजति देवदत्तः, हरिः सेव्यते देवदत्तेनेत्यत्र चैकरूप एव शाब्दबोध इत्युक्तम् । नैयायिकानां मते भिद्यत एव 'हरिनिष्ठप्रीलनुकूलकृलाश्रयो देवदत्तः', 'देवदत्तनिष्ठकृतिजन्यप्रीलाश्रयो हरिः' इत्युभयत्र भेदेन वाक्यार्थपर्यव- सानात् । तस्मात् प्रथमान्तविशेष्यकबोधो भाष्याद्यनुसारिभिर्नादर्तव्य एव । यास्कोऽप्याह----'भावप्रधानमाख्यातं सत्त्व- प्रधानानि नामानि' इति । परय सगो धावतीत्यादौ तु सगकर्तृकं गमनं दत्रिकियायां कर्म; प्रधानं तु दत्रिकियैव । उक्तं च- 'सुबन्तं हि यथाऽनेकं तिङन्तस्य विशेषणम् । तथा तिङन्तमप्याहुस्तिङन्तस्य विशेषणम्' इति । न च लौकिकप्रयोगेपु तिडन्तस्य तिङन्तविशेषणलं दुर्रुभमिति मन्तव्यम् । 'पुरीमवस्कन्द छनीहि नन्दनम्' इति माघश्ळोकस्य पुर्यवस्कन्दन- नन्दनलवनादिरूपा अखास्थ्यकियेखर्थ इति ‘समुचयेऽन्यतरस्याम्’ इति सूत्रे मूले स्फुटीभविष्यति । एवं च पचति- भवतीलस्य-पचिकिया भवतीलयौं भाष्यमते बोध्य इति दिक् ॥-अभिहिते त्विति । नन्वेवं 'पक्रमोदनं भुङ्के' इत्यत्रापि द्वितीया न स्यादिति चेन् । मैवम् । इह हि पचिभुजिनिरूपिते द्वे कर्मलशक्ती, तत्र प्रधानीभूतभुजिकियानिरू- पितामनभिहितां शक्तिमादाय द्वितीयोत्पत्तेः । अत एव आसने आस्ते इलात्र सप्तमी संगच्छते, ल्युटाऽधिकरणलस्रोक्त- लेऽपि तिङन्तोपस्थाप्यक्रियानिरूपिताधिकरणलस्यानुक्तलात् ॥---शत्य इति । 'शताच ठन्यतावशते' इति यत् ॥--- प्राप्तानन्द इति । इह 'गल्पर्थाकर्मक-' इति कर्तरि क्तः । आतन्द्रकर्त् क्राफिकर्णतन् इल्पर्थः ॥ यदुक्तं 'प्रायेण' इति तस्य फलमाह-कचिन्निपातेनेति ।--विषवृक्ष इति । संवर्ध्येलत्र छेत्तुमिलत्र चार्थाद्विषवृक्षमिति गम्यत इति ध्येयम् ॥ —युज्यत इत्यर्थ इति । एतेन निपातानां द्योतऋखमेवेति नियमो नास्तीति ध्वनितम् ॥—५३९ तथायुक्तम्—। तथेत्युके कथं युक्तामिति जिज्ञासायामाह---ईप्सिततमवदिति ॥ सूत्रे चशब्दोऽपिशब्दार्थं वर्तत इति ध्वनयन्नाह----अमीप्सित- मणीति । ईप्सितादन्यदनीप्सितमिति पर्युदासोऽयं, तेन यदुपेक्ष्यं, यच देष्यं तद् द्रयमपीह गृह्यत इत्याज्ञयेनायसुदाह- रति--ग्रामं गच्छन् तूणं स्पृशतीति । यथा स्पृश्यमानस्य प्रामादेरीष्सितस्य क्रियायोगस्तजन्यसंयोगादिफलाधार- लात् तथैवानीप्सितस्य तृणादेरपीति भावः ॥ इह हि आमं गच्छतस्तृणस्पर्शनं नान्तरीयकं, तृणस्पानीप्सितलात् । यदा त तणमपीण्सिततमं भवति तदा पूर्वेणेव सिद्धम् । उपेक्ष्यं च नोपेक्षाबुद्धिविषयः, नदी कूलं कषतीत्यचेतने तदसंभवात् । किं तु यत्रेप्साद्वेषयोरभावस्तदुपेक्ष्यमिति विवक्षितम् ॥-विषमिति । अत्र विषं हेर्यमप्योदनवद्भजिना संबन्धात्कर्म ॥ ननु य एव पुरुषो व्याध्यादिना पीड्यमानो मरणमेव श्रेयो मन्यते तस्य विषमपीप्सितमेव । योऽपि आन्सा सुङ्के तस्यापि गुडादिवद्घच्चा व्यवसीयमानं विषमीप्सितमेव । कथमन्यथा प्रवर्तेत । तसादिदमुदाहरणमयुक्तमेवेति चेत् । अत्राहः--- यदा कश्चिन्मरणकातरोऽपि वैरिणा निगृह्यमाणो विषं भुङ्के, तदेदमुदाहरणमिति । अनीप्सितग्रहणं स्पष्टप्रतिपत्त्यर्थं, ‘तथा युक्तम्-’ इत्यस्यारम्भादेवेष्टसिद्धेः ॥ स्यादेतत्—‘धातूपस्थाप्यफळाश्रयः कर्मे’ इत्येवास्तु, किमनेन ‘कर्तुरीप्सिततमम्-’ इलाविसूत्रद्वयकथनेनेति चेत् । अत्राहुः---अमेर्माणवकं वारयतीलत्र ‘वारणार्थानामीप्सितः’ इति सूत्रेण माणवकस्या-<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">2</a></sup><sup id="fnref:p139-2"><a class="footnote-ref" href="#fn:p139-2">3</a></sup></p>
+<p>[ पूर्वार्थ-</p>
+<p>सिद्धान्तकोमुदी । १३४</p>
+<p>मित्यर्थः। गां दोग्धि पयः । बलिं याचते वसुधाम्; ५४०। अकथितं च । १। ४। ५१। अपादानादिविशेषे-</p>
+<p>अविनीतं विनयं याचते । तण्डुलानोदनं पचति । रविवक्षितं कारकं कर्मसंज्ञं स्वातु ।</p>
+<p>गर्गान् इातं दण्डयति । वजमवरुणदि गाम् । दुह्याच्पच्दण्ड्रधिप्रच्छिचित्र्शासुजिमथ्सुषाम् ।</p>
+<p>माणवकं पन्थानं पृच्छति । वृक्षमवचिनोति फलानि । कर्मुयुक् स्यादकथितं तथा स्यान्नीहरूष्वहाम् ॥</p>
+<p>माणवकं धर्मं ब्रूते शास्ति वा। शतं जयति देवदत्तम् ।</p>
+<p>सुधां क्षीरनिधिं मझाति । देवदत्तं शतं मुण्णाति । आम दुहादीनां द्वादशानां तथा नीप्रभृतीनां चतुणां</p>
+<p>मजां नयति, हरति, कर्षति, वहति वा। अर्थनिवन्धनेया कर्मणा यद्युज्यते तदेवाकथितं कर्मेति परिगणनं कर्तव्य- पादानलं प्राप्तं तद्वाधनाय 'कर्तुरीप्सिततमम्' इति वक्तव्यमेव । एवं च द्वेष्योदासीनयोः संग्रहार्थ 'तथायुक्तम्-' इखपि आवश्यकमेवेति ॥ ५४० अकथितं च । केनाकथितमित्याकाङ्घायामाह - अपादानादिविरोषेरिति । अपादानं-संप्रदानं- अधिकरणं-कर्म-करणं-कर्ता-हेतुरिसैतैविंशेषैरिसर्थः ॥---अविवक्षितमिति । अपादानादिविशेषविवक्षायां तु गोदींग्धि पयः । बलेर्याचते वसुधाम् । व्रजेSवरुणदि गाम् । इत्येवं पश्चम्यादय एव भवन्तीति भावः । एतेन पाणिना कांस्यपात्र्यां दोभ्धीखत्र करणाधिकरणयोरतिप्रसङ्गः, तयोस्तु दण्डेन करोति, कटे तिष्ठतीखादिरवकाशः, दुहादिपरिगणनात्-इखाक्षेपो निरस्तः, करणाधिकरणसंज्ञयोरिह विवक्षितलात् । यदि तु सूत्रेऽऋथितशब्दोऽप्रधानपर्यायो न लनुक्तपर्याय इत्यभ्युपग- म्येत, तदा सादेवायमाक्षेपो न लन्यथा ॥----कारकमिति । ततश्च बाह्मणस्य पुत्रं पृच्छतीत्यत्र नातिप्रसङः ॥---दुह्या- जिति । 'दण्ड दण्डनिपातने' चुरादिः । इह तु दण्डिर्प्रहणार्थों न तु निग्रहार्थः । प्रच्छीत्यागन्तुकेनेकारेण निर्देशो न लिका। 'ग्रहिज्या-' इति संप्रसारणप्रसङ्गात् ॥ कर्ममुगिति । कर्मणा युज्यते कर्मयुक् । 'सत्स्द्रिष-' इत्यादिना संज्ञकं भवतीसर्थः । एतेन दुहादीनां द्विकर्मकलं स्फोरितम् ॥ अन्ये त्वाहः--कर्मयुगिलत्र कर्मशब्देन कियोच्यत इति । तन कियाऽन्वयीलर्थः ॥---परिगणनमिति । तेन नटस्य राणोति गाथामिलादौ नातिप्रसङ्ग इति भावः । इह हि गाथा- कर्मकं नटसंबन्धि श्रवणं वाक्यार्थः । तेन कियान्वयिलान्नटस्य कारकल्वमस्त्रेव ॥-गां दोग्धीति । पयःकर्मकं गोसं- वन्धि दोहनमर्थः । पयोऽत्र मुख्यं कर्म, कर्तुरीप्सिततमलात् । गौस्तु पयसो निमित्ततामात्रेणोपात्ता, न तु वस्तुसताऽप्यवधि- भावेनेत्यपादानसंज्ञाया अप्रवृत्तेरनेन कर्मसंज्ञिका भवति । तदुक्तं हरदत्तेन-- ‘यद्यपि गोरवधिभावो विद्यते तथाप्यविवक्षिते तस्मित्तिमित्तमात्रविवक्षायामुदाहरणोपपत्तिः' इति । एतेनावधित्वविवक्षायां गोरिति पत्रम्येवेति स्पष्टम् । यदा तु गौरिसेत- त्प्यसा संवध्यते तदा गोशब्दात्षध्येव भवतीत्यपि बोध्यम् ॥ यत्तु प्राचा-‘दुह्याच्यर्थरुधिप्रच्छिचित्र्रशामुजिकर्मयुक् । नीहृकृष्मन्थवहदण्ड्य्रहमुष्पचिकर्मभाक्' इति पठितं, तत्र यहेः पाठोऽप्रामाणिकः । इतरेषां तु द्विकर्मकलं यद्यपि प्रामा- णिकं तथापि संदर्भाग्रुद्धिः । तथा हि---दुह्यादीव्र्यादींश्व द्वैरात्येन पठिला भावकर्मप्रक्रियाशेषे ‘लकृत्यक्तखलर्थाः किं द्विकर्म- केभ्यो मुख्ये कर्मणि स्युगौणे वा' इत्याशङ्कायां खयमेव पठितं- ‘न्यादयो ण्यन्तनिष्कर्मगत्यर्था मुख्यकर्मणि । प्रत्ययं यान्ति दुह्यादिगोंणेऽन्ये तु यथारुचि' इति । एवं च दण्डिमन्थिभ्यामपि सुख्ये स्यात् । न चेष्ठापत्तिः । गर्गाः शतं दण्ड्यन्तामिति भाष्यविरोधात् । शतं हात्र प्रधानं न तु गर्गाः, 'अर्थिनश्च राजानो हिरण्येन भवन्ति' इति वाक्यशेषात् दण्डिरत्र ग्रह- णार्थः न तु निम्रहार्थ इत्युक्तम् । अत एवात्र समुदाये वाक्यपरिसमाप्तिः, गुणानुरोधेन प्रधानावृत्तेरसंभवात् । तथा मन्थे- रपि प्रधाने स्यादिष्यते तु गौणे । तथा च भारविः---- 'येनापविद्वसलिलस्फुटनागसद्मा देवासुरैरम्टतमम्बुनिधिर्ममन्थे' इति । अत्रामृतं मुख्यं, उद्देश्यलात्, अम्वुनिधिस्तु गौणः ॥—वलिं याचत इति । अत्र प्रार्थनार्थस्य याचेर्वसुधा मुख्यं कर्म, तेन युक्तो बर्लिवेस्तुतोऽवधिरपि तदविवक्षायामनेन कर्म भवति ॥----अविनीतमिति । अनुनयार्थस्य याचेरविनीतो मुख्यं कर्म, अविनीतं विनयायानुनयतीत्यर्थः । विनयस्य तादर्थ्याविवक्षायाम् 'अकथितं च' इति कर्मसंज्ञा ॥--तण्डुला- निति । निर्वतनार्थस्य पचेरोदनो मुख्यं कर्म, ओदनं निर्वतीयतीलर्थः । तण्डुलास्तु करणलाविवक्षायामकथितं कर्म ॥ अन्ये त्वाहुः-- ‘व्यर्थः पचिः’ इति भाष्यपर्यालोचनया तण्डुलानोदनं पचतीत्यस्य तण्डुलान्विक्ठेदयन्नोदनं निर्वर्तयतीत्यर्थः । दुह्यादिषु पचेः परिगणनमप्रामाणिकं, भाष्यकैयटयोरनुक्तलादिति ॥--गर्गानिति । प्रहणार्थस्य दण्डेः इातं मुख्यं कर्म, गर्ग, स्लपादान लाविवक्षायामकथित कमं ॥ - वजमिति । अत्र गौर्मुख्यं कमें, वजं लथिकरणलाविवक्षायाम् 'अकथितं च' इति कमें भवति । एवमग्रेऽप्यू धम् ॥-अर्थनिवन्धनेति । न तु खरूपाश्रया । 'अहमपीदमचोद्यं चोद्ये' इति ‘तद्राज’सूत्रभाष्ये पृच्छिपर्यायस्य चुदेरपि द्विकर्मकलदर्शन।दिति भावः । अत् एव ‘स्थास्नुं रणे स्नेरमुखो जगाद मारीच- सुचैर्वचनं महार्थम्' इति भट्टिः प्रायुङ्क । एवं च नाथत्यादयो बहवो दिकर्मका ज्ञेयाः । स्यादेतत्---यद्यर्थनिबन्धनेयं संज्ञा तर्हि नीवह्योरन्यतरो न पठनीयः, उभयोरप्येकार्थलादिति चेत्, सल्पम् । भारं नहति भारं नयतीलेज यदि विलक्षणोऽर्थोऽ-</p>
+<p>तत्त्वबोधिनीव्याख्यासंवलिता । कारकप्रकरणम्</p>
+<p>१३५ संज्ञा। बलिं भिक्षते वसुधाम् । माणवकं धर्म भाषते,</p>
+<p>काणामणि कर्ता स णौ । ११४१४२। गलावर्थानां शब्द-</p>
+<p>कर्मणामकर्मकाणां चाणो यः कर्ता स णो कर्म स्यात । अभिधत्ते, वक्तीत्यादि । कारकं किम् । माणवकस्य पितरं</p>
+<p>शत्रूनगमयत्स्वर्गं वेदार्थं स्वानवेदयत् । पन्थानं प्रच्छति । 🕾 अकर्मकधात्रभियोंगे देशः</p>
+<p>आशयचास्ततं देवान्वेद्मध्यापयद्विधिस् ॥ १ ॥ कालो भावो गन्तव्योऽध्वा च कैर्मसंज्ञक इति</p>
+<p>आसयत्सलिले पृथ्वीं यः स मे श्रीहरिर्गतिः। वाच्यम् । कुरून् खपिति । मासमास्ते । गोदोहमास्ते ।</p>
+<p>गतीत्यादि किम् । पाचयत्योदनं देवदत्तेन । अण्य- फ्रोशमास्ते ।</p>
+<p>न्तानां किम् । गैमयति देवदत्तो यज्ञदत्तं, तमपरः ५४१ । गतिवुद्धिप्रत्यवसानार्थशब्दकर्माकर्म- प्रयुक्के-गमयति देवदत्तेन यज्ञदत्तं</p>
+<p>विष्णुमित्रः । नुभूयते तदा द्रयमपि पठनीयमेव, यदि तु नानुभूयते तर्ह्यन्यतरो न पठनीयः, उभयथाऽपि लक्ष्यस्य निर्बाधलात् ॥ अत्र वदन्ति---- 'जप्राह द्युतरुं शकम्' इत्युदाहरणमप्ययुक्तमिति मनोरमोक्तं चिन्त्यमेव । संज्ञाया अर्थनिवन्धनलादृण्डेर्प्रहणार्थ- लाचेति ॥-वलिं भिक्षत इति । 'भिक्ष भिक्षायामलाभे लाभे च' भिक्षते याचत इल्पर्थः ॥-देश इति । कुरुपज्ञा- लादिरेवेह गृह्यते । तेन 'अधिशीङ्स्थासां कर्म' इलस्य न वैयर्थ्यम् , अधिपूर्वाणामेवैषामाधारः कर्मेति नियमार्थलाभ्युपग- मेऽपि वैकुण्ठे वर्तते इत्यादिष्वतिप्रसङ्गः स्यादेवेत्याशयेन तथैवोदाहरति—कुरूनिति ॥—गोदोहमितिः । न चेह काललात्सिदिः, लोके काललेन प्रसिद्धस्य मासादेरेव कालशब्देन प्रहणात् । तेन घटमास्ते इलादि न भवति, जन्यमात्रं कालोपाधिरिति घटादेरपि काललात् ॥ यत्तु प्राचा- ‘अकर्मकधातुभियोंगे देशकालाष्वभावेभ्यो द्वितीयेति कचित्’ इत्युक्ला नदीमारत इत्युदाहृतम् । तदसंगतम् । यामसमूहः कुर्वादिरेव देशो गृह्यते, न तु प्रदेशमात्रम्, तेन यामं खपि- तीति न भवतीत्याकरात् । अध्वेति च न्यूनम् , अध्वानं खपितीत्यस्यापि प्रसङ्गात् । अत एव आकरेऽध्वा गन्तव्यलेन विशेषितः । गन्तव्यलेन प्रसिद्धो नियतपरिमाणः क्रोशादिरिति च व्याख्यातम् । द्वितीयेखप्यसङ्गतम् , कर्मसंज्ञाया अविहि- तलात्कर्मणि लादयो न स्युरित्यास्यते मास इत्यादिप्रयोगाभावप्रसङ्गात् । केचिदित्युक्तिस्तन्मतदौर्वत्यसूचनायेति कथंचि- व्याख्याय पूर्वोक्तदोषपरिहारेऽपि नदीमास्त इत्युदाहरणस्यासांगत्यदोषतादवस्थ्यमेवेति ध्येयम् ॥ ५४१ गतिवुद्धि-। प्रत्यव- सानं भक्षणम ॥--- राब्दकर्मणासिति । शब्दः कर्म कारकं येषां तेषामित्यर्थः । कर्मशब्दो ह्यत्र कारकपरः, न तु 'कर्तरि कर्मव्यतिहारे' इत्यत्रेव कियापरः, कृत्रिमे कार्यसंप्रत्ययात् कर्मग्रहणसामर्थ्याच । अन्यथा हि 'गतिबुद्धिप्रत्यवसानशब्दा- र्थोकर्मकाणाम्’ इत्येव ब्र्यात् ॥---अणौ यः कर्तेति । अनुत्पन्ने णिचि शुद्धधातुवाच्यां कियां प्रति यः कर्ता स ण्यन्त- धातुवाच्यां कियां प्रति कर्मसंज्ञः स्यादित्धर्थः । नियमार्थमेतत्सूत्रमिति प्रात्रः । णिजर्थेनाप्यमानस्य यदि भवति तर्हि गल्यर्थादीनामेव कर्तुरिति । तेन पाचयति देवदत्तो यज्ञदत्तेनेल्यत्र प्रयोज्ये कर्तरि प्रकृल्यर्थं प्रति कर्तृल्ख्येव निरपवादलेना- वस्थानान्तीया सिध्यति । उक्तं च---'गुणकियायां खातव्यात्प्रेषणे कर्मतां गतः । नियमात्कर्मसंज्ञायाः खधर्मेणाभिधीयते' इति । कर्तुः खधर्मेण तृतीययेत्यर्थः ॥ ननु णिजर्थ प्रति कर्मलं बाधिला प्रकृत्यर्थ प्रति कर्तृल पर्रलादेव सिद्धम् , अन्तरङ्ग- लाच । खकारकविश्रिष्टा हि किया णिजर्थेन संबध्यते, हेतुमति णिज्विधानात् । कर्तृप्रयोजकस्य हेतुलात् । अत एव उप- जीव्याऽपि कर्तसंज्ञा । एवं च---'परलादन्तरङ्गलादुपजीव्यतयापि च । प्रयोज्यस्यास्तु कर्तृलं गलादेर्विधितोचिता' । यद्यपि विधिपक्षेऽपि लक्ष्यं निर्बाधमेव, तथापि नियमसूत्रमिदमिति प्राचां प्रन्थो विरुध्यत इति चेत्। अत्राहुः--णिजर्थस शाब्दं प्राधान्यं पुरस्कृत्य प्राधानानुरोधिन्याः कर्मसंज्ञायाः प्राबल्याद्विप्रतिषेध एव नास्तीति परलात्कर्तृलसिद्धिरिलेतन्न संगच्छते । अन्तरङ्गलोपजीव्यले अपि प्रधानं प्रति प्राबल्यं न प्रयोजयतः, ततश्च नियमार्थलोक्तिः प्राचां निर्वाधैवेति ॥ गखादिण्यन्तान् कमेणोदाहरति-रात्रूनिति । शत्रवः खर्गमगच्छन्, तान् श्रीहरिः खर्गमगमयदिति । गमेरण्यन्तावस्थायां शत्रवः कर्तारस्ते ण्यन्तावस्थायां कर्म अभवन् । खर्गकर्मकं शत्रुनिष्ठं यद्रमनं तदनुकूलो यन्निष्ठो व्यापारः स श्रीहरिमें गति- रिति वाक्यार्थः । एवमग्रेऽप्यूह्यम् ॥--वेदार्थमिति । स्वे-स्वकीया वेदार्थमविदुस्तान् श्रीहरिवेंदार्थमवेदयत् । तथा देवा अमृतम् आश्चन्, तानाशयत्। विधिः वेदमध्येत तं-ब्रह्माणं वेदमध्यापयद्-अपाठयत्। सलिले पृथ्वी आस्त, तां यो हरि- रासयत्-स्थापयतिस्म स हरिमें गतिरित्यन्वयः ॥ ननु शत्रणामनेन कर्मले कृते कर्मण ईप्सिततमः स्वर्गः, न तु कर्तुरिति कर्तुरीप्सिततमलाभावात् स्वर्गस्य कर्मलं न स्यात् ॥ अत्र केचित्--- 'गतिवुद्धि-' इति कर्मलस्य बहिरङ्गलेन ततः स्वेमेव धालर्थव्यापारप्रयुक्तं कर्मलं खर्गस्य निर्बाधमिल्यरोष इति ॥ अन्ये त---- 'कर्तुरीप्सिततमम्-' इलत्र कर्तृत्रहणं स्वतन्त्रस्योपलक्षणम् । स्वातन्न्यं च धातूपात्तव्यापाराश्रयत्वमेव । तच प्रयोजकसंनिधानेऽपि प्रयोज्यस्यास्त्येवेति न काऽप्यतु- पपत्तिः । न च खतन्त्रे संकेतितस्य कर्तृपदस्य तत्रैव लक्षणा न संगच्छते, एकस्पैकस्पिन्नेवार्थे शक्तिलक्षणोभयाभ्युपगमस्य<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">4</a></sup></p>
+<p>ाँ पूर्वाधें-</p>
+<p>सिद्धान्तकौमुदी । १३६</p>
+<p>दर्शयति हरिभक्तान् । सत्रे ज्ञानसामान्यार्थानामेव यहणं, 🕸 नीवह्योर्न । नाययति वाहयति वा भारं भ्रत्येन ।</p>
+<p>न त तद्विशेषार्थानामिसनेन ज्ञाप्यते । तेन स्मरात जिन्न- नियन्तुकर्त्तुकस्य वहेरनिषेधः । वाह्यति रथं</p>
+<p>ती सादीनां न । स्तारमनि झापयति वा देवदसेन । वाहान सतः । 🕾 अदिखाद्योर्न । आदयति खादयति</p>
+<p>🕸 र्शब्दायतेर्ने । शब्दाययति देवदत्तेन । धात्वर्धसंगृ- वाऽन्नं बदुना । 🛞 भक्षेरहिंसार्थस्य न । भक्षयत्वन्नं</p>
+<p>हीतकर्मत्वेनाकर्मकत्वात्प्राप्तिः । येषां देशकालादिभिन्नं वदना । अहिंसार्थस किम् । भक्षेयति बलीवर्दान्</p>
+<p>कर्म न संभवति तेऽत्राकर्मकाः, नै खविवक्षितकर्माः संखम् । &amp; जल्पतिप्रभृतीनामुपसंख्यानम् । जल्प-</p>
+<p>णोऽपि । तेन मासमासयति देवदत्तमित्यादो कर्मत्वं भव- राति भाषयति वा धर्म पुत्रं देवदत्तः । 🛞 हरोश्च । शास्त्रकारासंमतलादिति वाच्यम् । संज्ञान्तरानुपहितखतन्त्रे संकेतितस्य संज्ञान्तरोपहितानुपहितसाधारणे खतन्त्रे उक्षणा- भ्युपगमे बाधकामावात् । अत एव जिधातोर्जये शक्तिः, प्रक्रष्टजये लक्षणा ।---'शक्यादन्येन रूपेण ज्ञाते भवति लक्षणा' इति । तेन प्रजयतीत्यत्र प्रशब्दो बोतकः, प्रक्वष्टजयस्तु जिधातोरेवार्थ इति नैयायिकोक्तिः संगच्छते । नापि कर्तृपदस्य स्वतन्त्रलक्षणायां प्रमाणाभावः शङ्गाः ।—‘प्रधानकर्मण्याख्येये लादीनाहुर्द्विकर्मणाम् । अप्रधाने दुहादीनाम्’ इत्युक्ला ‘ण्यन्ते कर्तुश्च कर्मणः' इति वदतो भाष्यकारस्यैव प्रमाणलात् । न हि लक्षणां विना णिजन्तानां द्विकर्मकता लभ्यते, येन 'ण्यन्ते कर्तुः' इति वचनं सावकाशं स्यादित्याहुः ॥ ॐ नीवह्योरिति । यद्यप्यनयोः प्रापणमर्थो न गतिः तथापि गतिरपि विशे- पणीभूय प्रापणमध्य प्रविष्टेखेतावन्मात्रेण प्राप्तिं मला प्रतिषेध उक्तः ॥ 🛞 नियच्त्रिति । नियन्ता पशुप्रेरकः, न तु सार- धिरेवेति । तेन-वाहयति बलीवर्दान् यवानिति सिध्यति । अस्मादेव भाष्योदाहरणात् 'र्हाढयोंगमपहरति' इति न्यायोऽत्र न खीकियते ॥---अनिषेध इति । प्रयोज्यः कर्मेति वक्तव्यमिति फलितोऽर्थः । यैस्तु प्रापणं गतिशब्देन गृह्यते यैवा न गृह्यते, उभयेषामपीदं वचनमावरयकम् । नीवह्योनेंति वचनं तु यैः प्रापणं गतिशब्देन न गृह्यते तेपामनावश्यक- मिति वोध्यम् ॥—सृत इति । 'नियन्ता प्राजिता यन्ता सूतः क्षत्ता च सारथिः' इत्यमरः ॥ २ प्रत्यवसानार्थलात्कर्मले प्राप्ते निषेधमाह---अदिखाद्योरिति । 'अद भक्षणे' 'खाह भक्षणे' । प्राचा तु आदीति पठ्यते तत्तु ण्यन्तावस्थानुकरण- मिति बोध्यम् ॥---आद्यतीति । इह 'निगरणचलनार्थेभ्यश्च' इति परस्तैपदनियमो न प्रवर्तते, 'अदेः प्रतिषेधः' इति तस्य निपिद्धलात् । तेनाकर्त्रभियाये कियाफले 'शेषात्कतीरे-' इति परस्तैपदम् , कर्त्रभिप्राये तु 'णिचश्व' इलात्मनेपदं भवसेवेति बोध्यम् ॥ अ भक्षेरिति । नतु 'गतिवुद्धि-' इति सूत्रेणाणौ कर्तुणौं कर्मलं विधीयते न तु णौ कर्तुरिति प्राप्ते- रेवाभावान्निषेधोऽयं व्यर्थ इति चेत् । अत्राहुः---हेतुमण्णिजन्ते विधिरिति निषेधोऽप्यणावित्ययं संनिधानादेतुमण्णिज्व- षय एव, तेन चुरादिणिजन्तेऽपि भक्षयतौ प्राप्तिसत्त्वात्तन्निषेध उपसंख्यात इति ॥---भक्षयतीति । बलीवर्दाः ससं भक्षयन्ति । तान् भक्षयतीखर्थः । क्षेत्रस्थानां यवानां भक्ष्यमाणानां हिंसा ज्ञेया, तस्यामवस्थायां तेषां चेतनलात् ॥ अजरुपतिमभृतीनामिति । ‘जप जल्प व्यक्तायां वाचि’ । पुत्रो धर्मं जल्पति तं देवदत्तो जल्पयतीखण्यन्तावस्थायां पुत्रः कर्ता ण्यन्तावस्थायां कर्म अभवत् । तथा पुत्रो धर्म भाषते तं भाषयति देवदत्तः । न च जल्पतिभाषऌोः शब्द- क्रियखेन ‘गतिवुद्धि-’ इति स्ट्रेणैव सिद्धे उपसंख्यानमिदं व्यर्थमिति भ्रमितव्यम् । शब्दकर्मणामिखस्य शब्दः कर्म कारकं येषामिलर्थात् । अन्यथा ‘वेदमध्यापयद्विधिम्’ इलादेरसिद्धिप्रसङ्गात् । एवं पुत्रो यत् किंचिद्विलपति तं विलापयतीलाद्यप्यू- श्चम् ॥--स्मारयतीति । आध्यानार्थकस्यैव स्मरतेः ‘घटादयो मितः’ इति मित्त्वं, न चिन्तार्थकस्पेति भावः ॥--देव- दत्तेनेति । स्मारयत्येनं वनगुल्म इत्यत्र तु 'णेरणौ-' इति स्त्रे भाष्ये प्रयोगादेव कर्मलं बोध्यम् ॥--- राब्दायय- तीति । शब्दं करोतीलयें ‘शब्दवैर-’ इत्यादिना क्यङ् । ततो हेतुमण्णिच् ॥--धात्वर्थसंगृहीतेति । एतेन शब्दा- ययति सैनिकै रिपूनिति कर्म प्रयुजानाः परास्ताः ॥—न त्वविवक्षितकर्माणोऽपीति । यथा 'लः कर्मणि च-' इति सूत्रे अविवक्षितकर्माणोऽप्यकर्मका इति गृह्यन्ते तथैवेहापि यदि गृह्येरन् तदा ओदनादिकर्मणोऽविवक्षायां पाचयति देवद- त्तमिति स्यात्, न तु देवदत्तेन पाचयतीति । एवं 'गत्यर्थाकर्मक-' इति सूत्रेऽप्यविवक्षितकर्माणोऽकर्मका इति न गृह्यन्ते । दत्तवान् पकवान् इत्यर्थं दत्तः पक इत्यापत्तेः ॥ यत्तु प्राचा- ‘अयकन्दशब्दायह्वेञां न’ इत्युक्तं, तदयुक्तम् । अयतेर्निषेधस्य निर्मूललेन अणो कर्तुणौं कर्मलस्य तत्रेष्टलात् । कन्दह्वेञोस्तु शब्दक्रियलेऽपि शब्दः कर्मकारकं नेति प्राप्तेरेवाभावाचेति स्थितं मनोरमायाम् ॥ यदपि 'श्रुग्रहदशाम्' इति कर्मलमुक्तं, तत्र दशिग्रहणं प्रामाणिकमेव । श्वणोतेस्तु शब्दकर्मकलात्सि- द्रम् । त्राहेर्द्विकर्मकलं यद्यपि ‘अजिमहत्तं जनको धनुस्तत्’ इति भट्टिप्रयोगस्य, ‘अयाचितारं न हि देवदेवमदिः सुतां अस्यति बलीवर्दानिति----हिसाफलके भक्षणे भक्षेर्वतिः । २ शब्दायतेर्नेति----अयं निषेधो व्यर्थः, शब्दायतेः शब्दरूप- कर्मणो धात्वर्थसंगृहीतत्वेऽपि ह्रयतेरिव वहिर्भूतपुत्रादिकर्मणोऽभावे मानाभावेन अकर्मत्वाभावात् इति । ३ न त्वविवक्षितेति---- तदविवक्षा च द्विधा, तदन्वययोग्यधालर्थत्यागादेका, स्थिते च तस्मिन्नथें तत्र संबन्धित्वेनान्वयविवक्षाऽभावरूपा । कारकप्रकरणम् ]</p>
+<p>१३७ त्येव । देवदत्तेन पाचयतीत्यादो त न ॥</p>
+<p>घातपूर्वस्य विशतेराधारः कमें स्यात । अभिनिविज्ञते ५४२ । हकोरन्यतरस्याम् । ११४/५३। हकोरणौ यः</p>
+<p>सन्मार्गम् । 'परिक्रयणे संप्रदानम्-' ५८१ इति सत्राहिह कर्ता स णौ वा कर्मसंज्ञः खात्। हारयति कारयति वा</p>
+<p>मण्डकद्वत्याऽन्यतरसां ग्रहणमनुवर्त्य व्यवस्थितविभा- मूलं मूलेन वा कटम् । २ अभिवादिहजोरातमनेपडे</p>
+<p>षांऽऽश्रयणात्क्वचिन्न, पापेऽभिनिवेशः ॥ वैति वाच्यम । अभिवादयते दर्शयते देवं भक्तं-</p>
+<p>५४५। उपान्वध्याङ्न्सः । १। १। ४८। उपादिपूर्वस्य क्रिंकन वा॥</p>
+<p>वसतेराधारः कर्म स्यात् । उपवसति, अनुवसति, अधिव- ५४३ । अधिशीङस्थासां कर्म । १।४।४६। अधिप-</p>
+<p>सति. आवसति वा वैकण्ठं हरिः । अ अभकत्यर्थस्य वाणामेपामाधारः कर्म खात् । अधिशेते, अधितिष्ठति.</p>
+<p>न। वने उपवसति। अध्यास्ते वा वैकुण्ठं हरिः ॥</p>
+<p>&amp; उभसवैतसोः कार्या धिगुपैर्यादिषु त्रिषु। ५४४। अभिनिविद्याश्च । १। १। ४० अभिनी खेतत्सं-</p>
+<p>हितीयाऽऽझेडिताल्तेषु ततोऽन्यत्रापि दृइयते ॥ आहयितुं शशाक' इति कालिदासप्रयोगस्य चानुगुणम्, तथापि न्ट्रानांगर्भेक । अत एव 'तं धनुरनिष्ठवदेशियनन्द् सुतां ग्राहयितुमुद्दाद्यलेन वोधयितुम्’ इत्येवमुक्तप्रयोगं समर्थयांचकिरे । न च वुद्धर्थलं विनाऽपि यथाश्रुतार्थे एव ग्राहे- र्ष्ट्रिकर्मकलमस्लिति वाच्यम् । तथा हि सति 'जायाप्रतिग्राहितगन्धमाल्याम्' इत्यत्र क्तप्रत्ययेनाभिधानं प्रयोज्यकर्माभूत- धेनोः स्यात्, न तु गन्धमाल्यकर्मणः, 'ण्यन्ते कर्तुश्च कर्मणः' इत्युक्तेः । जायाप्रेरिता हि धेनुर्गन्धमाल्ये प्रतिगृज्ञातीति भव- त्येव धेनुः प्रयोज्यकमे । ततथ जायया गन्धमाल्ये प्रतिप्राहितामिति स्यात् । क्तप्रत्ययानभिहितलेन गन्धमाल्यकर्मणि द्वितीयायाः प्रवृत्तेः ॥ सिद्धान्ते तु जायया प्रतिप्राहिते गन्धमाल्ये ययेति विग्रहः । द्विकर्मकलाभावेन गन्धमाल्यस्यैव क्तप्रखयेनाभिहितलान् । ययेति तृतीया तु णिजर्थ प्रति जायायाः कर्नृलेऽपि णिच्प्रकृत्यर्थ प्रति घेनोः कर्तृलादुपपचते । एवं चेह जायानिष्ठप्रेरणविपयीभूतं गन्धमाल्यकर्मकं यत् प्रतिप्रहणं तत्कर्त्रामिति वृत्त्यर्थः । यद्यपि धेनुकर्तृकं जायानिष्ठप्रेर- णाविषयीभूतं यत्प्रतिग्रहणं तत्कर्माभूते गन्धमाल्ये इति विग्रहार्थः, तथाप्यन्यपदार्थान्तर्भावेणैव विशेषणविशेष्यभाववैपरी- खेन एकार्थाभावः कल्प्यत इति नास्त्यत्रानुपपतिरिति दिक् ॥ ५४२ हको- । हा च का च हकरौ तयोरिति विग्रहः, हश्व कश्च हकोरिति वा । प्रथमान्तेन परिनिष्ठितविभक्तया वा विग्रह इति सिद्धान्तात् । 'गतिवुद्धि-' इत्यादीह नानुवर्तते । तेन उभयत्रविभाषेयम् । अभ्यवपूर्वस्य हरतेर्भक्षणार्थकलात् विकारार्थस्य करोतेश्वाकर्मकलात् 'गतिबुद्धि-' इलादिना अणौ कर्तुः णौ कर्मले प्राप्ते, अर्थान्तरे चानयोः सकर्मकलादप्राप्ते अस्यारम्भात् ॥ अप्राप्तावुदाहरणमाह- हारयतीति । हरति करोति वा कटं मृत्य इत्यण्यन्तावस्थायां मृत्यः कर्ता, स एव ण्यन्तावस्थायां कर्माभूत् । प्राप्ते तूदाहरणम्-तूणमभ्यवहा- रयति सैन्धवान्-तृणमभ्यवहारयति सैन्धवैः, विकारयति सैन्धवान्---विकारयति सैन्धवैरिति बोध्यम् ॥ ननु यदि 'गति- वुद्धि-' इत्यादिरिह नानुवर्तेत, तदैतदेवं स्यात्; तत्रैव मानं न पश्याम इति चेन्मैवम् । 'न वेति विभाषा' इति सूत्रे उभ- यत्रविभाषासु भाष्यकृताऽस्यापि सूत्रस्य गणितलेनोक्तशद्धाया अनवतारात् ॥-अभिवादीति । ‘वद संदेशवचनें’ चरादिराधूषीयः । अभिपूर्वकलान्नमस्कारार्थता । अभिवादयतेरप्राप्तौ दृशेस्तु प्राप्तावयं विकल्पः । अभिवदति देवं भक्तत्तं प्रेरयत्यन्यः-अभिवादयते । 'णिचश्च' इत्यात्मनेपदम् । परसैपदे तु अभिवादगति देवं भक्तेनेत्येव । तथा परयति देवं भक्तः-दर्शयते देवं भक्तमिलादि ॥ ५४४ अभिनित्रि--। नेरल्पाच्तरलेन पूर्वनिपाते कर्तव्ये विपरीतोच्चारणमीदृशसंघातवि- वक्षांथीमिलाह - संघातपूर्वस्यति । तेनेह न- 'निविशते यदि शुक्रशिखापदे' इति ॥ - कचिन्नेति । 'एष्वर्थेष्वभिनि- विष्टानाम्' इति समर्थसूत्रस्यमाष्यप्रयोगोऽत्र मानमिति भावः ॥ ५४५ उपान्च---। छग्विकरणादछग्विकरणं बलीय इति 'वस निवासे' इति भौवादिक एव गृह्यते, न तु 'वस आच्छादने' इसादादिक इसभिप्रेस शपा निर्देशमाह--- उपादिपू- वैस्य वसतेरिति ॥ 'वसेररयर्थस प्रतिषेधः' इति वार्तिकमर्थतो व्याचप्टे-अभुकत्यर्थस्य नेति । वार्तिके अर्थशब्दो निवृत्तिवचनः । भोजननिवृत्तिवाचकस्य वसेराधारः कर्म नेत्सर्थः ॥-वने उपवस्ततीति । कथं तर्हि 'गत्पर्थाकर्मक-' इति सूत्रे 'हरिदिनमुपोषितः' इत्यदाहरणं संगच्छत इति चेत् । अत्राद्धः---वसेरत्र स्थितिरर्थः, भोजननिष्ठत्तिस्लार्थिकीति न खर्थः ॥ प्रकृतिद्विलेन तसोरिति द्विलनिर्देशः । अत्र उभशब्दादयच् न कृतः, अनुकरणशब्दलेनासंख्यावाचिलात् । तथा च उमराब्देन उभयशब्दो लक्ष्यते, केवलात् परत्र तसिलोऽसंभवादिखेके । वस्तुतस्तु वृत्तिविषये अयच्प्रवृत्तावपि उभगब्दा- द्विहितो यस्तस् तदन्तमस्येवेति यथाश्चतं साधु इति तु मनोरमायां स्थितम् ॥--घिगिति । धिक्शब्दयोगेऽपि द्वितीया कार्येखर्थः ॥ अत्र प्राञ्चः--धिगिखविभक्तिको निर्देशो गविखयमाहेतिवत् इलाहुः । तत्र । तथा सलपदान्ततया दृष्टान्ते<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">5</a></sup><sup id="fnref:p143-2"><a class="footnote-ref" href="#fn:p143-2">6</a></sup><sup id="fnref:p143-3"><a class="footnote-ref" href="#fn:p143-3">7</a></sup></p>
+<p>[ पूर्वाधे-</p>
+<p>सिद्धान्तकौमुदी । 826</p>
+<p>५४६ । अन्तराऽन्तरेण युक्ते । रा श आभ्यां डसयतःकृष्णं गोपाः । सर्वतःकृष्णम् । धिक् कृष्णा-</p>
+<p>योगे द्वितीया स्यात् । अन्तरा त्वां मां हरिः । अन्तरेण भक्तम् । उपग्रुपरि लोकं हरिः । अध्यधि लोकम् । अधोऽ-</p>
+<p>हरिं न सुखम्॥ धोलोकन् । &amp; अभितःपरितःसमयानिकषाहाप्रति- योगेऽपि । अभितः कृष्णम् । परितः कृष्णम् । ग्रामं</p>
+<p>५४७। कर्मप्रवचनीयाः । १। १।८३। इत्यविकृत्य ।</p>
+<p>५४८। अनुर्लक्षणे । १। ४।८४। लक्षणे चोत्येऽनुरुक्त समया। निकषा लहाम् । हा इष्णाभक्तम् । तस्य</p>
+<p>संज्ञः खात् । गत्यपसर्गसंज्ञाऽपवादः । शोज्यतेस्पर्थः । व्रभुक्षितं न प्रतिभाति किंचित् ॥ बः' इति सत्रे 'धकिन्' इत्युदाहरणस्यासंगतिप्रसङ्गान् । 'कस्य च दः' इत्यनेन हि कान्ताव्ययस्याकच्संनियोगेन दलं विधीयते, तस्मादिगिति विभक्त्यन्तमेव । परंतु ‘प्रकृतिवदनुकरणम्’ इत्यतिदेशेनाव्ययलात्सुपो छक् । यदि तु धिगित्य- विभक्तिको निर्देश इत्येतावानेव प्राचां ग्रन्थरतदा सम्यगेव । जन्त्र एक्टानो छक्यविभक्तिको निर्देश इति वक्तुं शक्य- सर्वत्र दोध्यम् ॥ अत्र व्याचक्षते—उममर्वतसोरित्यत्र उभसर्वयोर्भणे परस्परसाहचर्यात्तसिलेव गृह्यते, न लाद्यादिभ्य इति तसिः । तथा चोभयत इलादौ ‘तसेश्व’ इलनेन तसिलादेगोऽवगन्तव्यः, तेन यत्र संज्ञायां तसेस्तसिलादेशाभावस्तत्र न द्वितीया, किं तु पष्ठ्येव । तसिलभावस्तु ‘तसेश्व’ इलत्र ‘किंसर्वनामबहुन्यः’ इत्यनुवर्तनादिति ॥-धिकु कृष्णा- भक्तमिति । तस्य निन्दातेलर्थः, पश्चर्थे द्वितीया । स निन्दा इलर्थः, प्रथमार्थे द्वितीयेलेके । कथं धिड् मूर्खेति ? संबोधनपदस्य कियान्वय इति प्रागेवोक्ततया धिकुशब्दयोगाभावादु द्वितीया न प्रवर्तत इति ‘संबोधने च’ इति प्रथमैव भवति । क्रियापदं कचिच्छ्रतं कचिदाक्षिप्तम् । तथा च धिङ् मूर्श्व निषिद्धाचरणमिदमित्येतदिह कल्प्यम् । मूर्खसंवोध्य- कनिषिद्धाचरणस्य निन्धतेति तु वाक्यार्थः । प्रथमार्थे घिग्योगे द्वितीयेति वादिनां तु मूर्खसंबोध्यकं निषिद्धाचरणं निन्ध- मिति वाक्यार्थः ॥ यत्तु 'उपपदविभक्तेः कारकविभक्तिर्वलीयसी' इति संवोधने प्रथमैव भवति, संवोधनपदस्य कर्तृकारक- वाचिलादिलाहुः । तचिन्लम् । संवोधनस्य कर्तृकारकले उक्तिसंभवाभावात् । न च देव प्रसीदेलादौ वस्तुगला देव एव कों जन्देवे जिसंभव इति वाच्यम् । वास्तवकर्तृलेऽपि कारकविभक्तिलस्णालाभात् । किं च देव लां भजे, लां भजन्ति भक्ता इत्यादौ संवोध्यस्य देवस्य वास्तवमपि कर्तृत्वं नास्तीति आस्तां तावत् ॥---उपर्युपरीति । कथं तर्हि ‘उपर्यु- परि बुद्धीनां चरन्तीश्वरवुद्धयः' इति? अत्राहः---उपरिवुद्धीनामुत्तानवुद्धीनामुपरि चरन्तीत्यर्थः । तेनात्राम्रेडितलाभावान्न द्वितीया । यद्दा प्रतिपदोक्तस्य 'उपर्यध्यधसः सामीप्ये' इति कृतद्विलस्य वार्तिके प्रहणादिह च वीप्साद्विचैचनलान्नास्ति- हितीयाप्रसक्तिरिति ॥-अभितःपरित इति । एतच 'अन्यत्रापि दश्यते' इति पूर्वोक्तस्यैव प्रपञ्चभूतमिति व्याचख्युः ॥ -अभितः कृष्णमिति । 'पर्यभिभ्यां च' इति तसिल् । समयानिकषाशब्दौ सामीप्यवचनावव्ययौ । 'विलङ्घ्य लङ्कां निकपा हनिष्यति' इति माघः ॥ हेति खेदे, तदेतदाह-तस्य शोच्यतेति ॥ वुभुक्षितमिति । बुभुक्षितसेलर्थः । एष प्रतिशब्दः जिन्यविसे सामन्त्रवादर्भः, न तु कर्मप्रवचनीयः । तेनात्र 'कर्मप्रवचनीययुक्ते-' इत्युनेन गतार्थता न शङ्ग्रा ॥ ५४६ अन्तरान्तरेण--। प्रतिपदोक्तलान्निपातयोरेव अहणं न तु टावन्तत्तीयान्तयोः, परस्परसाहचर्याच । तद्यथा---- गुरुभार्गवावित्युक्ते प्रहयोरेव प्रतीतिर्न लाचार्यपरग्रुरामयोः । तेन किमनयोरन्तरेण गतेनेति सिद्धम् , किमनयोविंशेषेण ज्ञातेनेखर्थः ॥—अन्तरा त्वां मामिति । तव मम च मध्ये इखर्थः । हरिशब्दात्तु द्वितीया न भवति, अन्तरज्ञतया अथमाया एवोत्पत्तेः ॥-अन्तरेण हरिमिति । हरिं विनेत्यर्थः । मध्ये इत्यर्थेऽप्यन्तरेणशब्दो वर्तते । ‘मृणालसत्रामल- मन्तरेण स्थितश्वलचामरयोर्द्वयं सः' इति । चलचामरयोर्द्वयस्य मध्ये इत्यर्थः । युक्तप्रहणाचेह-अन्तरा लां मां कृष्णस्य मूर्तिः । इह कृष्णान्न द्वितीया, अन्तराशब्दप्रयोगेऽपि अन्तरेखनेनानन्वयात् ॥ ५४७ कर्ममवचनीया इत्यधिकृ- त्येति । रीश्वरात्प्रागिति बोध्यम् । गुरुसंज्ञाकरणमन्वर्थलाय । कर्म कियां प्रोक्तवन्तः कर्मप्रवचनीयाः । बाहुलकाद्धते कर्त्तर्यनीयर । तेन संप्रति कियां न द्योतयन्तीति लभ्यते । तथा च हरिः--- 'कियाया द्योतको नायं संबन्धस्य न वाचकः । नापि कियापदाक्षेपी संबन्धस्य तु मेदकः' इति । तथा हि-जपमनुप्रावर्षदित्यत्र अनुना न कियाविशेषो बोलाते, अनु- भूयते सुखमिलादौ यथा। नापि षष्ट्येव संबन्ध उच्यते, द्वितीययैव तस्योक्तलात् । नापि प्रादेशं विपरिलिखति विमाय लिंखतीत्यन्न विशब्देन मानकियैव कियान्तरमाक्षिप्यते, कारकविभक्तिप्रसङ्गात् । किं तु जपसंबन्धि वर्षणमिति द्विती- ययाऽवगतः संबन्धो लक्ष्यलक्षणभाव एवेखवगमात् संबन्ध एवानुना विशेषेऽवस्थाप्यते । कचित्तु कियागतविशेषद्यो- तकेऽपि इयं संज्ञा वचनात् प्रवर्तते । 'सुः पूजायाम्' 'अतिरतिक्रमणे च' इति यथा ५४८ उक्तसंज्ञ इति । कर्मप्रवचनीयसंज्ञ इलार्थः ॥---गत्युपसर्गसंज्ञापवाद इति । ननु जपमनु प्रावर्षदिलत्र वृष्टिं प्रत्यनोर्योगाभावेन कियायोगाभावादेतयोः संज्ञयोः प्राध्यभावात् कथं तदपवादलमस्याः संज्ञाया इति चेत् । अत्राहुः---गम्यमाननिशमनकियामपेक्ष्य तयोः प्राप्ति-</p>
+<p>तत्त्ववोधिनीव्याख्यासंबलिता । कारकप्रकरणम्</p>
+<p>233 ५४९ । कर्मप्रवचनीययुक्ते द्वितीया । राशटा</p>
+<p>विद्युत् । इत्थंभूताख्याने-भक्तो विष्णुं घति पर्यनु वा । एतेन योगे द्वितीया स्यात् । जपमनु प्रावर्षत् । हेर्तुभूतज-</p>
+<p>भागे-लक्ष्मीहीरं प्रति पर्यनु वा । हरेभांग इत्यर्थः । पोपलक्षितं वर्षणमित्यर्थः । पराऽपि 'हेतौ' इति तृतीयाऽ-</p>
+<p>वीप्सायां-वृक्षं वृक्षं प्रति पर्यनु वा सिज्जति । अन्नोप- नेन बाध्यते, ‘लक्षणेत्थंभूत-’ ५५३ इत्यादिना सिद्धे</p>
+<p>सर्गत्वाभावान पत्वम् । एपु किम् । परिषिञ्चति । पुनः संज्ञाविधानसामर्थ्यात् ॥</p>
+<p>५५४। अभिरभागे । १। ४। ९ १। भागवर्जे लक्षणादा- ५५०। तृतीयार्थे । १। १।८५। असिन् द्योत्वेऽनुरुक्त-</p>
+<p>वभिरुक्तसंज्ञः स्यात् । हरिमभि वर्तते । भक्तो हरिमभि । धंज्ञः स्यात् । नदीमन्ववसिता सेना । नद्या सह संबद्धे-</p>
+<p>देवं देवमभिसिञ्चति । अभागे किम् । यदत्र ममाभिष्या- त्यर्थः । षिज् बन्धने क्तः ।</p>
+<p>त्तदीयताम् । ५५१ । हीने । १। ४। ८६। हीने चोत्येऽनुः प्राग्वत् ।</p>
+<p>५५५। अधिपरी अनर्थको । १। ४। ९३। उक्तसंज्ञो अनु हरिं सुराः । हरेहींना इत्यर्थः ।</p>
+<p>सः । कुतोऽध्यागच्छति । कुतः पर्यागच्छति । गतिसंज्ञा-</p>
+<p>बाधात् 'गतिर्गतौ' ३९७८ इति निघातो न । ५५२। उपोऽधिके च। १। ४। ८७। अधिके हीने च द्योत्ये उपेत्यव्ययं प्राक्संज्ञं स्वात् । अधिके सप्तमी वक्ष्यते ।</p>
+<p>५५६। सुः पूजायाम् । १। ४। ९४। सुँसिकम् । सुस्तु- हीने-उप हरिं सुराः ।</p>
+<p>तम् । अनुपसर्गत्वान्न पः । पूजायां किम् । सुषिक्तं किं ५५३। लक्षणेत्थंभूताख्यानभागवीष्सास प्रति-</p>
+<p>तवाऽत्र । क्षेपोऽयम् । पर्यनवः । १।४।९०। एष्वर्थेषु विषयभूतेषु प्रत्यादय उक्त-</p>
+<p>५५७। अतिरतिक्रमणे च । १। ४। ९५। अतिक्रमणे संज्ञाः स्युः । रुक्षणे-वृक्षं प्रति पर्यनु वा विद्योतते पूजायां चातिः कर्मप्रवचनीयसंज्ञः स्यात् । अति रस्तीति संभावनामात्रेण मूलस्य निर्वाधलात् । न चैवं कर्मलादेव द्वितीयासिद्धौ किमनया संज्ञयेति वाच्यम् । जपस्य निशमनप्रयुक्तहेतुलाख्यसंबन्धविवक्षायां कर्मलाभावेन तृतीयायां प्राप्तायां तदारम्भात् । न चैवमपि 'जपमनु निशम्य देवः प्रावर्षत्’ इल्पर्थावगमाल्लयबन्तलोपे पञ्चम्यपवादार्थैवेयं संज्ञाऽस्लिति वाच्यम् । ल्यबन्तलोपे हि कर्मणि अधिकरणे च पत्रमी, जपस्य तु कर्मलादिना विवक्षाऽभावादिति ॥ ५४९ परापि हेताविति तृतीयेत्यादि । अयं भावः---लक्षणे कर्म- प्रैवचनीयसंज्ञाया अवकाशः, यो न हेतुः–वृक्षमनु विद्योतते विद्युदिति । हेतुतृतीयाया अवकाशः–धनेन कुलमिखादि । जपमनु- प्रावर्षदिखत्र तु हेतुभूते लक्षणे परलात्तृतीया स्यात्तां बाधिला ‘अनुर्लक्षणे’ इति पुनः संज्ञाविधानसामर्थ्याद्वितीयैव भवतीति । न च ‘तृतीयार्थे’ इति स्त्रेणेह गतार्थता राङ्गा, तस्य पुरस्तादपवादन्यायेन ‘सहयुक्तेऽप्रधाने’ इत्येतावन्मात्रवाधक- लात् ॥—सामर्थ्यादिति । अत एव ‘हेतुलपर्यन्तमिति शाब्दवोधे विषयः’ इति स्तीक्रियते इति भावः ॥ ५५० नदीम- न्विति । द्वितीयायाः संबन्धोऽर्थः, षष्ठ्यपवादलादेतद्वितीयायाः । स चेह संवन्धः साहिलरूप एवेलाउना दोलते ॥ ५५१ हीने । उत्कृष्टादेव द्वितीया न लपकृष्टाच्छक्तिस्वभावादित्याशयेनोदाहरति-अनु हरिमिति ॥ ५५२ उपोऽधिके च-। चकारेण हीने इत्यनुकृष्यते तदाह-अधिके हीने चेति । अधिके संज्ञाविधानं न द्वितीयार्थमित्याह-सप्तमी वक्ष्यत इति । ‘यस्मादधिकम्–’ इत्सनेनेति भावः । तस्मिन्नपि स्त्रे ‘कर्मप्रवचनीययुक्ते’ इत्यनुवृत्तेरधिके संज्ञाविधानमावरय- कमेवेति ज्ञेयम् ॥ उपहरिमिति । पूर्ववदुत्कृष्टादेव द्वितीया ॥ ५५३ लक्षणेत्थम् —॥—वृक्षं प्रतीति । वृक्षसंवन्धि- द्योतनमर्थः । संबन्धश्च लक्ष्यलक्षणभाव इति प्रत्यादयो द्योतयन्ति ॥ भक्तो विष्णुं प्रतीति । विष्णोर्भक्तेश्च विषय- विषयिभावः प्रखादिद्योखः । भक्तः कंचित् प्रकारं प्राप्त इखर्थः ॥—ळक्ष्मीईर्ति प्रतीति । लक्ष्मीरूपस्य भागस्य हरिणा सह खरलामिभावः संबन्धः ॥- वृक्षं वृक्षमिति । इह वीप्सा द्विवचनेनैव द्योत्यते । प्रत्यादिशब्दस्तु कियया संब- भ्यते । कर्मण्येव द्वितीया । कर्मप्रवचनीयसंज्ञया उपसर्गसंज्ञाया बाधात् षलं न, एतदर्थमेव लक्षणादयो विषयतयोपात्ता इति व्याख्यातमाकरे । 'पञ्चम्यपाङ्परिभिः' इति तु न भवति । वर्जनार्थेनापेखनेन साहचर्यात् ॥---परिषिञ्चतीति । सर्वतः सिंबतीखर्थः । 'उपसर्गात्सुनोति-' इति षलम् ॥ ५५४ ममाभिष्यादिति । मम भागः स्यादिखर्थः । प्राव्चस्तु मामभिष्या- विति प्रत्युदाहरन्ति, तत्र मां प्राप्नयादिलयाः । उपसर्गवशेनास्तेः सकर्मकलान्मामिति द्वितीया । अत्र च मम भाग इलर्थतः भर्यवसानात् 'अभागे' इति कर्मप्रवचनीयले निषिदे 'उपसर्गप्रादुभ्र्याम्-' इति षलम् ॥ ५५५ कुतोऽध्यागच्छतीति । इंह प्रजयति, पराभवति, वृक्षं प्रति विद्योतते, इत्यत्र प्रादेर्विशेषद्योतकलवदधिपर्योरिह विशेषद्योतकलाभावादामर्थवयं, धालर्थमात्रचोतकलेन लर्थवत्ताऽस्लेवेति बोध्यम् । ‘गतिर्गतौ’ इलात्र पदादिलधिकियत इति पदात्परलसंपत्तये ‘कुतः’ इत्यु- क्तम् ॥ ५५७ अतिरतिक्रमणे च । चकारेण पूजायामिखनुकृष्यत इत्याह-पूजायां चेति । अतिक्रमणम्-<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">8</a></sup><sup id="fnref:p145-2"><a class="footnote-ref" href="#fn:p145-2">9</a></sup></p>
+<p>[पूर्वार्ध-</p>
+<p>सिद्धान्तकोमुदी । 880</p>
+<p>चारानज्ञा । घिग्देवदत्तम् अपि स्तुयादृपलम्, गर्हा । देवानू दृष्णः ।</p>
+<p>अपि सिज्ज अपि स्तुहि, समुचये। ५५८। अपिः पंदार्थसंभावनाऽन्ववसगंगहो-</p>
+<p>५५५९। कौलाध्वनोरत्यन्तसंयोगे । २। २। ५। इह सम्चयेषु । १। ४। ९६। एपु बोलेप्वपिरुक्तसंज्ञः स्यात् ।</p>
+<p>हितीया स्यात् । मासं कत्याणी । मासमधीते । मासं सर्पिषोऽपि स्यात् । अनुपसर्गत्वान्न षः । संभावनायां</p>
+<p>गुडधानाः । क्रोशं कुटिला नदी । क्रोशमधीते । क्रोशं लिङ् । तस्या एव विषयभूते भवने कर्तृदौर्लभ्यप्रयुक्तं दौ-</p>
+<p>गिरिः । अल्यन्तसंयोगे किम् । मासस्य द्विरघीते । कोश र्छभ्यं द्योतयन्नपिशब्दः स्यादित्यनेन संबध्यते । सर्पिष इति</p>
+<p>स्यैकदेशे पर्वतः ॥ इति द्वितीया ॥ षष्ठी त अपिशव्दबलेन गम्यमानस्य बिन्दोरवयवावयवि- भावसंबन्धे । इयमेव ह्यपिशब्दस्य पदार्थचोतकता नाम ।</p>
+<p>अथ तृतीया। हितीया तु नेह प्रवर्तते, सर्पिपो बिन्दुना योगो ने त्वपि-</p>
+<p>५६०। स्वतन्त्रः कर्ता । १। ४। ५४। किर्यायां स्वात-</p>
+<p>त्रयेण चिवक्षितोऽर्थः कर्ता स्पात् । नेत्युक्तत्वात् । अपि स्तुयाद्विष्णुम्, संभावनं शक्त्युत्क-</p>
+<p>५६१ । साधकतमं करणम् । १। ४। ४२। किया. पैमाविष्कर्तुमत्युक्तिः । अपि स्तुहि, अन्वसर्गः काम- उचितादधिकस्यानुष्ठानम् । अर्थद्वयेऽप्येकमेवोदाहरति-अति देवान् कृष्ण इति । अन्ये तृदाहरन्ति-अतिसिक्तम्, अतिस्तुतमिति । बहुतरं समीचीनं वा सिक्तं स्तुतं चेखर्थः । बहुतरार्थे अतिक्रमणं, समीचीने पूजेति विवेकः ॥ ५५८ आपिः पदार्थ-॥-सपिंषोऽपि स्यादिति । सपिंविन्दुः स्यादिलर्थः ॥ अपेः कर्मप्रवचनीयले फलमाह-अनुपसर्ग- त्वान्न प इति । उपसर्गसंज्ञाभावात् 'उपसर्गप्राडुभ्यामस्तिर्-' इतीह न प्रवर्तत इति भावः ॥--संभावनायामिति । संभाव्यत इति संभावना । 'ण्यासश्रन्थो युच्' ॥ भवनक्रियासंभावनायां भवनस्य विषयलादाह-तस्या एवेति । संभावनाया एवेल्पर्थः ॥---कर्तृदौर्रुभ्येत्यादि । कर्तृदौर्लभ्याद्भवनक्रियाया दौर्लभ्यं, तद्दौर्लभ्यं योतयत्रपिशब्दो भवनक्रियावाचिना स्यादित्यनेन संबध्यत इत्यर्थः ॥---अवयवावयविभावेति । सर्पिरवयवी विन्दुरवयवः ॥---इय- मेवेति । विन्दुदौर्लभ्यप्रयुक्तदौर्लभ्यधोतकतैवेखर्थः ॥--द्वितीयेति । 'कर्मप्रवचनीययुक्ते-' इखनेन विहिता ॥--न त्वपिनेति । न च बिन्दुना योगे तद्योतकापिशब्देनापि योगो जात एव, अर्थद्वारा शब्दानां योगस्याभ्युपगमादिति शङ्काम् । अपिशब्दस्य बिन्दुचोतकलाभावात् । क्रथं तर्हि बिन्दुप्रतीतिरिति चेत् । श्वणु---अपिना चोल्यं भवनदौर्लभ्यमेव कर्तृदौर्ल- भ्यमाक्षिपति । कर्ता लिह बिन्दुरेवेति स प्रतीयते । अत एवापिशब्दवलेन गम्यमानस्वेत्युक्तं, न लपिना गम्यमान- सर्पिषा इत्यर्थपर्यवसानात् ॥--अपि स्तयादिति । अवाज्धनसगोचरं विष्णुमपि स्तुयादित्यधिकोक्तिः । एतादशत्यान्य- दीयस्तवने सामर्थ्यमस्ति-इलत्र किं वक्तव्यमिति भावः । इह संभावनाद्योतकोऽपिशब्दः, पूर्वत्र तु संभावनाविषयदौर्लभ्य• योतक इति महान् भेदः । ‘उपसर्गात्सुनोति-’ इत्यादिना षलं न भवति, कर्मप्रवचनीयसंज्ञया उपसर्गसंज्ञाया बाधात् । एवमुत्तरत्रापि बोध्यम् ॥---आपि सिञ्च । आपि स्तृहीति । सिन्च च स्तुहि चेखर्थः ॥ ५५९ कालाध्वनोः---। अन्तं विराममतिकान्तोऽखन्तः, स चासौ संयोगश्चाखन्तसंयोगः, निरन्तरसंनिकर्ष इखर्थः । केनेखाकाह्वायां गुणकियाद्रव्यैरिलौ- चिलाद्वोध्यः ॥-दितीया स्यादिति । श्रुतलात्कालाध्ववृत्तिभ्यामेव । खरूपग्रहणं लिह न भवति, 'कालाः', 'अलन्त- संयोगे च' इति समासविधायके 'कालाः' इति बहुवचननिर्देशेन द्वितीयाविधौ खरूपविधिर्नेति ज्ञापनात् । अत एव मासं प्रमितः मुहूर्तं सुखमिति द्वितीयासमासविधावुदाहरिष्यति ॥—मासं कल्याणीति । अकर्मकधातुभिर्योग एव देशकालादीनां कर्मसंज्ञाविधानाचेह 'कर्मणि द्वितीया' इति द्वितीया प्राप्नोतीति भावः ॥—मासस्य द्विरिति । 'कृलोर्थ- प्रयोगे काछेऽधिकरणे' इलनेन षष्ठीति प्राञ्चः । तन्न । तत्र रोषप्रहणानुवृत्त्या दिरहो भोजनमिति कृदन्तेन सह समासनि- यत्तेरेव फललात् । तस्मादिह ‘षष्ठी शेषे’ इति सूत्रेणैव षष्ठी भवति, अन्तरङ्गलादित्याहुः । अन्यार्थमारब्धस्यापि ‘कृलोर्थ-’ प्रयोगे' इति स्त्रस्य द्विरहो भुङ्क्त इत्यन्न विशेषविहितलात्प्रवृत्तौ वाधकं नास्तीति केचित् ॥ इति द्वितीया ॥ ५६० खतन्त्रः कर्ता । प्रधानीभूतधाखर्थाश्रयलं खातच्र्यम् । आह च-- 'धातुनोक्तकिये निलं कारके कर्तृतेष्यते' इति । स्थाल्यादीनां वस्तुतः खातच्याभावेऽपि स्थाली पचति काष्टानि पचन्तीलादिप्रयोगोऽपि साधुरेवेति ध्वनयति--विव- क्कितोऽर्थ इति ॥ ५६१ साधकतमं करणम् ॥-प्रकृष्टेति । यद्यापारानन्तरं फलनिष्पत्तिस्तत्प्रकृष्टम् । उक्तं च- ‘कियायाः फलनिष्पत्तिर्यद्यापारादनन्तरम् । विवक्षिते यदा यत्र करणं तत्तदा स्मृतम्’ । विवक्ष्यत इत्यनेन स्थाल्यादीनामपि करणलमस्तीति स्चितम् । आह च—‘वस्तुतस्तदनिर्देश्यं न हिं वस्तु व्यवस्थितम् । स्थाल्या पच्यत इत्येषा विवक्षा<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">10</a></sup></p>
+<p>तत्त्वबोधिनीव्याख्यासंबलिता । क्रारकप्रकरणस् ]</p>
+<p>888 सिद्धौ प्रकृष्टोपकारकं कारकं करणसंज्ञं स्वात् । तसव्यहणं</p>
+<p>५६२। कर्त्रकरणयोस्ततीया। राशा ४। अनभिहिते किम । गङ्गायां चोषः ।</p>
+<p>कतीर करणे च त्रतीया स्यात् । रामेण वाणेन हतो वाली । टरयते यतः इति । अयं भावः -- कारकलं तद्याप्यकर्तृलादिषट्कं च वस्तुविशेषे विशेषणविशेष्यभाववन्न नियतम् , किंतु वैवक्षिकम् । न हि ‘गौः सर्व प्रति गौरेव न तु कंचित् प्रखगौः’ इतिवद्विशेषणं सर्व प्रति विशेषणमेवेति वक्तं शक्यम् । स्था च कयाचिद्धातुव्यक्त्या उपस्थापितेऽथे किं कर्त्रादिकमिति प्रश्ने भाष्टनघानुव्यास्वुरात्तव्यानाश्रयतया विवक्षितः .कर्ता, व्यापारव्यधिकरणफलाश्रयः कर्म, कर्तृकर्मद्वारकसंवन्धेन व्यापारस्य फलस्य वा आश्रयोऽधिकरणम्’ इति स्थितम् । पच्चर्थो व्यापारश्वानेकथा । एवं च पचेरधिश्रयणतण्डुलावपनैधोपकर्षणादितात्पर्यकले तदाश्रयो देवदत्तः कर्ता, ज्वलन- तात्पर्यकले एधाः कर्तारः, तण्डुलधारणादिपरले स्थाली कर्त्रा, अवयवावयविभावादिपरले तण्डुलाः कर्तारः । स्थाल्या पच- तीखत्र ततीयोपात्तव्यापाराश्रयोऽपि स्थाली करणमेव न तु कर्त्रा, देवदत्तादिव्यापारस्यैव तद्धातूपात्तलात्, तथा आदिखा- दिभ्यामुपात्तेऽर्थे प्रयोज्यः कर्ता, तसित्तेवार्थं भक्षयतिनोपात्ते प्रयोज्यः कर्म, अधिपूर्वैः शीखादिभिरुपात्तेऽर्थे आधारः कर्म, केवलैरुपात्ते अधिकरणमित्यादि ज्ञैयम् । एतेन ज्ञानस्य स्वप्रकाशकले कर्तृकर्मविरोध इति केषांचिदुक्तिः परास्ता, यद्धातपा त्तकियायां यदा यस्य स्वातच्यं विवक्ष्यते तदा तत्कियायां स कर्ता, यदुपात्तया कर्तुः कियया यदा आधुमिष्टतमलेन यद्वि- वक्ष्यते तदा तत् कारकं तत्कियायां कर्मेखेवं शब्दविशेषोपाधिकस्य कर्त्रलादेः प्रखक्षे उक्तिसंभवाभावात् ॥ यत्त केचित्य- रसमवेतकियाजन्यफलशालिलं कर्मलं चेद् वृक्षात्पर्ण पततीत्यादौ खसमवेतकियाजन्यविभागादिफलशालिनि कर्त्तर्यतिव्या- स्यभावेऽप्यपादानेऽतिव्याप्तिः स्यादेव । अतश्व धालर्थतावच्छेदकफलज्ञालिलं कर्मलमिल्येवाभ्युपगन्तव्यम् । एवं च सति ग्रामं गच्छतीत्यादिसकर्मकेषु गमनजन्यसंयोगादाविष्टानुरोधेन धालर्थतावच्छेदकलेऽभ्युपगतेऽपि वृक्षात्पर्ण पततीत्याद्यकर्मकेषु पतनादिजन्यविभागादौ तदवच्छेदकलाकल्पनान्नापादानेऽतिव्याप्तिः, न वा प्रामं गच्छतीलादौ कर्त्तर्थतिव्याप्तिः, संयोगादि- फलजनकीभूतधालर्थस्य परसमवेतलविशेषणात्कर्मलेनाभिमतं यत्तद्भिन्नस्य परशब्देनात्र विवक्षितलादित्याहुः । तद्प्येतेन प्रत्युक्तम् , यामं गमयति देवदत्तमिलादौ गन्तर्यव्याप्तेः, णिजर्थप्रेरणाजन्यप्रयोज्यव्यापारे गमनादौ धालर्थतावच्छेदकला- भावात् । तत्त्वाभ्युपगमे तु-देवदत्तेन पाचयतीत्यादौ प्रयोज्यकर्तर्यतिव्यक्षिः, ‘गतिवुद्धि-’ इत्यादिशास्त्राभ्युपगमं विना कचित् प्रयोज्यकर्तारे कर्मलं, कचित्त कर्तृलमिति निर्धारयितुमशक्यलात् । ‘हृकोरन्यतरस्याम्’ इति शास्त्रमन्तरेण हारयति कारयति वा कटं मृत्येन मत्यमित्यत्र वैकल्पिककर्मलस्य दुरुपपादलाच । एताइरोपु वैयाकरणोक्लेव निर्वाह इति चेत्, तर्हि 'आकडारादेका संज्ञा या पराऽनवकाशा च' इत्युक्तलान्निरवकाशया अपादानसंज्ञया सावकाशायाः कर्मसंज्ञाया बाधा- त्रोक्तातिव्याप्तिरिति किमनेन धालर्थतावच्छेदकेल्यादिपरिश्रमेण ॥ स्यादेतत्--- 'आत्मानमात्मना वेत्सि सजस्यात्मानमात्मना' इलादिप्रयोगाः कथं संगच्छन्ते, एकस्यैव वस्तुनो युगपदेककियानिरूपितकर्तृलकर्मलादेरसंभवात, परया कर्तृसंज्ञया कर्म- करणादिसंज्ञाया वाधात् । नैष दोषः । अहंकाराद्यपाधिमेदेनात्मनोऽपि मेदमाश्रित्य 'आत्मानमात्मना हन्ति' इत्यादिप्र- योगस्याकरे समर्थितलात् ॥ ननु 'साधकं करणम्' इत्येवास्तु, कारकाधिकारादिह कारकमिति वर्तते, साधकं कारकं हि पर्यायः, तथा चोभयोपादानेन प्रकर्षो लभ्यत इत्याशयेन पृच्छति - तमब्ग्रहणं किमिति ॥ इतरस्तु कारकप्रकरणे गौण- मुख्यन्याय एतत्सत्रादन्यत्र न प्रवर्तत इति ज्ञापनाय तमव्यहणमित्याशयेन ज्ञापनफलमुदाहरति---गङ्गायां घोष इति । उक्तज्ञापनानज्ञीकारे लिहाधिकरणसंज्ञा न स्यात् । तिलेषु तैलं दधनि सपिंरिसादौ मुख्याधारे तस्याश्वरितार्थलादिति भावः ॥ अत्र व्याचख्यः----यदा च तीरधर्म आधारलं सामीप्यात् प्रवाहे उपचर्यते तदेदं प्रयोजनम्, यदा तु गङ्गाशब्द एव तीरे वर्तते तदा तु न प्रयोजनम् , तीरस्य मुख्याधारलात् । तत्राद्यपक्षे विभक्तिर्लाक्षणिकी द्वितीये तु प्रकृतिर्लाक्षणिकीलादि ॥ ५६२ रामेणेति । यद्यपि विभक्त्युपस्थितानां कारकाणां कियां प्रति विशेषणतैव, तथापि इटुपस्थितानां विशेष्यतैव । ‘सत्त्व- प्रधानानि नामानि' इत्युक्तेः । धातूपस्थाप्ययोः फलव्यापारयोः 'हन्यते' इत्यादिकर्माख्यातसमभिव्याहारे विशेषणविशेष्यभाव- व्यखासामावेऽपि हत् इत्यादिकर्मकृत्समभिव्याहारे व्यत्यासोऽस्लेव, तथा च रामनिष्ठो यो व्यापारो धनुराकर्षणादिस्तद्वि- षयीभूतो यो बाणव्यापारः शरीरमेदनादिस्तत्साध्यप्राणवियोगाश्रयो वालीति वाक्यार्थः । वालिनं हन्ति, वाली हन्यत भ्इत्सादौ तु वालिनिष्ठः प्राणवियोगानुकूलो यः शरीरसेदनादिर्वाणव्यापारसाद्विषयको रामनिष्ठधनुराकर्षणादिव्यापार इत्यथौं बोध्यः ॥ अत्रेद्मवधेयम्--- 'फलव्यापारयोर्धातुराश्रये तु तिङः स्मृतः । फले प्रधानं व्यापारस्तिडर्थस्तु विशेषणम्’ । इह धातुः स्मृत इत्यन्वयः । वाचकलेनेति शेषः । 'आश्रये तु तिङः' इत्यत्र विभक्तिविपरिणामेन स्मृता इति संबध्यते, वाच- कलेनेति पूर्ववत् । तिङ इत्युपलक्षणं, द्वितीयातृतीयादीनामपि केषांचिदाश्रंयमात्रार्थकलात् ॥ नन्वेवमाधारार्थकले द्वितीया- तृतीयासप्तमीनां सांकर्यं स्यात् । मैवम् । निरूपकमेदेन मेदात् । फलनिरूपित आधारो द्वितीयार्थः । व्यापारनिरूपि- तस्तु तृतीयार्थः । खाश्रयद्वारा व्यापारनिरूपितः फलनिरूपितश्च सप्तम्यर्थं इति द्युपगम्यते ॥ फल्टे प्रधानमिति । एतच</p>
+<p>[पूर्वार्ध-</p>
+<p>सिद्धान्तकौमुदी । १४२</p>
+<p>मासमधीतो नायातः । क्ष प्रेक्तत्यादिभ्य उपसंख्यानम् । प्रकृत्या चाहः । यायेण याजिकः । गोत्रेण गार्ग्यः । समेनैति । विष-</p>
+<p>५६५। सहयक्तेऽप्रधाने । २।३। १९। संहार्थेन युक्ते मेणेति । द्विहोणेन धान्यं कीणाति । सुखेन दुःखेन वा</p>
+<p>अप्रधाने तृतीया स्यात् । पुत्रेण सहागतः पिता । एवं</p>
+<p>साकंसार्धसमंयोगेऽपि । विनाऽपि तद्योगं नृतीया, 'वृद्धो याति । इत्यादि ।</p>
+<p>यूना-' ९३२ इत्यादिनिर्देशात् । ५६३ । दिवः कमी च । १। ४। ४३। दिवः साधकतमं कारकं कर्मसंज्ञं स्याचात्करणसंज्ञम्। अक्षेरक्षान्वा दीव्यति ।</p>
+<p>५६६। ग्रेनाङ्गविकारः । २। ३। २०। येनाङ्गेन विकृते-</p>
+<p>नाङ्गिनो विकारो लक्ष्यते ततस्तृतीया स्यात् । अंक्ष्णा ५६४ । अपवर्गे ततीया । २। ३। ६। अपवर्गः फल-</p>
+<p>काणः । अक्षिसंबन्धिकाणत्वविशिष्ट इत्यर्थः । अङ्गविकारः प्राप्तिः, तस्यां द्योत्यायां कालाध्वनोरत्यन्तसंयोगे तृतीया</p>
+<p>किम् । अक्षि काणमस्य । स्यात । अहा कोहोन वाऽनुवाकोऽधीतः । अपवर्गे किम् । प्रायिकम् । कर्मक्रत्समभिव्याहारे तु व्यलासोऽस्लेवेत्युक्तलात् । ‘हरिं भजति देवदत्तः’ इलादौ तु व्यापारस्य प्राधान्य- मस्सेव । प्रकृतिप्रत्ययार्थयोर्हर्याधारयोदेवदत्ततिङ्वाच्याधारयोश्वामेद इह संसर्गः । तथा च हर्याधारिका या प्रीतिस्तदनु- कुल एकदेवदत्ताधारको वर्तमानो व्यापार इति वाक्यार्थः । न चाधारतैव वाच्येति मन्तव्यम्, तनिष्ठधर्मस्याधारलस्य वाच्यतावच्छेदकतापत्त्याऽतिगौरवात्, ‘कर्मणि द्वितीया’ इत्यादिसूत्रखरसभज्ञापत्तेश्व । अत एव भाष्यकारोऽप्याह— 'सुपां कर्मादयोऽप्यर्थाः संख्या चैव तथा तिङाम्' इति ॥ अनभिहिते किम् ? हरिः करोति, पाचकः, कर्तरि ण्वुल् । शाब्दिकः, 'शब्ददर्दुरं करोति' इति ठक् । इतं विश्वं येन इतविश्वः, विश्वकर्मककृत्याश्रय इत्यर्थः । जीवन्त्यनेन जीवनः, करणे त्युट् ॥---प्रक्रत्यादिभ्य इति । आकृतिगणोऽयम् । तेन 'नाम्ना सुतीक्ष्णश्चरितेन दान्तः' इत्यादि सिद्धम् ॥--- चारुरिति । अभिरूप इल्पर्थः । कियाया अश्रवणात् कर्त्वकरणयोरभावात् षष्ठीह प्राप्ता । एतच गम्यमानकरोतिकिया- करणलात्सिद्धं, करणान्तरव्युदासाय हि प्रकृतेरेव करणलं विवक्षितम्, स्वभावेनायमभिरूपः कृतो न ललंकारादिनेल्य- र्थात् ॥--प्रायेण याज्ञिक इति । एतदपि गम्यमानज्ञानकियां प्रति करणलात्सिद्धम् , आचारादिवाहुल्येन याज्ञिकोऽय- मिति जनैर्ज्ञायत इल्पर्थात् ॥--गोन्नेण गाग्यं इति । गाग्यांऽस्य गोन्नमिल्यधः । प्रथमाऽत्र प्राप्ता । गोनेणाहं ज्ञेय इल- र्थादिहापि तृतीया सिद्धा ॥---समेनेतीत्यादि । सममेतीत्यावर्थे समविषमाभ्यां कर्मणि द्वितीया प्राप्ता । इहापि तृतीया सिद्धा, पथोऽपि गमने करणलाभ्युपगमात् ॥---दिद्रोणेनेति । द्वयोद्रोंणयोः समाहारो दिद्रोणम् । पात्रादिलात्स्त्रीला- भावः । द्रोणद्वयसंबन्धिधान्यमित्यर्थः । इह षष्ठी प्राप्ता । द्विद्रोणपरिमितधान्यार्थे मूल्ये द्विद्रोणशब्दः, तस्य च कियां प्रति करणलमितीहापि तृतीया सिद्धेति दिक् ॥ ५६३ चादिति । करणशब्दानुवृत्त्या ‘परिकयणे संप्रदानमन्यतरस्याम्’ इत्युत्तर- सूत्रस्थान्यतरस्यांग्रहणापकर्षणेन वा संज्ञयोः पर्यायले लब्धे चग्रहणं समुच्चयार्थम् । तेन मनसा दीव्यतीति---मनसादेव इखत्र कर्मण्यण् करणे तृतीया चोभयं युगपत्सिध्यति । ‘मनसः संज्ञायाम्’ इखलुक् । किंच अक्षेर्देवयते देवदत्तो यज्ञद- सेनेखत्र सकर्मकखाद् अणि कर्तुणौं ‘गतिवुद्धि–’ इखनेन कर्मखं न, ‘अणावकर्मकात्−’ इति परस्पैपदमपि न भवति ॥ ननु कर्मकरणसंज्ञासमावेशस्य मनसा देव इत्यत्र कृतार्थलादक्षान्दीव्यतीत्यत्र परलान्तृतीयैव स्याच तु द्वितीयेति चेत् । अक्षा इत्यत्राभिहितेऽपि कर्मणि करणलस्यानभिधानातृतीया स्यात् । तथा देवना अक्षा इत्यत्र ल्युटा करणलस्याभिधानेऽपि कर्मणोऽनभिधानात् दितीया स्यात् । मैवम् । एकैव हात्र शक्तिः संज्ञाद्वयोपयोगिनी, तथा चैकस्यां शक्तावभिहितायामन्यस्या अप्यभिधानादुभयत्राप्यभिधानमेव, न लनभिहितलम् ॥ ५६५ सहयुक्ते इति । 'सहेनाप्रधाने' इलेव वाच्ये युक्तअहणादर्थ- प्रहणमिखाह-सहार्थनेति । सहार्थकशब्देन-सहसाकंसार्धमिखादिनेखर्थः ॥-पुत्रेणेति । पितुरत्रागमनकियासंबन्धः शाब्दः, पुत्रस लार्थ इखेतावतैव तस्याऽप्राधान्यमुच्यते । अप्रधानग्रहणं लक्तुं शक्यम् । न चैवं पितुरपि तृतीयाऽऽपत्तिः, तत्र प्रातिपदिकार्थमात्रे अन्तरङ्गलात्प्रथमोपपत्तेः । न च यत्र प्रथमा न प्राप्नोति पुत्रेण सह पितुरागमनमित्यादौ, तत्र प्रधानात् पितुरपि तृतीया स्यादतस्तद्वारणायाप्रधानग्रहणमावश्यकमिति वाच्यम् । कारकविभक्तेर्बलीयरत्वात् ‘कर्तृकर्मणोः कृति' इति षष्ट्या एव तत्र प्रवृत्तेरिति दिक् ॥ ५६६ येनाङ्गेनेति--। येनेति सर्वनाम्रा प्रकृत्यर्थभूतोऽवयव एव गृह्यते, संनि- थानात् । स चार्थादिक्रत एव । न ह्यविकृतेनावयवेन शरीरस्य विकारः संभवति, तदेतदाह--येनाङ्गेन विकृतेनेति ॥-- अ प्रकृत्यादिभ्य इति—अयं यथायथं सर्वविभनत्वपवादः । २ नायात इति—अनेन फलाप्राप्तिरेव स्फुटमुच्यते । ३ सहा- थेंनेति---सहार्थः साहित्यं तच स्वसमभिष्याहतकियादिसमानकालिकतत्कियादिमस्वं, क्षचिच्च समानदेशकियावस्वम् । अत एव<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">11</a></sup></p>
+<p>रहरते दिसीरमहरातंवति । कारकश्रकरणम् ]</p>
+<p>885 ५६७ । इत्यंभूतलक्षणे । राशर १। कंचिन्यकारं</p>
+<p>त कियामात्रविषयं व्यापारतियतं च। दण्डेन घटः । प्राप्तस्य लक्षणे तृतीया स्यात् । जटाज्ञा-</p>
+<p>पुण्येन दष्टो हरिः । फल्मपीह हेतुः, अध्ययनेन वसति । ध्यतापलस्वतिनिष्ट इत्यर्थः ।</p>
+<p>गम्यसानाऽपि फिया कारकविभक्तों प्रयोजिका, अलं</p>
+<p>अमेण, साध्यं नास्तीलर्थः । इह साधनक्रियां प्रति अमः ५६८। संज्ञोऽन्यतरस्यां कर्मणि । राश रश संपू-</p>
+<p>करणञ् । शतेन शतेन वत्सान्पाययति पयः । शतेन र्वस्य जानातेः कर्मणि तृतीया वा स्यात । पित्रा पितरं वा 'संजानीते ।</p>
+<p>परिच्छियेयर्थः । अ अज्ञिष्टव्यवहारे दाणः प्रयोगे</p>
+<p>चतर्थ्ययं ततीया । दाखाँ संयच्छते कासकः । धम्यें ५६९। हेतौ । २। ३। २३। हेल्वर्थे नृतीया स्यात् । इच्यादिसाधारणं निर्च्यापारसाधारणं च हेतुत्वम् । करणत्वं / तु-भार्याये संयच्छति ॥ इति तृतीया अङ्गिन इति । सूत्रेऽङ्गराब्दः अर्श्वआयजन्त इति भावः ॥ अगणियं राज्यप्रताराज्यति-जटाज्ञापयेति । जटाभिर्ज्ञाप्यं यत्तापसलं तद्विशिष्ट इत्यर्थः ॥ ५६८ संज्ञो--। 'ज्ञा अववोधने' इत्ययमेव गृह्यते न तु 'जनी प्रादुर्भावे' इति, तस्याकर्मकलात् , ङसः प्राग्भागस्य ज्ञ इलस्य 'अल्लोपोऽनः' इलल्लोपेन निष्पन्नतया लाक्षणिकलाचेलाशयेनाह--जाना- तेरिति ॥ संजानीत इति । 'संप्रतिभ्यामनाध्याने' इति तङ् । कृद्योगे परलात् 'कर्तुकर्मणोः-' इति षष्ठ्येव---पितुः संज्ञाता । आध्याने तु पित्रा पितरं वा संजानाति ॥ हरदत्तरूतवाह-आध्याने तु परलात् ‘‘अधीगर्थ-’’ इति षष्ठी---मातुः संजानातीति । तन्न । तत्र शेषाधिकारादिति मनोरमायां स्थितम् ॥ ५६९ हेतौ । हेतुरिह लौकिकः फलसाधनीभूतो गृह्यते. न तु ‘तत्प्रयोजको हेतुश्व’ इति कृत्रिमः । तस्य चकारेण कर्तृसंज्ञाविधानात् कर्तृलादेव तृतीयासिद्धेरत आह-हेत्वर्थे इत्यादि ॥ नतु लौकिकहेतोरपि करणलादेव तृतीयासिद्धौ किमनेनेत्याशङ्घ हेतुलकरणलयोर्भेदमाह--द्रव्यादीति । आदिशब्देन गुणकिये प्राह्ये । द्रव्यगुणकियानिरूपितं निर्व्यापारख्यापारवृत्ति च यत् तद्वेतुलमित्यर्थः ॥---करणत्वं हिवति । कियामात्रनिरूपितं व्यापारवद्वति च यत् तत्करणलमिलर्थः । एवं च हेतुकरणयोर्भेदादन्यतरेणान्यस्यान्यथासिद्धिर्भ शङ्ग्रेति भावः ॥ उक्तं च-- 'द्रव्यादिविषयो हेतुः कारकं नियतकियम् । अनाश्रिते तु व्यापारे निमित्तं हेतुरिष्यते' इति ॥ द्वव्यविषये हेतुलसुदाहरति-दण्डेन घट इति । दण्डहेतुको घट इलर्थः । अत्र हि व्यापारोऽस्तु वा माऽस्तु, साक्षात् कियाऽन्वयित्वाभावात् करणलं नास्तीति भावः ॥ कियाविषये उदाहरणमाह-पुण्येन दृष्ट इति । पुण्यशब्देनेह परमा- पर्वमच्यते. तस्य च हरिदर्शनरूपक्रियाऽन्वयिलसंभवेऽपि व्यापारवत्त्वामावांच करणलमिति मावः । यदा तु यागा- दिकमेव पुण्यशब्देन विवक्ष्यते, तदा तस्य व्यापारवत्त्वमस्त्येवेति ‘कर्तृकरणयोः--’ इत्यनेनैव तृतीया सिद्धा । राणविषये त पुण्येन गौरवर्ण इत्याद्यदाहार्यम् । जटाभिस्तापस इत्यादौ तु लक्ष्यलक्षणभावविवक्षायां हेतुलाविवक्षणादनेनाप्राप्त ततीयेति ‘इत्थंभूतलक्षणे’ इत्यारव्धमिलाहः ॥ अत्र केचिदुत्प्रेक्षन्ते-इव्यादिसाधारणलाद् हेतुलस ‘हेतौ’ इलनेनैव जाणेन हत इत्यादिप्रयोगसिद्धेः 'कर्तृकरणयोः--' इति सृत्रे करणग्रहणं खतुं शक्यम् , करणसंज्ञा तु आवरयकी 'करणाधि- करणयोश्च' इत्याद्यर्थमिति ॥ अन्ये त--- कियासाधकतमं यत् तद्यापारवत्त्वेन विवक्षितं चेत् करणं, नो चेदेतुः । द्रव्यसाधक- तमस्य दण्डादेस्त व्यापारवत्त्वेऽपि हेतुलमेव । एवं च रामेण वाणेन हत इत्यादौ हनने वाणादिर्निमित्तमिसेतावदेव यदा विवक्ष्यते, तदा ‘हेतौ’ इत्यनेनेव तृतीया । ‘बाणव्यापारसाध्यप्राणवियोगाश्रयः’ इत्येवं व्यापाराविष्टलेन विवक्षायां तु हेतु- लाविवक्षणात् 'कर्तकरणयोः-' इति करणे तृतीया आरब्धेत्याहुः ॥--फलमपीति । एतच 'प्रत्ययः' इति सूत्रे कैयटे स्पष्टम् ॥---अध्ययनेनेति । तादर्थ्यविवक्षायां चतुर्थ्यपि भवतीति चतुर्थ्या सहेयं तृतीया विकल्प्यते । अध्ययनाय वसति ॥ अत्र केचित परिष्कुचेन्ति---अध्ययनेन वसतीत्यत्र दण्डहेतुको घट इतिवदध्ययनहेतुको निवास इत्यर्थस्वीकारेऽप्ययं विशेषः---अध्ययनस्य फलेन सहामेदः संसर्गः, उपकारकत्वेन सह निरूपकता । ततश्च 'फलाभिन्नाध्ययननिरूपितोपकार- कलाश्रयनिवसनानुकूलो व्यापारः’ इत्यर्थः । ‘दण्डेन घटः’ इत्यत्र तु---दण्डनिष्ठोपकारकलनिरूपितोपकार्यलाश्रयो घट इल्रर्थः । उपकार्य हि साध्यम् । फलमपि तदेवेति ॥--गम्यमानापीति । अपिशब्देन श्रूयमाणकिया समुचीयते । न केवलं श्रयमाणैव किया विभक्ती प्रयोजिका, किं तु गम्यमानाऽपीति भावः ॥-साधनेति । साध्यमिखत्र अक्टतिभूतो यो धातुस्तदर्थं प्रतीति भावः ॥----आशिष्टेति । एतच ‘दाणश्च सा चेच्चतुर्थ्यर्थे’ इत्यनेन ज्ञाप्यत इति मनोरमायां स्थितम् ॥ केचिदिह परिष्क्तवेन्ति-'अशिष्टव्यवहार इलंशो वाचनिक एव, अन्यांशस्तु ज्ञापकसिद्धः' इति ॥-दास्या संयच्छते इति । 'दाणश्च सा चेतू-' इति तङ् । 'पाघ्राध्मा-' इति यच्छादेशः ॥--कामुक इति । 'रूषपतपद-' इखादिना ल्क्ष्यलक्षणभावमात्रविवक्षायां तृतीयासिद्धयर्थमिदम् । २ अशिष्टेति — अशिष्टानां संकीर्णाचाराणां व्यवहारे दर्शनीये प्रत्यासत्त्या यत्संबन्धेन व्यवहारस्य संकीर्णाचारत्वं तदाचकाचतुर्थ्वर्थे तृतीयेत्यर्थः । ३ दास्येति--दासीसंयदानकं रतिफल्लकं दानमिति बोधः ।</p>
+<p>[ पूर्वार्थे-</p>
+<p>रिद्धान्तकोसुरी । 888</p>
+<p>थानां धातूनां प्रयोगे प्रीयमाणोऽर्थः संप्रदानं स्वात् ।</p>
+<p>अथ चतुर्थों।</p>
+<p>हरये रोचते भक्तिः । अन्यकर्तृकोऽभिलाषो दचिः । हरि- ५७०। कर्मणा यमभिषैति स संप्रदानम् 191</p>
+<p>निष्टप्रीतेर्भक्तिः कर्त्रा । प्रीयमाणः किम् । देवदत्ताय ४।३२। दानस्य कर्मणा यमभिप्रेति स संप्रदानसंज्ञः स्यात् ।</p>
+<p>रोचते मोदकः पथि । ५७१। चतुर्थी संप्रदाने ।२।३।१३। विप्राय गां</p>
+<p>५७३। ऋावहुङ्खाद्यपां ज्ञीप्समानः । १। ४। ३४। ददाति । अनभिहित इत्येव । दानीयो विप्रः । 🕸 क्रियया यमभिप्रैति सोऽपि संप्रदानम् । पत्ये होते ।</p>
+<p>एपां प्रयोगे बोधयितुमिष्टः संप्रदानं स्यात् । गोपी सारा-</p>
+<p>त्कृष्णाय श्ठावते, हुते, तिष्ठते, शपते वा । ज्ञीप्स्यमानः 🛞 (यैज़ेः) कर्मणः करणसंज्ञा संप्रदानस्य च कर्म- संज्ञा। पशुना रुद्रं यजते । पशुं रुद्राय ददातीत्यर्थः ।</p>
+<p>किम् । देवदत्ताय श्ठाघते पथि ।</p>
+<p>५७४। धारेहत्तमणीः । १। १।३७। धारयतेः अयौगे ५७२। रुच्यर्थानां प्रीयमाणः ।१।४।३३। रुच्य- कमेरुकन् ॥ इति तृतीया ॥ ५७० कर्मणा--- महासंज्ञाकरणमन्वर्थसंज्ञाविधानार्थम् । सम्यक् प्रदीयतेऽस्मे तत्संप्रदान- मिति । अत एवाह---दानस्येति । दानकियाकर्मणा कर्ता यमभिप्रैति संबधाति ईग्सति वा तत् कारकं संप्रदान- संज्ञकमित्यर्थः । तेन ‘अजां नयति प्रामम्’, ‘हर्स्तं निदधाति ग्रुक्षे’ इत्यादौ नातिप्रसङ्गः । दानं चापुनर्य्रहणाय स्वस्वत्वनिग्रत्ति- पूर्वकं परखलोत्पादनम् । अतएव रजकस्य वस्त्रं ददातीत्यादौ न भवति । तत्र हि ददातिर्भाक्तः । एतच वृत्तिमतम् । भाष्यमते तु—नान्वर्थतायामाग्रहः, ‘खण्डिकोपाध्यायः शिष्याय चपेटां ददाति’ इत्यादिप्रयोगात् । रजकस्य ददातीति प्रयो- गस्त रोषलविवक्षायां भविष्यति । न चैवमजां नयति ग्राममिल्यादावतिप्रसङ्गः राङ्क्यः, अजां प्रति ग्रामस्य रोषिलाभा- वात् । यमभिष्ठैतीत्युक्या हि यमिति निर्दिष्टस्य शेषिलं कर्मणश्च शेषलं लभ्यते, गां प्रति तु विप्रस्य शेषिलमस्तीति भवति तस्य संप्रदानसंज्ञा ॥ अत्र अभि प्र एतीखेतत्पदत्रयं, न तु समासः । ‘उदात्तवता गतिमता च तिटा गतेः समासो वक्तव्यः’ इति वार्तिकस्य छन्दोविषयलादिति हरदत्तः । भाषाविषयले तु-यत्प्रकुरुते इत्यादौ समासलात्सोरुत्पत्तिः स्यात् । लिङ्गसर्वनामनपुंसकतामभ्युपेख ‘खमोर्नपुंसकात्’ इति छकि कृतेऽपि ‘हस्तो नपुंसके--’ इति हस्वः स्यात्, यत्प्रकुर्वारन्नि- खत्र तु नलोपः स्यात्, तरकटुर कर्तित्वय छन्दोविषयलं युक्तमेव ॥ ५७१ दानीय इति । बाहुलकात्संप्रदाने अनीयर् ॥ &amp; किययेति । कियायाः कृत्रिमकर्मलाभावात्, तया अभिप्रेयमाणस्य सूत्रेण संज्ञा न प्राप्नोतीति वचनम् । एतच 'कियार्थोफ पदस्य च कर्मणि स्थानिनः' इलनेन सिद्धम् । पत्थे शेते इलादौ पतिमनुकूलयितुं शेते इलाद्यथाभ्युपगमे वाधकाभावात् । भाष्यकारमते त्—‘कर्मणा यमभिप्रैति’ इति स्त्रेणैव सिद्धम् । ‘संदर्शनप्रार्थनाध्यवसायैराप्यमाणलात् कियाऽपि कृत्रिमं कर्म’ इति तैरुक्तलात् । न चैवमपि–अददातिकर्मलात् ‘कियया यमभिप्रैति’ इत्येतद्वचनं कर्तव्यमेवेति वाच्यम् । भाष्ये अन्व- र्थसंज्ञालास्त्रीकारात् । नन्वेवं कटं करोति, ओदनं पचतीत्यादावपि संप्रदानलप्रसङ्गः, तथा च वचनद्वयवलात् कर्मसंप्रदा- नयोः पर्यायले कटाय करोतीत्याद्यनिष्टप्रयोगोऽपि स्यादिति चेत् । अत्राहुः--पत्ये होते इत्यकर्मकस्थले सावकाशायाः संप्रदानसंज्ञाया निरवकाशया कर्मसंज्ञया वाधितलाज्ञैवानिष्टप्रसक्तिः । न चैवं ‘गलार्थकर्मणि द्वितीयाचतुथ्यों-’ इति सूत्र- मावस्यकमेवेति तत्प्रखाख्यानं भाष्यस्थं न संगच्छत इति वाच्यम् । भाष्ये तत्प्रखाख्यानस्य प्राहिवादमात्रखादिति ॥ स्यादेतत्-दानस्य तदर्थलात्तादर्थ्यं चतुर्थां सिद्धैव किमनया संप्रदानसंज्ञया । मेवम् । दानकियार्थ हि संप्रदानं न तु दानकिया तदर्था । कारकाणां कियार्थलात् ॥---कर्मणः करणसंज्ञेत्यादि । छान्दसमेतत् । अत एवेदं सुव्यत्ययेन सिद्धलादिति प्रत्याख्यायते ॥ ५७२ रुच्यर्थानाम्--। रुचिरर्थौ येषां ते रुच्यर्थात्तेषाम् ॥--प्रीयमाण इति । 'प्रीञ् तर्पणे' अस्मात् कर्मणि लट् ॥- हरये रोचत इति । हरिं प्रीणयतीखर्थः । कर्मसंज्ञायां प्राप्तायां वचनम् ॥ यद्यपि रुचिदांप्तावपि पट्यते, तथापीह दीक्षिने विवक्षितेलाह-अन्यकर्तृकोभिलाप इति । अत एव 'आदिलो रोचते दिख्ल' इलत्र दीप्त्रथें संज्ञा न भवति ॥--हरिनिष्टप्रीतेरिति । एतेन अन्यकर्तृकलामेह प्रीलाश्रयान्यकर्तृकलामेत्युक्तं भवति ॥--मोदकः पश्चीति । देवदत्तस्यैव प्रीयमाणलं न तु पथ इति न तस्य संप्रदानलं, प्रीयमाणपदाभावे तु पथोऽपि स्पादिति भावः ॥ ५७३ २८ घडुङ्-। ‘श्ठाष्ट कत्थने’, ‘हुङ् अपनयने’, ‘छा गतिनिवृत्तौ’, ‘शप उपालम्मे’ ॥-- कृष्णाय स्ठाघत इति । कृष्णं सौतीलर्थः । कर्मले प्राप्ते वचनम् ॥ अन्ये त्वाहुः---कृष्णाय आत्मानं परं वा श्टाच्यं कथयतीलर्थं इति । असिंस्तु पक्षे शेषषष्ठ्यां प्राप्तायां वचनम् ॥—हूत इति । सपलीभ्यः कृष्णं हुवाना तमेवार्थं कृष्णं बोधयतीलर्थः । यस्य कस्यचित् हुतिं बोधयतीति वा ॥-तिग्ठत इतिँ । स्थिला सामिप्रायं कृष्णं वोधयतीलर्थः । ‘प्रकाशनस्थेयाख्ययोथ’ इति तङ् ॥—- इापत इति । उपालम्भेन साभिप्रायं क्रष्णं बोधयतीत्यर्थः ॥ ५७४ धारेरुत्तमर्णः । १ (यजेः) अयम्पाठो न सर्वत्र, परन्त्वस्य वार्तिकस्य यजिविपयताप्रदर्शनार्थ कचित्तथा पाठः। २ अन्यकर्तृक इति।<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">12</a></sup> क्रारक्षकरणम् ]</p>
+<p>तत्त्वनोधिनीव्याख्यासंबलिता ।</p>
+<p>883 उत्तमणं उक्तसंज्ञः स्याप् । अक्ताय धारयति भोक्षं हरिः।</p>
+<p>सगैयोरनयोर्यं प्रति कोपसत्कारकं कमेसंज्ञं स्वात् । कृर- उत्तमणैः किम् । देवदत्ताय शतं धारयति आमे ।</p>
+<p>मभिकुध्यति, अभिद्रुह्यति । ५७५ । स्पृहेरीप्सितः ।१।४।३६। स्पृहयतेः प्रयोगे</p>
+<p>५७८। राधीक्ष्योर्यस्य विप्रश्नः । १। १। ३९। एतयोः इष्टः संप्रदानं स्यात् । पुष्पेभ्यः स्पृहयति । ईप्सितः</p>
+<p>कारकं संप्रदानं स्यात् । यदीयो चिविधः प्रश्नः क्रियते । किन् ! पुष्पेभ्यो वने स्पृहयति । ईण्सितमात्रे इयं संज्ञा ।</p>
+<p>कृष्णाय राष्यति, ईक्षते वा । पृष्टो गर्भः जुभागुभं पर्या- प्रकर्षविवक्षायां तु परत्वात्कर्मसंज्ञा, पुष्पाणि स्पृहयति ।</p>
+<p>लोचयतीत्यर्थः ॥ ५७६। क्रुघट्रहेर्प्यासूयार्थानां यं प्रति कोएः</p>
+<p>५७९ । प्रत्याङ्भ्यां श्रुवः पूर्वस्य कर्ता । ११४१४०। 19181३७। कुधाययोनां प्रयोगे यं प्रति कोपः स उक्तसंज्ञः</p>
+<p>आभ्यां परस्य इर्गोतेयोंगे पूर्वस्य प्रवर्तनरूपव्यापारस्य स्यात् । हरये कृध्यति, दुद्यति, ईर्ण्यति, असूयति । यं</p>
+<p>कर्ता संप्रदानं स्यात् । विप्राय गां प्रतिरुग्णोति, आरुग्णोति प्रति कोपः किस् । भौगौमीप्यंति-मैनामन्यो हाक्षीदिति ।</p>
+<p>वा। विप्रेण महां देहीति प्रवर्तितः प्रतिजानीत इत्पर्थः॥ कोधोऽमर्पः । दोहोऽपकारः । ईर्ण्याऽक्षमा । असया</p>
+<p>५८०। अनुप्रतिगृणश्च । १। ४। ४ १। आभ्यां गृणातेः गुणेषु दोषाविष्करणम् । द्रोहादयोऽपि कोपप्रभवा एव</p>
+<p>कारकं पूर्वव्यापारस्य कर्तृभूतमुक्तसंज्ञं स्थात् । होत्रेऽनुगू- ग्रह्यन्ते । अतो विशेषणं सामान्येन यं प्रति कोप इति ।</p>
+<p>णाति, प्रतिगृणाति । होता प्रथमं शंसति, तसध्वर्थुः ५७७। कुघदुहोरपखुष्टयोः कर्म । १। ११३८। लोप-</p>
+<p>प्रोर्त्साहयतीत्यर्थः ॥ ‘शृङ् अवस्थाने’। हेतुमण्ण्यन्तः । उत्तमर्णो धनखामी । अर्तेः क्तः-ऋणम् । ‘ऋणमाधमण्यें’ इत्यत्र व्यवहारविशेषोप- लक्षणार्थमाधमर्ण्यप्रहणमिति व्याख्यानादुत्तमर्णेऽपि निष्ठानलं भवति । अस्मादेव निपातनादत्र बहुत्रीहाँ निष्ठान्तस्य परनि- पातो बोध्यः ॥—भक्तायेत्यादि । इह भक्त उत्तमर्णो हरिरधमर्णः । धृडोऽकर्मकेखादणौ कर्तुमोक्षस्य णौ कर्मखम् ॥— ज्ञातं धारयति ग्राम इति । परलादिहाविकरणसंज्ञा भविष्यतीति चेटुत्तमर्णेऽपि तर्हि हेतुसंज्ञा स्यादिति हरदत्तः ॥ ततश्चोत्तमर्णग्रहणाभावे हेतुसंज्ञाया इवाधिकरणसंज्ञाया अप्ययमपवादः स्यात्तद्वारणायोत्तमर्णग्रहणमिति भावः ॥ एवं च कृतेऽप्युत्तमर्णग्रहणे 'तत्प्रयोजको हेतुश्व' इति हेतुसंज्ञायां प्राप्तायां तद्वाधनार्थमिदं संप्रदानसंज्ञावचनामिति निष्कर्षमाहुः ॥ अनोरमायां तु षष्ठ्यां प्राप्तायामिदं वचनमिति स्थितम् ॥ ५७५ इपृहेरीण्सितः । 'स्पृह ईप्सायां' चुरादावदन्तः, तेन स्पृह- यतीखत्र लघ्पधगुणो न ॥---परत्वादिति । तेन 'परस्परेण स्पृहणीयशोभम्' 'स्पृहणीयगुणेर्महात्मभिः' इलादौ कर्मण्य- नीयर सिध्यति । शेषलविवक्षायां तु 'कुमार्य इव क्रान्तस्य त्रस्यन्ति स्पृहयन्ति च' इत्यत्र षष्ठ्यपि सिध्यतीति हरदत्ता- दयः ॥ वाक्यपदीय हेलाराजीयग्रन्थयोस्तु-स्पृहयतियोगे कर्मसंज्ञायाः शेषषष्ठ्याश्च बाधिकेयं संप्रदानसंज्ञेति स्थितम् । युक्तं चैतत्, ‘कियया यमभिश्रेति-’ इत्यनेनैवेटसिदेः, ‘स्पृहेरीप्सितः’ इत्येत्स्त्रस्य हरदत्तादिमते वैयर्थ्यप्रसङ्गात् । तस्माद्रा- क्यपदीयादिग्रन्थानुरोधेन ‘परस्परेण स्पृहणीयशोभम्’ इत्यादौ ‘दानीयो विप्रः’ इतिवत् बाहुलकात्संप्रदाने अनीयर् इति व्याख्येयम् । 'कुमार्य इव कान्तस्य' इत्यत्र तु त्रस्यन्तीत्यतदर्थतया छतार्थस्य कान्तस्येति षष्ठ्यन्तस्य विभक्तिविपरिणामेन कान्ताय स्प्रहयतीति व्याख्येयमिति केचित् ॥ ५७६ कुधदुह —। 'कुध कोधे' 'दुह जिधांसायाम्' 'ईर्ष्य ईर्षायाम्' 'अस्- यतिः कण्ड्वादियगन्तः’ एषामर्थं इवार्थों येषां तेषां धातूनामित्यर्थः ॥—द्रोहोऽपकार इति । द्वह द्रोहे’ इति पाठाभिप्राये- णोक्तं, जिघांसा द्रोह एवेलार्थतोऽनुभाषणं वा ॥---अश्वमेति । परसंपत्त्यसहनमिलार्थः ॥ क्रुधडहोरकर्मकलात्तवोगे षष्ठी प्राप्ता । अन्ययोस्तु सकर्मकलाद् द्वितीया प्राप्ता ॥ ननु चित्तदोषार्थानामिलेवास्तु किं कोधादीनां विशिष्योपादानेनेति चेत् अत्राहः---द्रेषादावतिप्रसङ्गवारणाय विशिष्योपादानम् । तेन 'योऽस्मान्द्रेष्टि य च वयं द्विष्मः' इत्यत्र चतुर्थां न भवति । तत्र ह्यनभिनन्दनं द्विषेरर्थः । अत एवाचेतनेषु न प्रयुज्यते--- औषधं द्वेष्टि देवदत्तामिति ॥--- कोपप्रभवा एवेति । क्यं तर्हि 'कुप्यसि कस्मैचित्' इति । न हि कोपः कोपप्रभवः ॥ अत्र व्याचख्युः--कुपिरत्र द्रोहार्थं इति । पत्ये शेते इतिवत् 'कियया यम्-' इत्येव सिद्धे कुधद्रहोर्ग्रहणं चिन्त्यप्रयोजनमित्याहुः ॥ ७७८ राँधीक्ष्योः ।--'राध संसिद्धौ', 'ईक्ष दर्शने' । अनयोस्लिह ग्रुभाग्रुभपर्यालोचनमर्थः, तच प्रश्नपूर्वकमित्याशयेन विष्रणोति--पृष्टो गर्भ इति । ग्रुभाग्रुभरूपयोः कर्मणोर्धालर्थेनोपसंग्रहादकर्मकावेतौ । अत एव राध्यतीति इयन् , ‘राधोऽकर्मकाद्वृद्धावेव’ इति दिवादिषु वक्ष्यमाणेन गणस्- न्नेणाकर्मकादेव तद्विधानात्, कृष्णसंयन्धि शुभाशुभमित्यर्थाभ्युपगमात् षष्ठ्यां प्राप्तायां वचनमिदम् ॥ ५८० अनुप्रति-। ग्ण इति श्रान्तस्यानुकरणशब्दात् षष्ठी । ‘प्रलाङ्भ्याम्–’ इति पूर्वस्त्रे द्विचचननिर्देशात् प्रलेकमेव धातुसंबन्ध इति निर्धारिते तत्साहचर्यादिहापि प्रत्येकमेव धातुसंबन्ध इति सूचयज्ञाह-आभ्यां गृणाते हिति ॥-होत्रे इति । कर्मले<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">13</a></sup></p>
+<p>[ पूर्वार्धे-</p>
+<p>सिद्धान्तकोसुदी । १४६</p>
+<p>।२।३।१४। कियार्था किया उपपदं यस तस्य स्थानिनोऽप्र- ५८१ । परिक्रयणे संप्रदानमन्यतरस्याम् । १। १।</p>
+<p>युज्यमानस्य तुमुनः कर्मणि चतुर्थां स्यात् । फलेभ्यो याति । ४४। नियतकालं भृत्या स्वीकरणं परिक्रयणं, तसिन् साध-</p>
+<p>फलान्याहर्तुं यातीत्पर्थः । नमस्कुर्मो चृसिंहाय । जृसिंहम- कतमं कारकं संप्रदानसंज्ञं वा स्यात् । शतेन-शताय वा</p>
+<p>नुकूलयितुमित्यर्थः । एवं स्वयंसुवे नमस्कृत्येत्यादावपि । परिक्रीतः । 🕸 ताद्थ्यें चत्र्थीं वाच्या । सुक्तये</p>
+<p>५८३। तमर्थाच भाववचनात् ।२।३। १५। ‘भाव- हरिं भजति । क्रुपि संपद्यमाने च । भक्तिर्ज्ञानाय</p>
+<p>वचनाश्च' ३१८१ इति सूत्रेण यो विहितस्तदन्ताचतुर्धे कल्पते, संपद्यते, जायत इत्यादि । अ उत्पातेन ज्ञापिते</p>
+<p>खात् । यागाय याति । यष्टुं यातीत्यर्थः ॥ च । वाताय कपिला विद्युत् । 🕸 हितयोगे च । ब्राह्मणाय हितम् ॥</p>
+<p>५८४। नमःस्वस्तिसाहासधाऽलंवपड्योगाच</p>
+<p>। २। ३। १६। एभियोंगे चतुर्थी खात् । हरये नमः । (प) ५८२ । क्रियाथोंपपदस्य च कर्मणि स्थानिनः । प्राप्ते वचनम् ॥ ५८१ परिक्रयणे---। द्रव्यदानेनात्यन्तस्त्रीकारः कयः, तस्य समीपं परिशब्द आचष्टे, अनियतकालात् क्रयणात परिकयणस्य न्यनकाललात्-इत्याशयेनाह--नियतेति । भूत्या=वेतनादिना ॥ क्ष ताद्थ्ये इति । तस्य कार्या- येदं तदर्थ-कारणं तस्य भावस्तादर्थ्यम् । व्राह्मणादिलात् ध्यञ् । ‘कृत्तदितसमासेभ्यः संबन्धाभिधानं भावप्रत्ययेन’ इति सिदान्तात ज्यना संवन्धोऽभिधीयते । स च संबन्धोऽनेकविधः, न तु कार्यकारणभाव एव, तेन व्राह्मणाय दधीत्याद्यपि सिद्धम् । त्राह्मणस्य दध्यजन्यलेऽपि तत्संस्कार्यलात् । न चैवं दधिशब्दादपि चतुर्थां स्यादिति शङ्क्यं, संबन्धस्य दिष्ठत्वेऽपि षष्ठीवद्विशेषणादेव भवतीत्याकरेऽभ्युपगमात् । एवं यूपाय दारु इत्यत्र दारुशब्दादपि न भवति, 'हेतों' इति तृतीयाऽपि षष्ठीविषय एव भवतीति सापीह न भवति, किंतु प्रातिपदिकार्थे प्रथमैव । न चैतद्वार्तिकस्यावश्यकले ‘चतुर्था संप्रदाने’ इति सूत्रं व्यर्थमिति भ्रमितव्यम् , हरये रोचते इलावर्थ तस्याप्यावश्यकलात् । विप्राय गामिलत्रापि तादर्थ्यचतुर्थ्याः प्राप्तिर्गास्तीति प्रागेवोक्तलाचेति दिक् ॥ अ क्रुपीति । संपदादिलाभावे किपि तदन्तात्सप्तमी । संपत्तिरिहाभूतप्रादुर्भावः, क्रुप्यर्थकधातप्रयोगे यः संपद्यते तत्र चतुर्था, विकारवाचकाचतुर्थात्यर्थः । स हि संपद्यते=प्रादुर्भवति । तदुदाहरति-- भक्तिज्ञानायेति । ज्ञानात्मना परिणमत इत्यर्थः । प्रकृतिविकृत्योभैदविवक्षायां विकृतिवाचकाचतुर्था । अमेदविवक्षायां तु परलात् प्रथमैव-'भक्तिर्शानं कल्पते' । यदा तु 'जनिकर्तुः-' इति भक्तेरपादानलं विवक्ष्यते, तदापि ज्ञानस्याभिहितकर्तृ- लात् प्रथमैव-'भक्तेर्ज्ञानं कल्पते' ॥ ऋषीखर्थप्रहणमिलाशयेनाह-संपद्यत इत्यादि । यद्यपि तादर्थ्ये चतुर्थ्यैव भक्ति- र्ज्ञानायेत्यादिप्रयोगाः सिध्यन्ति, तथापि परिणामलप्रकारकवोधार्थसिदं वचनमित्याहुः ॥ &amp; उत्पातेनेति । प्राणिनां शुभा- शुभसूचको भूतविकार उत्पातः, तेन ज्ञापितेऽथें वर्तमानाचतुर्थां वाच्येलर्थः ॥--वातायेति । वातस्य ज्ञापिकेलर्थः ॥ 🛞 हितेति । चतुर्थांसमासविधानाज्ज्ञापकादेतल्लब्धमिति भावः ॥ एवं सुखयोगेऽपि चतुर्थां बोध्या ॥ ५८२ क्रियार्थोपपद ---- किया अर्थः प्रयोजनं यस्याः सा कियार्था सा कियार्थकिया उपपदं यस्य । यद्यपि कियाया उपपदलं न संभवति. तथा- पीह खवाचकशब्दद्वारा तद्वोध्यम् । कियाफलककियावाचकमिलर्थः । कियावाचकस्यापि धातोरुपोचारितपदरूपोपपदलं यधपि न संभवति, सुप्तिङन्तस्यैव पदलात्, तथापीह कियावाचकप्रकृतिकमिलयों विवक्षितः, तादरामुपपदं यस्य तुमुन- न्तस्य तस्य कर्मणि चतुर्थां भवतीति निकृष्टोऽर्थः । ‘तुमुन्ण्वुलौ कियायाम्--’ इति सूत्रमहिम्ना कियार्थकमुपपदं कियावा- च्येव फलतीत्याशयेनाह—कियार्था कियेति । स्थानिन इत्यस्यैवार्थकथनम्—अप्रयुज्यमानस्येति ॥—तुमुन इति । ण्वुलोऽ- प्युपलक्षणम्, फलेभ्यो यातीखस्य फलान्याहारक इति विवरणे वाधकाभावात् ॥--कर्मणीति । तथा च द्वितीयाऽप- वादोऽयमिति भावः ॥ यत्तु प्रसादकृता व्याख्यातम्- ‘अप्रयुज्यमानस्यैव कर्मणि यथा स्यात्, प्रयुज्यमानस्य कर्मणि मा भूदिति नियमार्थ सूत्र'मिति तदसत् । अप्राप्तस्य नियमायोगात् । न चेह 'तादर्थ्ये' इति प्राप्तिः शङ्क्या । यानकियायाः फलार्थलाभावात् । आहरणार्था हि यानकिया । आहरणं तु फलकर्मकसिलान्यदेतत् ॥ कियार्थोपपदस्य किम् ? प्रविश पिण्डीम् । ग्रहप्रवेशनं यद्यपि भक्षणार्थ तथापि भक्षिं प्रति कृत्रिमोपपदलं नास्ति । न च तुमुनः कर्मणीत्युक्तलात् भक्षिक- मंणि चतुर्थ्याः प्रसक्तिरेव नास्तीति प्रत्युदाहरणसिदं न संगच्छत इति वाच्यम् । सति तु 'कियार्थोपपदस्य' इति पदे ‘तुमुन्ण्वुलै कियायाम्’ इत्येतद्विषयकमेवेदं सूत्रमिति ‘तुमुनः’ इति लभ्यते नान्यथेति प्रत्युदाहरणस्यासंगतत्वाभावात् ॥ ५८३ तुमर्थात्--॥ 'अव्ययकृतो भावे' इति तुमुनो भावे एव विधानात् तदर्थस्य भाववचनले सिद्धे पुनर्भाववचनग्रहणं सूत्र- विशेषपरिप्रहार्थसिखाह---भाववचनाश्चेतीति । न च 'तादथ्यें' इखेव गतार्थता शङ्गा । कियार्थोपपदकेन 'भाव- वचनाश्च' इति घञा तुमुनेव तादर्थ्यस्य योतितलात्प्रातिपदिकार्थमात्रे प्रथमाप्राप्तावेतत्सूत्रारम्भात् ॥ यत्तु प्रसादकृतो- क्तम्—भाववचनादेव यथा स्यात् , पाचको व्रजतीति खुलन्तान्मा भूदिति नियमार्थमिदं स्त्रामिति । तन्न । खुलः कर्तृ- वाचकतया तुमर्थकलाभावेन नियमार्थलायोगात, ण्वुलन्ते कर्तुः प्राधान्यात् कर्तारं प्रति च तादर्थ्याभावात्, गुणीभूत- कारकप्रकरणम् ]</p>
+<p>तत्त्ववोधिनीव्याख्यासंवलिता ।</p>
+<p>880 उपपदविभक्तेः कारकविभक्तिर्वलीयसी । नमस्क-</p>
+<p>नीय &amp; तीक का राष्ट्र कर राष्ट्र के बात वाच्यम। रोति देवान् । प्रजाभ्यः स्वस्ति । अम्नये स्वाहा । पितृभ्यः</p>
+<p>तेन न त्वां नावमन्नं वा मन्ये इत्यत्राप्राणित्वेऽपि चतर्था स्वधा। अलमिति पैर्याध्यर्थ प्रहणम् । तेन दैत्यभ्यो हरि-</p>
+<p>न। न त्वां जुने मन्ये इत्यत्र प्राणित्वेऽपि भवलेव। रलं, प्रसुः, समर्थः, शक्त इलादि । प्रभ्वादियोगे पछापि</p>
+<p>५८६। गत्यर्थकर्मणि द्वितीयाचतथ्यौं चेष्टाया- साधुः, 'तसौ प्रभवति' १७६६ 'स एषां आमणीः'</p>
+<p>मनध्वनि । २। ३। १२। अध्वभिन्ने गलर्थानां कर्मणि एते । 🕊 ७९ इति निर्देशात् । तेन-प्रभुर्बुभूषुर्भुवनत्रयस्पेति</p>
+<p>स्तश्रेष्टायास् । यामं यामाय वा गच्छति । चेष्टायां किस् । सिद्धम् । वषडिन्द्राय । चकारः पुनार्वधानार्थः । तेनाशी-</p>
+<p>मनसा हारें व्रजति । अनध्वनीति किम् । पन्थानं गच्छति । विंवक्षायां परामपि 'चतुर्थां चाशिषि-' ६३२ इति षष्ठीं</p>
+<p>गन्नाधिष्ठितेऽध्वन्येवायं निषेधः । यदा तूत्पथात्पन्था एवा- बाधित्वा चनुथ्येंव भवति, स्वस्ति गोभ्यो भूयात् ।</p>
+<p>क्रमितुमिष्यते तदा चतुर्थी भवत्येव, उत्पर्थन पर्थ</p>
+<p>गच्छति ॥ इति चतुर्थी ॥ ५८५ । मन्यकर्मण्यनाद्रे विभाषाऽप्राणिषु 1२।३।१७। प्राणिवर्जे मन्यतेः कर्मणि चतुर्थी वा स्यात्तिर-</p>
+<p>अथ पञ्चमी । स्कारे । न त्वां तृणं मन्ये तृणाय वा । इयना निर्देशात्ताना-</p>
+<p>५८७। ध्रुवमपायेऽपादानम् । १। ४। २४। अपायो दिकयोगे न । न त्वां तृणं मन्वेऽहम् । अप्राणिष्वित्यप-</p>
+<p>विश्ठेषः, तस्मिन्साध्ये ध्रुवमवधिभूतं कारकमपादानं स्यात्। पाकं प्रति तादर्थ्यसंभवेऽपि पाकवाचकधातोश्चतुर्थ्ययोगाच ॥ तुमर्थात् किम् ? पचनं वर्तते । भाववचनात् किम् ? पाकः । लागः ॥ अत्र वद्नित--- 'कियार्थोपपदस्य--' इत्यनुवर्त्य पत्रम्या विपरिणमय्य व्याख्याने बाधकाभावात् भाववचनादिति लक्तुं शक्यम् । न चैवं 'तुमर्थात्-' इलेव लक्तव्यमिति वाच्यम् । वर्णलाघवसंभवे गौरवाश्रयणायोगादिति ॥ ५८४ बलीय- सीति । हरये नम इत्यत्र तुद्देशनकियाद्वारा हरिनमस्कारयोः संबन्धः--हर्युद्देश्यको नमस्कार इति । एवं चोद्देशनकियाऽव- गतौ विलम्ब इति कारकविभक्तेर्बलीयस्लमिलेके । अन्ये तूपपद्विभक्तया संबन्धसामान्यमवगम्यते, तद्विशेषावगमस्लर्थ- प्रकरणादिपर्यालोचनाधीनः । कारकविभक्त्या तु कर्मलादित्तंबन्धविशेषो झटिसेवावगम्यत इति तस्या बलीयस्लामिसाहुः ॥--- षष्ट्रयपीति । ननु प्रभ्वादियोगे षष्ट्रवेवास्तु अलंशब्दस्तु पर्याप्तीतरार्थक एव गृह्यतामिलाशङ्काह-तसौ प्रभवतीति ॥ अटफ न त्वां तृणमित्यादि । ननु तृणादिवत् युष्मच्छब्दादपि पक्षे चतुर्थ्या भाव्यम् । मैवम् । ‘अनादरे’ इलस्य कर्म- विशेषणलेन अनादरवोतकं यत् कर्म तत्र चतुर्थांति व्याख्यानात् । तृणं ह्यत्रानादरवोतकं न तु युष्मदर्थः ॥ स्यादेतत्- खां तृणं मन्ये तृणाय वेत्युदाह्रियतां, किमनेन नञः प्रयोगेण ? अञाहः- ‘प्रकृष्टकुत्सितयहणं कर्तव्यम्’ इति वार्तिकमस्ति, सेन यद्वाचिनश्चतुर्थां विधीयते ततो निऋष्टलेन यदि कुत्सा प्रतिपाद्यते, तदा चतुर्थां भवति न तु साम्यविवक्षायाम् । ताहशी च कुत्साप्रतीतिर्नञः प्रयोगे झटिखेव भवतीति ‘न लाम्’ इत्युक्तमिति ॥--- इयना निर्देशादिति । न च मन्य इति यका निर्देशः किं न स्यादिति वाच्यम् । अनभिहित इत्यधिकारात्, न हि यका योगे अनभिहितं कर्म संभवति । श्यन्नपि दैवादिकधातूपलक्षणमात्रं, न तु स्वयं विवक्षितः । तेन 'तृणाय मला रघुनन्दनोऽपि वाणेन रक्षःप्रधनान्निरा- स्यत्' इति भट्टिप्रयोगः संगच्छते ॥ 🕸 नौकाकान्नेति । व्यवस्थितविभाषा विज्ञातव्येति भावः ॥ ५८६ गत्यर्थकर्मणि । गखर्थेति किम् ? ओदनं पचति । कर्मणीति किम् ? अश्वेन त्रजति ॥ 'अनध्वनि' इखत्राध्वनीति न खरूपग्रहणम् । तथा हि सति 'अनध्वनः' इत्येवावक्ष्यत् । किं लर्थग्रहणं, सप्तमीनिर्देशात्, कर्मणीत्यनेन सामानाधिकरण्यात् । अर्थस्येव हि कर्मत्वं संभवति न शब्दस्वरूपस्य, तेनाध्ववाचिनां सर्वेषामेव निषेधः । तथा च वार्तिकम्---अध्वन्यर्थग्रहणम्- इति ॥--- गन्त्राधिष्ठित एवेति । आस्थितप्रतिषेधो वक्तव्यः इति वार्तिकादिति भावः ॥ आस्थितः---संप्राप्तः । पन्थानं गच्छतीखत्र हि पन्थाः प्राप्त एवेति न पक्षे चतुर्थां । यदा लप्राप्तलेन विवक्षा तदा पक्षे भवलेव सा । इह अनध्वनी- लपनीय 'असंप्राप्ते' इति पूर्यते । तेन स्त्रियं गच्छतील्यत्र स्त्री प्राप्तैवेति न चतुर्था ॥ अत्र व्याचक्षते ---अजां नयति आममिलात्र तु न भवत्येव चतुर्थां, अगलर्थंबात् । आक्षेपादिना ह्यत्र प्रतीयते गतिर्न लसौ नयतेरर्थः, प्रापणवाचिला- दिति ॥ 'गल्धर्थकर्मणि चतुर्थां ना' इति वक्तव्ये द्वितीयाग्रहणमपवादविषयेऽपि द्वितीया यथा स्पादिल्पेतदर्थम्, तेन आमं गन्ते खत्र इद्योगलक्षणा षष्ठी न भवतीति वृत्तिकृतोक्तम् ॥ इति चतुर्थां ॥ ॥ ५८७ ध्रुवमपाये-। 'ध्र गतिस्थैर्ययोः' अस्मात् विद्याद्यचि कुटादिलान्डिले उवङ् । ‘घुव स्थैयें’ इति केचित्पठन्ति । तत्र ‘इगुपध-’ इति कः । ध्रुवं=स्थिरम् ॥ अपायशब्देव विवक्षितमाह---विश्ठेष इति । एवं च प्रकृतधालर्थानाश्रयले सति तज्जन्यविभागाश्रयो ध्रुवमिति फलितम् । तचार्था- दवधिरेवेलाह-अवधिभूतमिति । धावत इति । इह धावनकियाविशिष्टसाप्यश्वस्य प्रकृतपतिधातूपात्तकियां प्रलव-<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">14</a></sup></p>
+<p>सिद्धान्तकौमदी ।</p>
+<p>[ पूर्वाचे- 886</p>
+<p>त्यर्थः । असोढः किम् । शत्रून्पराजयते । अभिभव- ५८८ । अपादाने पश्चमी ।२।३।२८। आमादायाति ।</p>
+<p>तीत्यर्थः ॥ धावतोऽश्वात्पतति । कारकं किस् । वृक्षस्य पर्णं पतति । 🟶 जुगुप्साविरामप्रमादार्थानामुपसंख्यानम् ।</p>
+<p>५९१। वारणार्थानामीप्सितः । १। ४।२७। प्रवृत्ति- पापाजगेप्सते, विरमति । धर्माध्यमाद्यति ।</p>
+<p>विचातो वारणम् । वारणार्थानां धातूनां प्रयोगे ईप्सितो-</p>
+<p>ऽथोंऽपादानं स्यात् । यवेभ्यो गां वारयति । ईप्सितः ५८९ । भीत्रायानां भयहेतः । १। १।२०। भयार्थानां</p>
+<p>किस । यवेभ्यो गां वारयति क्षेत्रे । त्राणार्थानां च प्रयोगे भयहेतुरपादानं स्वात् । चोराद् विभेति । चोरात्रायते । भयहेतः किम् । अरण्ये विभेति,</p>
+<p>५९२। अन्तधौं येनादर्शनमिच्छति । १। ४। २८। न्नायते वा ।</p>
+<p>व्यवधाने सति यत्कर्तृकस्यात्मनो दर्शनस्याभावमिच्छति</p>
+<p>तदपादानं स्यात् । मातुर्निलीयते कृष्णः । अन्तधौं किम । ५९० । पराजेरसोढः । १। ४। २६। पराजेः प्रयोगेऽल-</p>
+<p>चौरान दिदक्षते । इच्छतिग्रहणं किम् । अद्र्शनेच्छायां ह्योऽथोंऽपादानं स्यात । अध्ययनात्पराजयते । ग्लायती- धिलं न विरुध्यते, ‘परस्परस्मान्मेषावपसरतः’ इलत्र तु स्टधातुना गतिद्वयस्याप्युपादानादेकनिष्ठां गतिं प्रति इतरस्यापादा- नलं न विरुध्यते । उक्तं च हरिणा-- 'अपाये यहुदासीनं चलं वा यदि वाऽचलम् । ध्रुवमेवातदावेशात्तदपादानमुच्यते ॥ पततो ध्रुव एवाधो यस्मादश्वात्पतत्वसौ । तस्याण्यश्वस्य पतने कुड्यादि ध्रुवमिष्यते ॥ मैपान्तरकियापेक्षमवधिलं प्रथक पृथक् । मेषयोः खक्तियापेक्षं कर्तृत्वं च पृथक् पृथक्' इति ॥ पर्वतात्पततोऽश्वात्पततीत्यत्र तु पर्वतावधिकपतनाश्रयो योऽश्वस्तदवधिकं देवदत्तादिनिष्ठं पतनमर्थः, पत्रम्यर्थेऽवधा अमेदेन संसर्गेण प्रकृत्यर्थः पर्वतादिर्विशेषणम् , प्रत्ययार्थस्तु पत- मकियायाम् . स चावधिरूपो धर्सा, न तु धर्ममात्रम् , उद्धुतौदना स्थार्टालत्रौदनकर्मकोद्धरणायधिभूता स्थालीति सामानाधि- करण्यदर्शनात् । एतच मनोरमायां स्थितम् ॥ नन्विह ध्रुवग्रहणं किमर्थम् १ न च ग्रामादागच्छति शकटेनेत्यत्र शकटेऽति- व्याप्तिवारणाय तदिति वाच्यम् । परलात्तत्र करणसंज्ञाप्रवृत्तेः । न च संज्ञिनिर्देशार्थं ध्रुवग्रहणम् , कारकाधिकारात् कारक- मिति लभ्यत इति ध्रुवग्रहणं चिन्लप्रयोजनमिति चेत्, अत्र खद्नित-कारकलरूपव्यापकवर्ममात्रविवक्षायां साधकतमलेन विवक्षाऽभावदशायां करणसंज्ञाऽप्रसंज्ञेन शकटस्यापादानसंज्ञा स्यात्तन्मा भूदित्येतदर्थं ध्रुवप्रहणमिति ॥ ५८८ जुगुप्सेति । जुगुप्सा निन्दा, बिरासो विरतिः, प्रमादोऽनवधानता, एतदर्थकानां धातूनां कारकमपादानसंज्ञं स्यादित्यर्थः ॥ संयोगपू- र्षको विश्लेषो विभागः, सं चेह नास्ति, बुद्धिकृतस्तु गोणलालेह गृद्यत इति सूत्रेणाप्राप्तौ वार्तिकारम्भः । भाष्यकारस्त--- कारकप्रकरणे गोणमुख्यन्यायो नाश्रीयत इति तमब्यहणेन ज्ञापितलात् जुगुप्सादीनां तत्पूर्वकनिवृत्तिवाचिल्माश्रिलेदं धातिंकं, ‘भीत्रार्थानाम्-’ इलादि च सूत्राणि प्रलाचरुयौ । पूर्व हि वुद्धाऽपायं संप्राप्य ततो दोषदर्शनाचिवर्तत इलस्लेवात्र- षुद्धिकृतोऽपायः ॥ ७८९ भीत्रा—। 'कस्य त्रिभ्यति देवाश्च जातरोषस्य संयुगे' इति रामायणे तु कस्येत्यस्य संयुगेनान्वयान्नास्ति भयहेतुलमिति षष्टीप्रयोगः संगच्छत एव । न चैवं संयुगस्यापादानलापत्तिरिति वाच्यम् । परया अधिकरणसंज्ञया अपा- बानसंज्ञाया बाधात् । अधिकरणलाविवक्षायां तु इष्टापत्तेः ॥ भीत्रार्थेति किमू ? व्याघ्रं पश्यति । न च कर्मलेन बाधः राज्यः, कर्मेखाविवक्षायां शेषषर्धां बाधिला पञ्चमीप्रसङ्गादिलाहुः ॥ भयहेतुम्रहणं चिन्त्यप्रयोजनम् । अरण्ये विमेतीत्यत्र पर- लांदधिकरणसंज्ञाप्रधतेरिति चेत्, अत्र बदन्ति-भयहेतुमहणाभावे कारकशेषलविवक्षायामतिप्रसङ्घः स्यात् । तथा च अरण्यस चोराद्विभेतीति प्रयोगो न स्यादिति ॥ ५९० पराजैः-॥-अध्ययनादिति । अध्ययनसंबन्धिनी ग्लानिरित्यर्थः । कारकशेषलेन षष्ठ्यां प्राप्तायामिदम् ॥-पराजयत इति । ‘विपराभ्यां जेः’ इति तङ् ॥ असोढ इति क्तार्थो भूतकालो न विवक्षितः । तेनाध्ययनात् पराजेष्यत इत्यादि सिद्धम् ॥ नन्वसोढग्रहणं व्यर्थ, शत्रून् पराजयत इलत्र षरेलात् कर्मसंज्ञासिद्धेः ॥ अत्रापि वदन्ति---कर्मलाविवक्षायां शेषषष्ठीं वाधिला पञ्चमी स्यात्, सा मा भूदिति कर्तव्यमे- द्वावयमारम्भः । बुद्धिपरिकल्पितापायमङ्गीक्वर्वतो भाष्यकारस्य मते तु वैयर्थ्यमेतस्य स्फुटमेव ॥—गां वारयतीति । ‘वृत्र् वरणे’ चुरादिः । गामिसत्र ईप्सितलप्रयुक्तापादानसंज्ञा न भवति । ईप्सिततमलविवक्षायां परलात् कर्मसंज्ञाप्र- वत्तेः ॥ नन्वेवमीष्सितप्रहणमेव व्यर्थं, क्षेत्रे वारयतीखत्र परलादधिकरणसंज्ञाप्रवृत्तेः । सत्यम् । अधिकरणस्य शेषल- विवक्षायामिदं प्रत्युकाहरणमिति पूर्वोक्तरीखा पदप्रयोजनखेहापि कल्पयितुं शक्यखात् ॥ ५९२ अन्तर्धो–। येनेति कर्तदि तृतीया । न च ऋचोगषष्टीप्रसङ्गः, उभयप्राप्तौ कर्मण्येवेति नियमात् । अत्र ह्यात्मन इति गम्यमानस्नादस्त्युभयोः प्राप्तिः ॥--निलीयत इति । 'लीब् श्लेषणे' दैवादिकः ॥ नन्वन्तर्धाविति व्यर्थ, न दिदृक्षते चोरानिखत्र परलात्कर्मसं-<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">15</a></sup></p>
+<p>रत्त्वकेविनीव्यास्त्यासंबलिता । कारकपकरणम् ]</p>
+<p>888 सत्यां सत्यपि दुर्शने येथा त्यात् ।</p>
+<p>प्रासादात्रभते । आखराज्रेक्षते । प्रासादमारुद्य, आसने</p>
+<p>उपविश्य प्रेक्षत इत्पर्थः । श्वरुराजिहेति । श्वरुरं वीक्ष्ये- ५९३ । आख्यातौपयोगे । १। ४। २९। नियमपूर्वकवि-</p>
+<p>लर्थः । &amp; गस्यमाँनाऽपि किया कारकविभक्तीनां द्यास्वीकारे वक्ता प्राक्संज्ञः स्यात् । उपाध्यायादधीते ।</p>
+<p>निमित्तम् । कसात्त्वं ? नदाः । &amp; यतश्चाध्वकाल- उपयोगे किम् । नटख गाथां इगुणोति ।</p>
+<p>निर्माणं तत्र पञ्चमी । &amp; तद्यक्ताद्ध्वनः प्रथमा- ५९४। जनिकर्तुः प्रकृतिः ।१।४।३०। जायमानस्य</p>
+<p>सप्तस्यौ । 🛞 कालात्सप्तमी च वक्तव्या । वनाह्रामो हेतुरपादानं स्यात् । ब्रह्मणः प्रजाः प्रजायन्ते ।</p>
+<p>योजनं-योजने वा । कार्तिक्या आग्रहायणी सासे ॥ ५९५ । सुवः प्रभवः । १। ४। ३१। भवनं भूः । भूकर्तुः</p>
+<p>५९६ । अन्यारादितरतेंदिकशब्दाञ्चत्तरपदा- प्रभवस्तथा । हिमवतो गङ्गा प्रभवति । तत्र प्रका-</p>
+<p>जाहियुक्ते । २। ३। २९। एतैयोंगे पद्ममी स्यात् । अन्य शत इत्यर्थः । 🗞 ल्यब्लोपे कर्मण्यधिकरणे च ।</p>
+<p>इत्पर्धग्रहणस् । इतरग्रहणं प्रपञ्चार्थम् । अन्यो भिन्न ज्ञासिद्धेः । अत्राहुः---चोराः आत्मानं मा द्राक्षुरिति वुद्धा चोरान्न दिद्दक्षत इलयमर्थांऽत्र विवक्षितस्तत्र कर्मणः शेषल- विवक्षायामिदं पूर्ववत् प्रत्युदाहरणमिति ॥ शव्दकौस्तुमे तु ‘अन्तधौं’ इत्येतचिन्त्यप्रयोजनमिति स्थितम् ॥ ५९३ आख्या- तोप-॥---नियमपूर्वकेति । तत्रैवोपयोगशब्दो रूढ इति भावः ॥ आख्यातेखेतत् तृजन्तमिखाह---वक्तेति ॥--- उपाध्यायादिति । उपेल अस्मादधीयत इति उपाध्यायः, ‘इङश्च’ इति घन् । अध्ययनं तु गुरूचारणानूचारणं नियमपूर्वकम् ॥---नटस्योति । गाथाकर्मकं नटसंबन्धि श्रवणमित्यर्थः । नटस्य गाथान्वये तु कारकत्वाभावादेवाप्राप्ते- रुपयोगग्रहणमसमर्थितं स्यात् ॥ ५९४ जनिकर्तुः-। जननं जनिरुत्पत्तिः । 'इणजादिभ्यः' इति जनेर्भावे इण् । 'जनिव- ध्योश्च' इति वृद्धिप्रतिषेधः । तस्याः कर्तेति शेषपछ्या समासो, न तु कारकपछ्या, 'तृजकाभ्याम्-' इति निषेधात् । एवं चोत्पत्त्याश्रयस्य यो हेतुस्तदपादानमित्पर्थाद्धालन्तरयोगेऽप्यपादानलं भवत्येव । ‘अज्ञादज्ञात्संभवसि--’ इति यथा । तदेतदाह-जायमानस्येति । एतेन ‘इक्रितपौ धातुनिर्देशे’ इति इका निर्देशोऽयं जनिरिखाश्रिख ‘गमहन-’ इत्युप- धालोपमर्थासंगतिं समासानुपपत्तिं चोद्भाव्य व्याकरणाधिकरणे गर्जन्तो मीमांसकाः समाहिता इति भावः ॥ इह प्रकृतिग्रहणं हेतुमात्रपरमिति वृत्तिकृन्मतम् , पुत्रात् प्रमोदो जायते इत्युदाहरणात् । उपादानमात्रपरमिति तु भाष्यकैयट- पहितं चैतन्यं त्रह्म, तदि सर्वकार्योपादानमिति वेदान्तसिद्धान्तः ॥ ५९५ सुवः-॥---भवनं भूरिति । संपदादिलाद्भावे किए । पूर्वसूत्रे समासनिर्दिष्टमपि कर्तृ महणमनुवर्तते, खरितखादिखाह—भूकर्तुरिति । प्रभवखस्मादिति प्रभवः, 'अक्र- तीरे च कारके' इल्यधिकारादपादानार्थे 'ऋदोरप्' ॥ जनिकर्तुरिलेव सिद्धे निरर्थकमिदमिल्याशद्भां परिहरज्ञाहं-तज्ञ प्रकाशत इति । प्रथमं दृश्यत इत्यर्थः । एष चार्थों धातूनामनेकार्थलाल्लभ्यते । तथा चाभूतप्रादुर्भावो जनिः । अन्यतः सिद्धस्य प्रथममुपलम्भः प्रभव इत्यर्थभेदोऽस्तीति भावः ॥ ‘भीत्रार्थानामू-’ इत्यारभ्येयं सप्तसूत्री भाष्ये प्रत्याख्याता ॥ तत्रेत्थमुपपत्तिसंभवः-चौरेभ्यो विभेति-भयान्निवर्तत इत्यर्थः, त्रायते---रक्षणेन चौरेभ्यो निवर्तयतीत्पर्थः, पराजयते--- ग्लान्या निवर्तत इत्यर्थः, वारयतीति-प्रवृत्तिं प्रतिबध्नन्निवर्त्तयतीत्यर्थः, निलीयते-निलयनेन निवर्तत इत्यर्थः, अधीते-उपा- ध्यायान्निःसरन्तं शब्दं गृहातीत्यर्थः, ब्रह्मणः प्रपञ्चो जायत इत्यत्रापि ततोऽपन्नामति, निर्गच्छतीत्यर्थः, प्रभवतीत्यत्रापि भव- नपूर्वकं निःसरणमर्थः, तथा च ‘ध्रुवमपाये-’ इत्यनेनैवेष्टरूपसिद्धिरिति ॥ वस्तुतस्तु नित्रत्तिनिःसरणादिधालन्तरार्थविशिष्ट खार्थे वृत्तिमाश्रित्य यथाकथंचिदुक्तप्रयोगाणां समर्थनेऽपि सुख्यार्थपुरस्कारेण पष्टीप्रयोगो दुर्वारः, नटस्य श्रणोतीतिवत् । न ह्युपाध्यायनटयोः क्रियानुकूलव्यापारांशे विशेषो वक्तुं शक्यः । अनभिधानव्रह्यास्त्रमाश्रित्य प्रत्याख्यानं तु नातीव मनो- रमम् । एवं ‘जुगुप्साविराम-’ इत्यादिवार्तिकमप्यवस्यारम्भणीयम् । तथा च सूत्रवार्तिकमतमेवेह प्रबलम् । तथा ‘ध्रवं’ ‘भयहेतुः’ ‘असोढः’ इत्यादिसंज्ञिनिर्देशोऽपि सार्थकः । परलातत्तत्संज्ञाप्राप्तावपि शेषलविवक्षायां ‘न माषाणामक्षीयात्’ इत्यादाविव षष्ठ्या इष्टतया तत्रापादानसंज्ञाया वारणीयलात् । एतच शब्दकौस्तुमे स्पष्टम् ॥---हयब्लोप इति । त्यब- न्तस्य गम्यमानार्थलादप्रयोग इल्पर्थः । ल्यब्यहणमिह ल्यबर्थपरम् । तेन क्लोऽपि लोपे सिध्यति । आसने स्थिला प्रेक्षते आसनात्प्रेक्षत इति ॥—यतश्चेति । यदवधिलेनाश्रित्याध्वनः कालस्य वा निर्माणं परिच्छेदः प्रतिपाद्यते ततः पञ्चमी- लर्थः । तेन पत्रम्यन्तार्थेनार्थद्वारा युक्तान्निर्मायमाणाध्ववाचिनः प्रथमासप्तम्यौ स्तः ॥---कालादिति । इहापि तद्य- क्तादित्यपेक्ष्यते ॥---आग्नहायणीति । अत्रे हायनमस्याः सा । प्रज्ञादेराकृतिगणलात्खार्थिकोऽण् । ‘पूर्वपदात्संज्ञायामू’ इति णत्तम् ॥ ५९६ अन्यारादु-॥-अर्थग्रहणमिति । व्याख्यानादिति भावः ॥-प्रपञ्चार्थमिति । न च 'इतरस्त- १ यथा स्यादिति-अन्यथा यत्र दर्शनाभाव एव तत्रैव स्यादिति भावः । २ नियम इति-जपयोगशब्दस्य तत्रैव रूढेः । नियमो बहाचर्यादिः । ३ प्रकृतिरिति-प्रकृतिरुपादानकारणमित्यर्थः । ४ गम्यमानापीति-विशिष्य तदाचकराब्दानुपात्तत्यर्थः ।</p>
+<p>[ पूर्वार्धे-</p>
+<p>सिद्धान्तकौमुदी । 840</p>
+<p>प्रवचनीयैयोंगे पञ्चमी खात् । अप हरेः, परि हरेः इतरो वा कृष्णात् । आराद्वनात् । ऋते कृष्णात् । पूर्वो</p>
+<p>संसारः । परिरत्र वर्जने । लक्षणादौ तु-हरिं परि । आमात् । दिशिं दृष्टः शब्दो दिक्शब्दः । तेन संप्रति</p>
+<p>आमक्तेः संसारः । आसकलाइस । देशकालवृत्तिना योगेऽपि भवति, चैत्रात्पूर्वः फाल्गुनः ।</p>
+<p>६००। प्रतिः प्रतिनिधिप्रतिदानयोः । १। ४। ९२। अवयववाचियोगे तु न, ‘तस्य परमाम्रेडितम्’ ८३ इति</p>
+<p>एतयोरर्थयोः प्रतिरुक्तसंज्ञः स्यात् । निर्देशात् । पूर्वं कायस्य । अञ्चत्तरपदस्य तु दि्क्शब्दत्वेऽपि</p>
+<p>६०१। प्रतिनिधिप्रतिदाने च यसात । २। ३। १९। 'षष्ट्यतसर्थ-' ६१० इति पष्ठीं बाधितुं पृथग्प्रहणम् । प्राक्</p>
+<p>अत्र कर्मप्रवचनीयैयोंगे पञ्चमी स्यात् । प्रद्युन्नः कृष्णा- प्रत्यग्वा ग्रामात् । आच्-दक्षिणा ग्रामात् । आहि-दक्षि-</p>
+<p>त्प्रति । तिलेभ्यः प्रतियच्छति माषान् । णाहि ग्रामात्। 'अपादाने पञ्चमी' ५८८ इति सूत्रे का- तिंक्याः प्रभृतीति भाष्यप्रयोगात् प्रभृत्यर्थयोगे पञ्चमी ।</p>
+<p>६०२। अकर्तर्युणे पञ्चमी । २।३।२४। कर्त्वर्जितं भवात्प्रभृति आरभ्य वा सेव्यो हरिः । 'अपपरिबहिः-'</p>
+<p>यदणं हेतुभूतं ततः पञ्चमी स्यात् । शताहदः । अकतीरे ६६७ इति समासविधानाज्ज्ञापकाइहियोंगे वैज्वमी,</p>
+<p>किम् । शतेन बन्धितः । ग्रामाइहिः ।</p>
+<p>४६०३। विभाषा गुणेऽस्त्रियाम । २।३।२५। गुणे ५९७। अपपरी वर्जने । १। १।८८। एतौ वर्जने कर्म-</p>
+<p>हेतावस्त्रीलिङ्गे पञ्चमी वा स्पात्। जाड्यात्-जाड्येन वा प्रवचनीयौ सः।</p>
+<p>बद्धः । गुणे किम् । धनेन कुलम् । अस्तियां किम् । ५९८। आङ मर्यादावचने । १। ४।८९। आङ् मर्या-</p>
+<p>बुद्धा मुक्तः । 'विभाषा' इति योगविभागाद्गुणे स्त्रियां च दायामुक्तसंज्ञः स्यात् । वचनग्रहणादभिविधावपि ।</p>
+<p>कचित, धूमादग्निमान् । नास्ति घटोऽनुपलब्धेः । ५९९। पञ्चम्यपाङ्परिभिः ।२।३।१०। एतैः कर्म-</p>
+<p>६०४। प्रथग्विनानानाभिस्तृतीयाऽन्यतरस्याम म्यनीचयोः' इत्यमरोक्तेनांचार्थस्येदं ग्रहणमस्लिति वाच्यम् । 'अस्मात्तारो मन्द्रो वा' इतिवत् 'पञ्चमी विभक्ते' इत्यनेनेव सिद्धलात् ॥-अन्यो भिन्न इतरो वेति । न चैवं घटः पटो नेलत्रातिप्रसङ्घः, नओऽपि मेदे शक्तलादिति वाच्यम् । निपातानां द्योतकलमेव न तु वाचकलमित्यभ्युपगमात् ॥-आराद्वनादिति । इह ‘दूरान्तिकार्थैः पश्चन्यतरस्याम्’ इति प्राप्तम् ॥ ऋते कृष्णादिति । कथं तर्हि 'फलति पुरुषाराधनमृते' इति प्रयोग इति चेत्, प्रमादोऽयमिति हर- दत्तः । अन्ये त--- 'ततोऽन्यत्रापि दश्यते' इति दशिग्रहणाचैत्रं यावच्छीतमित्यादाविव ऋतेयोगे द्वितीयापि साधुरित्याहुः ॥ अस्मिन् व्याख्याने 'ऋते द्वितीया च' इति चान्द्रसूत्रमनुकूलम् ॥--दिशि दृष्ट इति । रूव्येति शेषः । तेनैन्द्यादयो नात्र गृह्यन्ते ॥ नन्वेवं ककुमादिग्रहणप्रसङ्ग इति चेत्, अत्राहुः-अन्यतरसाहचर्याब्याख्यानाद्वा दिग्भिन्नेऽर्थे यो न दृष्टः - सोऽत्र ग्रंखत इति ॥—-दिकराब्दत्वेऽपीति । ययपि-अदिक्शब्दोऽप्यञ्चत्तरपदमस्ति सध्यड्विसादिः, तथापि दिक्शब्द- साहचर्यादञ्चत्तरपदेन प्रागिलादिदिक्शव्द एव गृह्यते । तेन सध्यङ् देवदत्तेनेल्यत्र नातिप्रसङ्ग इति भावः ॥—-दक्षिणा त्रामादिति । दिक्शब्दलेनैव सिद्धे आजाहित्रहणं चिन्लप्रयोजनमिलाहुः ॥—प्रभृतियोग इति । प्रमुलयैंयोंग इलर्थः । तथा च 'कार्तिक्याः प्रमृति' इति भाष्यं विष्टण्वता कैयटेन 'तत आरभ्य' इत्यर्थ इति प्रयुक्तम् ॥---ग्रामाद्वहिरिति । 'ज्ञापकसिद्धं न सर्वत्र' । तेन 'करस्य करभो बहिः' इति सिद्धम् ॥ ५९७ अपपरीति । वर्जने किम् १ परिषिञ्चति । सर्वत इत्यर्थः । अत्रोपसर्गलात् षलम् ॥ ५९८ वचनग्रहणादिति । विना तेनेति मर्यादा, सह तेनेत्यभिविधिः, इत्यत्र य उपात्तो विशेषो विशेषणांशरूपः सोऽत्र न गृह्यते, वचनग्रहणसामर्थ्यात्, किंतु अवधिमात्रं विवक्ष्यते इत्यर्थद्वयसंग्रहः ॥ यदा मर्यादाशब्दो यसिम्बिच्यते तत् मर्यादावचनं, तद्धि 'आङ्मर्यादाभिविध्योः' इति सूत्रं, तत्र य आङ् दृष्टः स उक्तसंज्ञ इलर्थः ॥ ५९९ परि हरेरिति । हरिं वर्जयिलेलर्थः । ‘परेवर्जने वा वचनम्’ इति वार्तिकात् पक्षे द्विचनाभावः ॥--- परिरत्रेति । अत्र पत्रमीविधौ वर्जनार्थेनापेन साहचर्यादिति भावः ॥--आमुक्तेरिति । मुक्तिं मर्यादीकृत्येखर्थः ॥-- आसकलादिति । सकलमभिव्याप्येलयः ॥ ६०१ प्रतिनिधिप्रतिदाने---। अस्मादेव निर्देशाल्लिज्ञादाभ्यां योगे पश्चमी । ‘ज्ञापकसिद्धं न सर्वत्र’ इति कृष्णस्य प्रतिनिधिरित्यपि सिद्धमित्याहुः ॥ मुख्यस्याभावे सति तत्सदृश उपादीयते स प्रतिनिधिः । दत्तस्य प्रतिनिर्यातनं प्रतिदानम् ॥ ६०२ अकर्तरी---॥-हेतुभूतमिति । 'हेतौ' इत्यनुवर्तते इति भावः ॥--- पञ्चमी स्यादिति । तृतीयापवादोऽयम् ॥-- शतेनेति । शतमिह उत्तमर्णाय धार्यमाणखादणं ‘तत्प्रयोजको हेतुश्च’ इति चकारात् कर्तृसंज्ञं च ॥---वन्धित इति । ण्यन्ते प्रयोजककर्तुः शतस्य हेतुसंज्ञाप्यस्तीति पत्रम्यत्र स्यादेवातोऽत्राकर्तरी- त्युक्तमिति भावः ॥ ६०३ योगविभागादिति । एतच ‘हेतुमनुष्येभ्यः-’ इति सूत्रे पदमज्जर्या स्पष्टम् ॥--स्त्रियां चेति । ‘बाहुलकं प्रकृतेस्तनुदृष्टेः’ इति वार्तिकनिर्देशोऽपीह ज्ञापकः ॥ ६०४ पृथग्विना---। ननु तृतीयामावपक्षे ‘एनपा द्वितीया’<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">16</a></sup></p>
+<p>तत्त्वबोधिनीव्याख्यासंवलिताः । कारकप्रकरणम् ]</p>
+<p>१५१ ।२।३।३२। एभियोंगे वृतीया खाल्पञ्चमीद्वितीये च ।</p>
+<p>विधिरयम्। ग्रामस्य इूरं-दुराल्-दुरेग वा, अन्तिकम्- अन्यतरस्यांग्रहणं ससुचयार्थस् । पञ्चमीद्वितीये चानुवर्तेते ।</p>
+<p>अन्तिकात्-अन्तिकेन वा । असत्त्वचनस्पेसनुवृत्तेर्नेह- पृथग् रामेण-रामात्-रामं वा । एवं विना, नाना ।</p>
+<p>दूरः पन्थाः ॥ इति पञ्चमी ॥ ६०५। करणे च स्तोकाल्पकृच्छकतिपयस्यास-</p>
+<p>अथ षष्टी। स्ववचनस्य ।२।३।३३। एभ्योऽद्वैव्यवचनेभ्यः करणे तृती-</p>
+<p>६०७। षष्टी शेषे । २। २। ५०। कारकप्रातिपहिकार्थ- ज़ापञ्चम्यौ स्तः । स्तोकेन स्तोकाद्वा मुक्तः । इच्ये तु</p>
+<p>व्यतिरिक्तः स्वस्वामिभावादिसंबन्धः शेषः, तत्र षष्ठी खोकेन विषेण हतः ।</p>
+<p>स्यात् । राज्ञः पुरुषः । कॅर्मादीनामपि संबन्धमात्रविवक्षायां र्थ०६ l दुरान्तिकार्थेभ्यो द्वितीया च ।२।३।३५।</p>
+<p>पछ्येव । सतां गतम् । सर्विषो जानीते । मातुः स्मरति । एभ्यो द्वितीया स्याचात्पञ्चमीतृतीये । प्रातिपदिकार्थमात्रे</p>
+<p>एघो दँकस्योपस्कुरुते। भजे शंभोश्वरणयोः । फलानां तृप्तः । इति प्रकृता द्वितीयेव स्यात् । यदि तु द्वितीया विकल्पेन भवेत्, तदा पत्रम्यपि स्यात् । सा तु नित्येव, तस्माद्विभक्तित्र- यसमावेशो दुरुपपाद इत्यत आह-अन्यतरस्यांग्रहणं सम्चयार्थमिति । निपातानामनेकार्थलादिति भावः ॥--- पञ्चमीति । तत्र मण्डूकहुत्या पञ्चमी, द्वितीया तु संनिहितैव । इह पृथगर्थेरिति सूत्रयितव्ये पर्यायत्रयोपादानं पर्या- यान्तरनिवृत्त्यर्थम्, तेन हिरुग् देवदत्तस्येखन्न नेखाहुः ॥ ‘पृथङ्नानाञ्भिस्तृतीयान्यतरस्याम्’ इति सुवचम् । नानाञिति अखयग्रहणे तदन्तयोर्विनानानाशव्दयोर्थाभात् ॥--नानेति । 'हिरुङ् नाना च वर्जने' इखमरः । 'नाना नारीं निष्फला लोकयात्रा' इति प्रयोगः ॥ ६०५ करणे च--। अन्यतरस्यामिति वर्तते पत्रमीति च, तेन करणे तृतीयायां प्राप्तायां पक्षे पत्नमी विधीयते, तया मुक्ते करणलादेव तृतीया सिद्धेलाशयेनाह-तृतीयापञ्चम्यौ स्त इति ॥-स्तोकेनेति । अनायासेन मुक्त इत्यर्थः ॥ ६०६ दूरं दूराद्द्रेण चेति । इह सप्तम्यपि वक्ष्यते । किंच ‘दूरान्तिकार्थेभ्यः’ इति सूत्रस्य 'सप्तम्यधिकरणे च' इत्युत्तरसूत्रेऽप्यनुवर्तनादधिकरणेऽप्येभ्यो विभक्तिचतुष्टयं बोध्यम् ॥ तथा च प्रयुज्यते---‘दूरादाव- सथान्मूत्रं दूरात्पादावसेचनम्’ इति । आवसथस्य दूरे इलर्थः ॥ असत्त्ववचनस्येति । सत्त्ववचनलमिह सत्त्वविज्ञे- षकलम् । एवं च सामानाधिकरण्येन प्रातिपदिकार्थविशेषकं व्युदस्यते, तदेतदाह-दरः पन्था इति । एतेन 'करणे च स्तोका--' इति सूत्रे करणे किम् । कियाविशेषणे कर्मणि मा भूत्। स्तोकं पचति । 'किया न द्रव्यम्' इति प्राचां ग्रन्थोऽपि व्याख्यातः । न च कियाया विशेष्यलेन द्रव्यलावश्यंभावात् नेतत् प्रत्युदाहरणं युक्तमिति वाच्यम् । धातुवाच्यायाः क्रियायाः असत्त्वरूपलस्याकरे प्रसिद्धलात् । न च विशेष्यले तदनुपपत्तिः । कर्तृकर्मेतरकारकलिङ्गानन्वयिलमात्रेणासत्त्व- रूपलोपपत्तेः ॥ उक्तं च—‘किया न युज्यते लिङ्गकियानाधारकारकैः । असत्त्वरूपता तस्या इयमेवावधार्यताम्’ इति ॥ फलं व्यापारश्च किया, फलाधारकारकं कर्म, व्यापाराधारकारकं कर्तेति विवेकः ॥ इति पञ्चमी ॥ ६०७ षष्टी रोषे । उक्तादन्यः क्षेषः । कर्मादयश्च प्रातिपदिकार्थपर्यन्ता उक्ताः, तत्र द्वितीयादीनां विधानादतो व्याचष्टे—कारकप्रातिपदिकार्थव्य- तिरिक्त इति ॥ राज्ञः पुरुष इति । प्रखयार्थस्य प्रकृत्यर्थं प्रति प्राधान्यादप्रधानादेव षष्ठी । प्रखयार्थस्तिह पुरुष- विशेषणम् । राजनिरूपितसेवकलसंबन्धवान् पुरुष इत्यर्थविवक्षायां प्रधानात् पुरुषशब्दात्र षष्टी, उक्तन्यायविरोधात् शेषलाभावाच । राज्ञः पुरुषस्तिष्ठतीत्यादौ पुरुपशव्दो हि प्रातिपदिकार्थमात्रवृत्तिः । राज्ञः पुरुषेण कृतमित्यादौ तु कारकार्थकः । यदा तु पुरुषनिरूपितसेव्यलसंबन्धवान् राजेल्पर्थविवक्षा तदा पुरुषशब्दादपि षष्ठी भवलेव--पुरुषस्य राजेति ॥ यत्तु अप्र- धानं शेष इति कैश्चिदुक्तम् । तन्न । प्रातिपदिकार्थमात्रे शुक्तः पटः श्यामो घट इत्यादौ विशेषणे षष्ठीप्रसङ्गात् । न च प्रथमया बाधः । तस्याः प्रधाने चरितार्थलात् ॥---कर्मादीनामपीति । यथा विशेषाविवक्षायां रूपवानिति प्रयुज्यते, विशेषविवक्षायां तु नीलः पीत इत्यादि, तथेदमपि न्यायसिद्धमिति भावः ॥— सतां गतमिति । सत्पुरुषसंबन्धि गम- नमित्यर्थः । सन्तो गच्छन्तीत्यत्र लाख्यातेन कर्तृलसंबन्धस्योक्तलात् संबन्धमात्रविवक्षा कर्तुं न शक्यत इति षष्टीह न भवति, किंतु प्रातिपदिकार्थमात्रे प्रथमैवेलाहुः ॥-सर्पिषो जानीते इति । वस्तुतः करणस संवन्धमात्रविवक्षायां षष्ठी । सर्पिःसंबन्धि प्रवर्तनमित्यर्थः । ‘अकर्मकाच’ ‘अनुपसर्गाज्ज्ञः’ इत्यनेन वा जानातेस्तङ् ॥ अन्ये तु व्याचरुयुः — कर्मणः शेषलविवक्षया षष्ठी । सर्पिःसंबन्धि ज्ञानमिल्पर्थ इति ॥-एधो दकस्येति । एधाश्व उदकं चैषां समाहार र्ण्एघोदकम् । 'जातिरप्राणिनाम्' इलेकवद्भावः । यद्वा एधांसि च दकं चेति वित्रहे पूर्ववदेकवद्भावः । उदकपर्यायो दकश- ब्दोऽप्यस्ति । तथा च हलायधः---'भुवनममृतं जीवनीयं दकं च' इति ॥---उपस्कुरुते इति । गन्धनादिसूत्रेणात्मने-<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">17</a></sup><sup id="fnref:p157-2"><a class="footnote-ref" href="#fn:p157-2">18</a></sup></p>
+<p>[ पूर्वाधें-</p>
+<p>सिद्धान्तकोमुदी । 842</p>
+<p>. ६१० । बछ्यतसर्थप्रत्ययेन । २।३।३०। एतचोगे ६०८ । षष्ठी हेत्रप्रयोगे । २। ३। २६। हेतुज्ञब्द्रप्रयोगे</p>
+<p>षष्ठी स्यात् । 'दिक्शब्द-' ७९६ इति पञ्चम्या अपवादः । हेतो द्योसे पष्टी स्यात । अन्नस्य हेतोर्वसति ।</p>
+<p>ग्रामस्य दक्षिणतः, पुरः, पुरस्तात् , उपरि, उपरिष्टात् । ६०९ । सर्वनाम्नस्ततीया च ।२।३।२७। सर्वनाम्नो</p>
+<p>६११ । एनपा द्वितीया ।२।३।३ १। एनबन्तेन योगे हेतुशब्दस्य च प्रयोगे हेतौ द्योत्ये तृतीया स्यात् पष्टी च ।</p>
+<p>द्वितीया स्यात् । ‘एनपा’ इति योगविभागात्पष्ठयपि । केन हेतुना वसति । कस्य हेतोः । &amp; निमित्तप-</p>
+<p>दक्षिणेन ग्रामं-ग्रामस्य वा । एवम् उत्तरेण ॥ र्यायप्रयोगे सर्वासां प्रायदर्शनम् ॥ किं' निमित्तं</p>
+<p>११२ । दरान्तिकार्थैः षष्ठ्यन्यतरस्याम् । २१३) वसति. केन निमित्तेन. कस्से निमित्तायेत्यादि । एवं किं</p>
+<p>38। एतैयोंगे षष्ठी स्यालञ्चमी च । दूरं, निकटं ग्रामस्य- कारणं को हेतुः किं प्रयोजनमित्यादि । प्रायग्रहणादसर्वनाम्नः प्रथमादितीये न स्तः । ज्ञानेन निमित्तेन हरिः सेव्यः ।</p>
+<p>ग्रामाद्वा ॥</p>
+<p>६१३। जोऽविदर्थस्य करणे ।२।३।५१। जानातेरु ज्ञानाय निमित्तायेखादि । पदम् । 'उपातप्रतियल-' इति सुट् ॥ न चैवं 'ज्ञोऽविदर्थस्य करणे', 'अधीगर्थदयेशां कर्मणि', 'क्रुञः प्रतियले', 'रुजार्थानां भाववचनानामज्वरेः’, ‘आज्ञिषि नाथः’, ‘जासिनिप्रहणनाटकाथपिषां हिंसायाम्’, ‘व्यवहृपणोः समर्थयोः’, ‘कृलोर्भप्र- योगे कालेऽधिकरणे’ इति शेषवष्ठीविधानार्थेयमष्टसूत्री निष्फला स्पादिति वाच्यम् । सर्पिषो ज्ञानमित्यादौ तस्याः समास- नित्रतिफलकलात् । तथा हि---'ज्ञोऽविदर्थस्य-' इलादौ शेष इल्पनुवर्तते, शेषलेन विवक्षिते तु करणादौ षष्ठी सिदैव । तदयमर्थः--इह षष्ठेव न तु तल्लक् । तथा च छुकः प्रयोजकीभूतः समास एव न भवतीति । न चाष्टसूत्र्या छुङ्मात्रनित्र- तिफलकलमेवास्त, समासस्त, स्वीकिंग्रतामिति वाच्यम् । इष्टानुरोधेन समास एव न भवतीति व्याख्यानस्गोचितलात् । तथा च वार्तिकं-'प्रतिपदविधाना षष्ठी न समस्यते' इति । हरिश्चाह---'कारकैर्व्यपदिष्टे च श्रूयमाणकिये पुनः । प्रोक्त प्रतिपदं षष्ठी समासस्य निवृत्तये' इति ॥ एवं च शेषखविवक्षायां सर्पिषो ज्ञानं, मातुः ग्मरणमित्यादीन्यसमस्तान्येव साधनि । हरिस्मरणमित्यादीनि तु शेषलाविवक्षायां कृद्योगषध्या समासे वोध्यानि । तत्र च कारकपूर्वकलात् ‘गतिका- रक-' इत्यादिना अन्तरपट प्रतिरुपेण मध्योदात्तलं भवति । शेषषष्ट्या समासे तु अन्तोदात्तलं स्यात् , तचानिष्टम् । तथा च खरार्थेयमष्टसूत्रीति निष्कर्षः । किं च मातुः स्मृतमित्यादौ समासाभावोऽपि फलम् , न हि तत्र कारकषष्ठी लभ्यते, 'न'- लोका--' इति निषेधात् । आह च---'निष्ठायां कर्मविषया षष्ठी च प्रतिषिध्यते । शेषलक्षणया षष्ठ्या समासस्तत्र नेष्यते' इति । एतच मनोरमायां स्थितम् ॥ ६०८ पष्टी हेत-। अत्र 'हेतौ' इखनुवर्तते-तदाह-हेतौ द्योत्य इति ॥-अन्न- स्येति । 'हेतौ' इति तृतीयायां प्राप्तायामनेन षष्ठी ॥ हेतुप्रयोगे किम् १ अज्ञेन वसति । हेतौ योखे किम् १ अन्नज्ञब्दात् - षष्ठी सादिसेके । अन्नस हेतोस्तुभ्यं नम इसत्र युष्मच्छन्दान्मा भूदिसन्ये ॥ ६०९ सर्चनास्नस्तृतीया च। इह सर्वनाम्न इति प्रयोगापेक्षया षष्ठी, पञ्चम्यां तु हेतुशब्दात् षष्ठीतृतीये न स्यातामिलाशयेनाह--सवैनास्नो हेत्रराददस्य चेति । कस्माद्भवतीखपेक्षायाम् अर्थात् सर्वनामहेतुभ्यामिति संबध्यते ॥ अत्र व्याचख्यः---यद्यपि सर्वनाम्न इति पदस्य पत्रम्यन्तलेऽपि हेतुशब्दस्य विशेषणले सामानाधिकरण्यादप्युपपद्यत इति न क्षतिः, तथापि विशेष्यले लयं विधिन स्यादिति बोध्यमिति ॥-निमित्तपर्यायेति । पर्यायग्रहणस्य फलमाह-एवमित्यादिना । एतद्वार्तिकेन ‘षष्ठी हेतुप्रयोगे’, ‘सर्वनाम्नस्तृतीया च’ इति सूत्रद्वयं गतार्थमिति बोध्यम् ॥ ६१० षष्ठ्यतसर्थ-। ‘दुक्षिणोत्तराभ्यामृतसुच्’ इत्यस्य योऽर्थों दिग्देशकालरूपः सोऽर्थो यस्य प्रत्ययस्य सोऽतसर्थप्रत्ययः, अस्तातिप्रभृतिरयञ्च, तदन्तेन योगे इत्यर्थः । अतमुचोऽस्ताखनन्तरखेऽपि लाघवानुरोधेन अस्ताखर्थेति नोक्तमिलाहुः ॥-पञ्चम्या अपवाद इति । 'ततः पश्चात् संस्रते ध्वंस्रते च' इति भाष्यप्रयोगात् पश्चाच्छब्दयोगे तु पञ्चम्यपि साधुः । अस्मादेव भाष्यप्रयोगात् पश्चाच्छब्देनाव्य- यीभावो न भवतीति वक्ष्यते ॥ प्रत्ययप्रहणं किम् ? इह मा भूत्, प्राग् प्रामात् । प्रत्यग् प्रामात् ॥ कृतेऽपि प्रत्ययप्रहणे कुतो नेति चेत् । अत्राहुः कैयटाद्यः—प्रखयग्रहणमधिकं कियमाणं श्रूयमाणप्रखयग्रहणार्थं विज्ञास्यत इति छप्ते अस्तातौ षष्ठ्वभावः ॥ ‘अन्यारात्-’ इत्यत्राञ्चत्तरपदस्यापीदं प्रयोजनमुक्तम् । तत्रान्यतरच्छक्यमवक्तुम् , एकप्रयोजनलादिति । प्रत्ययग्रहणं चिन्खप्रयोजनमिति तु मनोरमायां स्थितम् ॥—पुर इति । ‘पूर्वाधरावराणाम्’ इलसिप्रलये पुरादेशः ॥—पुरस्तादिति । ‘दिक्शंब्देभ्यः’ इत्यादिनाऽस्तातिः, ‘अस्ताति च’ इति पूर्वस्य पुरादेशः ॥ ६११ एनपा । कथं तर्हि ‘तत्रागारं धनपतिगृहा- दुत्तरेणास्मदीयम्' इति । उत्तरेणेखेतद् 'दूराह्रक्ष्यं सुरपतिधनुश्चारुणा तोरणेन' इति तोरणसमानाधिकरणं तृतीयान्तं न लेनवन्तमित्याहुः ॥ ‘धनपतिग्रहानुत्तरेणासादीयं’ इति कैश्वित्यव्यते, तदा तु सम्यगेव ॥ दक्षिणेनेति । दक्षिणस्यामदूर इलार्थे 'एनबन्यतरस्याम्' इलादिना एनप् ॥ ६१२ दूरान्तिकार्थैः-। षष्ठ्यां प्राप्तायां पक्षे पत्रम्यर्थ वचनम् । इहान्यतरस्यां- प्रहणं समुचयार्थं, तेन विप्रकृष्टाऽपि पश्चमी समुचीयते, व्याख्यानात्, न तु संनिहिते अपि द्वितीयातृतीये, तदेतदाह--- १ किं निमित्तामिति-दं प्रथमान्तं द्वितीयान्तमपि समानमेव ।</p>
+<p>तत्त्वबोधिनीव्याख्यासंवलिता । कारकप्रकरणम् ]</p>
+<p>843 ज्ञानार्थस्य करणे रोषत्वेन विवक्षिते षष्ठी स्वात् । सार्पेषो</p>
+<p>याज्ञेत्यर्थः । ज्ञानम् ।</p>
+<p>६१८ । जासिनिप्रहणनाटकाथपिषां हिंसा-</p>
+<p>यास । २। ३। ५६। हिंसार्थानामेपां रोपे कर्माणे पष्ठी स्यात । ६१४। अधीगर्थदयेशां कर्मणि । राशपरा एगं कर्मणि होषे षष्टी स्थात् । मातुः स्मरणम् । सर्पिषो दय-</p>
+<p>चौरस्पोजासनम् । निप्रौ संहतौ विपर्यस्तौ व्यस्तौ वा ।</p>
+<p>चौरस्य निप्रहणनम्, प्रणिहननम्, निहननम्, प्रहणनं नम्, ईशनं वा।</p>
+<p>वा। नट अवस्कन्द्ने चुरादिः । चौरस्योन्नाटनम् । चौरस्य ६९९। कुञः प्रतियत्ने । राशपश कुनः कर्मणि</p>
+<p>काथनम् । वृषलस्य पेपणम् । हिंसायां किम् । धानापेष- रोषे षष्टी स्याद्वणाधाने । पुधो दकस्रोपस्करणस् ।</p>
+<p>णम् । ६१६। रुजार्थानां भाववचनानामज्वरेः । २।३। ५४। भावकर्तृकाणां ज्वरिवर्जितानां रुजार्थानां कर्मणि</p>
+<p>६१९। व्यवहृपणोः संमर्थयोः । राशपण होवे शेषे षष्ठी स्वात् । चौरस्य रोगस्य रुजा । 🛞 अज्वरिसं-</p>
+<p>कर्मणि पष्ठी खात् । धूते कयविकयव्यवहारे चानयोस्तु-</p>
+<p>ल्यार्थता । शतस्य व्यवहरणं, पणनं वा । समर्थयोः किम् । ताप्योरिति वाच्यम । रोगस चौरज्वरः, चौरसंतापो</p>
+<p>शलाकाव्यवहारः । गणनेत्यर्थः । ब्राह्मणपणनं । स्तुतिरि- वा । रोगकर्ट्वं चौरसंबन्धि ज्वरादिकमित्पर्थः ।</p>
+<p>त्यर्थः ॥ ६१७। आहािषि नाथः । राशप्पा आशीरर्थस</p>
+<p>६२०। दिवस्तदर्थस्य ।२।३।५८। द्युतार्थस्य क्रयवि- नाथतेः शेषे कर्मणि पष्ठी स्यात् । सर्पिषो नाथनम् । आशिषीति किम् । माणवकनाथनम् । तत्संबन्धिनी क्रयरूपव्यवहारार्थस्य च दिवः कर्मणि षष्टी स्यात् । शतस्य पञ्चमी चेति ॥---सर्पिषो ज्ञानमिति । वस्तुतः करणीभूतं यत्सर्पिः तत्संबन्धिनी प्रवृत्तिरित्पर्थः । ज्ञानपूर्विकायां प्रवृत्तौ जानातेर्रुक्षणा ॥ ६१४ अभ्वीगर्थ---। अधिशब्दोच्चारणं ‘इङ्कावध्युपसर्ग न व्यभिचरतः’ इति ज्ञापनार्थम् । अन्यथा ‘स्मृत्यर्थदयेशाम्’ इत्येव ब्रूयात् , ‘इगर्थें-’ इति वा ॥ इडंशे नेदं ज्ञापकमिति चेत्तर्हि तदंशे ‘णेरध्ययने वृत्तम्’ इलत्राधिशब्दोचारणं ज्ञापकमस्तु ॥ अत्र व्याचख्युः---कर्मणि किम् १ करणे शेषलविवक्षायां मा भूत् । मातुर्गुणस्मरणम् । अत्र माता कर्म, गुणास्तु करणम्, उभयत्र शेषलविवक्षायामपि मातृशब्दादेवानेन सूत्रेण षष्ठी, गुणशब्दात्तु 'षष्ठी शेषे' इत्यनेन । तेन गुणस्मरणमिति समासो भवतीति ॥ ६१६ रुजार्थानाम्-- । ‘रुजो भङ्गे’ भिदादिपाठादत एव निपातनाद्वा अङि टाप् । रजा व्याधिरथौं येषां तेषां रुजार्थानां धातूनां भाववाचकलाव्यभिचाराद् भावशब्देनात्र घनादिवाच्यः सिद्ध- रूपो भाव उच्यते । वक्तीति वचनः । बाहुलकात् कर्तरि ल्युट् । प्रकृत्यर्थस्तु न विवक्षितः । न हि भावो वक्ता संभवति, तसात् प्रखयस्य साधुलनिर्वाहायैव वचिरिति बोध्यः । तथा चायमर्थः---भावो वचनः कर्ता येषां तेषां भाववचनाना- मिति, तदेतब्याचष्टे---भावकर्त्तकाणामिति । 'रुजार्थानां भावकर्तृकाणाम्' इत्येव स्त्रयितुं युक्तम् ॥---चौरस्येति । चुरा शीलमस्य चौरः । अत्र कर्मणि शेषलविवक्षायामनेन षष्ठी ॥-रोगस्येति । 'पदरूज-' इति घआ रोगो भावो- sभिधीयते, स च रुजायां कर्ता 'कर्तृकर्मणोः-' इति रोगशब्दात् षष्ठी । भावकर्तृकाणां किम् ? श्रेष्मणश्चौररुजा । 'मायुः पित्तं कफः श्रेष्मा' इत्यमरः ॥—चौरज्वर इति । इह चौरशब्दाद् 'रुजार्थानां' इति षष्ठ्या अप्रवृत्तौ 'षष्ठी शेषे' इत्यनेन षष्ठीति समासो भवत्येवेति भावः ॥ ६१७ सर्पिषो नाथनमिति । सर्पिर्मे भूयादित्याशासनमित्यर्थः ॥---माणव- कनाथनमिति । यद्यपि कर्मलविवक्षायां 'कर्तृकर्मणोः-' इति यदा षष्ठी, तदा आशिष्यपि समासोऽस्लेव, तथापि तत्र ‘गतिकारकोपपदात्कृत्’ इति कृदुत्तरपदप्रकृतिस्वरः, समासान्तोदात्तलं तु याज्ञादावेव, न लाशिषीति निष्कर्ष इति कौस्तुमे स्थितम् ॥ ६१८ जासि-1 'जसु ताडने', 'जसु हिंसायाम्' इति च चुरादिस्तस्येदं ग्रहणं न तु दैवादिकस्य ‘जमु मोक्षणे’ इलस्य, जासीति निर्देशात् ‘हिंसायाम्’ इति वचनाच ॥—निप्रहणनमिति । ‘हन्तेरत्पूर्वस्य’ इति णलम् ॥---प्रणीति । 'नेर्गद-' इति णलम् ॥---चुरादिरिति । 'नट उत्तौ' इति तु न ग्रह्यते, दीर्घानिर्देशादिति निपातनात्परलात् ‘चिण्णमुलोः’ इति दीर्घे चरितार्थमिति घटादौ वक्ष्यति ॥ यत्तु हरदत्तेनोक्तम्—घटादिपाठो ‘घटादयः षितः’ इत्यातिदेशिकले अङ् यथा स्यादित्येतदर्थं इति तन्मन्दम् । ‘घटादयः षितः’ इति हि मध्ये स्त्रितम् । तेन पूर्वेषां खरखन्तानामेव षित्त्वं, न तु ज्वरादीनां परेषामिति । अत एव 'खरखन्तास्त्रयोदशानुदात्तेतः षितश्व’ इति घटादौ वक्ष्यति ॥ ६१९ पणनमिति । ‘स्तुतावेव’ इति वक्ष्यमाणलादायस्याभावः ॥-- ब्राह्मणपणन- मिति । ‘आयादय आर्धधातुके वा’ इत्यायस्य विकल्पः ॥ ६२० दिवस्तद—। तच्छब्देन व्यवहृपणौ पराम्टरयेते, तौ च द्यूते कयविकयव्यवहारे च तुल्याथौं पूर्वसूत्रे गृहीतावित्याशयेनाह--द्यूते इति । पूर्वसूत्र एव दिवेः पाठे तदर्थरेयेति न कर्तव्यमिति यद्यपि लाघवं, तथापि योगविभाग उत्तरार्थः ॥--कर्मणीति । इह शेष इति न<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">19</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">20</a></sup></p>
+<p>[ पूर्वार्धे-</p>
+<p>सिद्धान्तकौमुदी । १५४</p>
+<p>६४। कृत्वोर्थानां प्रयोगे कालवाचिन्यधिकरणे रोषे पष्ठी दीव्यति । तदर्थस्य किम् । ब्राह्मणं दीव्यति । स्तौतीत्यर्थः । ।</p>
+<p>स्यात् । पञ्चकृत्वोऽह्रो भोजनम् । द्विरह्रो भोजनम् । रोषे ६२१ । विभाषोपसर्गे । २। ३। ५९। पूर्वयोगापवादः ।</p>
+<p>किस । द्रिरहन्यध्ययनम् । शतस्य शतं वा प्रतिदीव्यति ।</p>
+<p>६२४। कर्तकर्मणोः इति ।२।३।६५। क्रयोगे कर्तरे ६२२। प्रेष्यव्रवोर्हविषो देवतासंप्रदाने ।२।३।६१।</p>
+<p>कमीणि च पष्टी स्यात् । ऋष्णस्य कृतिः । जगतः कर्ता देवतासंप्रदानेऽथें वर्तमानयोः अप्यज्ञवोः कर्मणो हवि-</p>
+<p>कृष्णः । 🖶 गणकर्मणि वेष्यते । नेताऽश्वस्य सुप्रस्य विंशेषस्य वाचकाच्छब्हात्षष्ठी स्यात् । अग्नये छागस्य</p>
+<p>स्रवं वा । कृति किम् । तैन्द्रिते मा भूत् । कृतपूर्वी हविवो वपाया मेदसः प्रेप्य अनुवृहि वा । ६२३ । कृत्वोऽर्थप्रयोगे कालेऽघिकरणे ।२।३।</p>
+<p>कटम् । संबध्यते, उत्तरसत्रे विकल्पारम्भसामर्थ्यात् । अन्यथा षष्ठ्यां विकल्पितायां तया मुक्ते शेषे विभक्तयन्तरस्याप्राध्या दृथैव विकल्पारम्भः खादिति भावः । अन्ये त्वाहः--लाघवात् पूर्वसूत्रे एव दिवोग्रहणे कर्तव्ये पृथग्योगकरणसामर्थ्यादत्र शेष इति न संबध्यते । न चोत्तरार्थलात्पृथग्योगस्य नोक्तार्थज्ञापकलमिति वाच्यम् । संकोचे मानाभावेन फलद्रयस्यापि सुवच- लादिति-शेष इत्यत्यासंबन्धादिह त्रिस्त्र्यां तिङन्तमुदाहरति—रातस्य दीव्यतीति ॥ ६२२ प्रेष्यव्रवोः—। इष्यतेदैंवा- दिकस्य लोटो मध्यमपुरुषेकवचनं प्रेज्येति । तत्साहचर्याद् ब्र्विरपि तथाभूत एव गृह्यते । अत एवेह शेषग्रहणं न संब- ध्यते । तिडन्तेन सह समासस्याप्रसक्तलात् ॥ प्रेष्यबुवोः किम् १ अम्नये छागस्य हविर्वपां मेदो जुहुधि ॥ हविषः किम् १ अन्नये गोमयानि प्रेष्य । देवतासंप्रदाने किम् ? माणवकाय पुरोडाशान् प्रेष्य ॥ हविषः प्रस्थितलेन विशेषणे प्रतिषेधो वक्तव्यः ॥ इन्द्राग्निभ्यां छागस्य हविर्वपां मेदः प्रस्थितं प्रेष्य ॥ ६२३ छत्वोर्थ---। कृलसुचोऽर्थ इवार्थो येषां प्रखयानां ते कूलोर्थाः ॥-- रोषे इति । इह 'दिवस्तदर्थस्य' तयादिवन्नप्रके विच्छित्रमपि रोषग्रहणमनुवर्तते, व्याख्यानात् ॥-- पञ्च हता । 'संख्यायाः किया-' इलादिना कुलसुच् ॥-दिरिति । 'हित्रिचतुर्भ्यः सुच्' ॥ ६२४ कर्त्तकर्मणोः कति । शेष इति निवृत्तं, 'कर्तरि च कृति' इति सूत्रे कृते चकारेण 'अधीगर्थ-' इति सूत्रात् 'चतुर्थ्यर्थे बहुलं छन्दसि' इतिसूत्रपर्यन्तमनुवर्तमानस्य कर्मणीत्यस्यानुकर्षणसंभवेऽपि पुनरत्र कर्मग्रहणादित्याहुः । तन्मन्दम् । संनिहिताधिकरणस्या- नुकर्षणप्रसङ्गेन तनिवृत्तये कर्मग्रहणसंभवात् । तस्मात् व्याख्यानमेवात्र शरणमित्यपरे ॥ कर्तृकर्मणोः किम् १ शस्त्रेण भेत्ता ॥🗝 कृतिरिति । करणं कृतिः 'स्रियां किन्' कृष्णोऽत्र कर्ता ॥ कर्मण्युदाहरति--जगत इति । कृष्णस्य तृचाऽभिहितलात् ततः षष्टी न भवति ॥-- कृति किमिति । नन्विह कर्तृकर्मभ्यां किया आक्षिप्यते तद्वाची तु धातुरेव । धातोश्व द्वये प्रखयाः-कृतस्तिङश्च । तत्र तिङ्प्रयोगे कटं करोतीखादौ 'न लोका-' इति प्रतिषेधेन भाव्यम् । ततश्च परिशेषात्- क्रुयोगे एव षष्टी भविष्यति, तस्मातिक कृद्रहणेनेति प्रश्नः ॥---कृतपूर्वी कटमिति । अत्र करोतिकियापेक्षमनभिहितं कर्मलं कटस्यास्सेवेति षष्ठी स्यात्, तदिताधिक्ये तु सा मा भूदिखेतदर्थ कुद्रहणमिति भावः ॥ ननु कृतः कटः पूर्वमनेने- खसिन विग्रहे कस्य कर्मणि विधानात्तेनैवाभिहिनं कर्मेति नैव द्वितीया प्राप्नोति, नापि तदपवादभूता षष्ठी, इहाप्यनभिहि- ताधिकारात् । किंच कृतशब्दस्य वटसापेक्षनण समासो दुर्लंभ एव, एवं तद्धितोऽपीति चेत्, अत्राहुः-पूर्वं कृतमनेनेति विष्रहे अविवक्षितकर्मतया भावे कप्रत्यये कृते कृतशब्दस्य कटसापेक्षलाभावात्समासतद्वितौ भवत एव । तथा च ‘कृत- पूर्वी' इल्ययं 'पूर्व क्रुतवान्' इलनेन समानार्थः संपद्यते, गुणभूतयाऽपि कियया कारकाणां संबन्धस्य कटं क्रुतवानिल्यादौ दर्श- नादत्रापि करोतिकियापेक्षं कर्मलं कटस्याभ्युपगम्यते । तच कर्मलं न केनाप्यभिहितम्, भावे क्तस्य, कर्तरि इनिप्रल- यस्य च विधानात् । अतोऽसति कृद्रहणे षष्ठी स्यादेवेति । एवं च ओदनस्य पाचकतम इत्यत्र षष्ठ्या असाधुले इष्टापत्ति- रेव शरणम् । इतपूर्वांत्यत्र समासतदितौ भवत एवेत्युक्तम् । तत्र समासः ‘सुप्सुपा’ इति बोध्यः । तद्वितस्तु ‘पूर्वादिनिः’ ‘सपूर्वाच’ इति कर्तरि इनिः । तद्विधौ 'श्राखमनेन' इति सूत्रादनेनेल्यनुष्टत्तेः । स्यादेतत् --- भिदेर्ण्यन्तात् 'पर्यायार्हणोत्प- तिषु' इति ण्वुचि भेदिका देवदत्तस्य यज्ञदत्तस्य काष्टानामित्युभाभ्यामप्यनेन कृद्योगषष्ठी जायते । तत्र मुख्यामुख्यसंनिधौ मुख्यस्यैव कार्यसंप्रलयात् प्रयोजककर्तृवाचकादेव स्यात् । अन्यथा पाचयत्योदनं देवदत्तेन यज्ञदत्त इत्यत्र प्रयोज्यप्रयो- जकयोरुभयोरपि लकारवाच्यले उभाभ्यामपि कर्तृवाचकाभ्यां प्रथमा स्यात् । मैवम् । प्रयोज्यप्रयोजकवाचकाभ्यां भेदेन षष्ठी जायते, न लेकैवेति नेह मुख्यामुख्यन्यायप्रवृत्तिः । तत्र तु लकारस्यैकलात् कर्तुस्तद्वाच्यलकल्पनायामुक्तन्यायः प्रवन र्तत इति वैषम्यात् । एवं च ओदनः पाच्यते देवदत्तेन यज्ञदत्तेनेत्यादावुभाभ्यामपि तृतीया स्यादेवेति बोध्यम् ॥ अत्र<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">21</a></sup></p>
+<p>तत्त्ववोधिनीव्याख्यासंवलिता । कारकप्रकरणम् ।</p>
+<p>844 ६२५ । उभयप्राप्तौ कर्मणि । राश्वह्वा उभयोः</p>
+<p>योगे पष्ठी खात्। इदमेषामासितं क्षत्रितं गतं अक्तं वा। प्राप्तिर्यस्मिन्कृति तत्र कर्मण्येव पही स्यात् । आश्चर्यां</p>
+<p>६२८। न लोकाव्ययमिष्टाखलर्भतृतासू । ११३। गवां दोहोऽगोपेन । 🛞 स्त्रीयत्यययेरेकाकारयोर्नायं</p>
+<p>६९। एषां प्रयोगे षष्ठी न स्यात् । लादेशाः-कुर्वन् नियमः । मेदिका बिभित्सा वा रुद्रस्य जगतः ।</p>
+<p>कुर्वाणो वा सृष्टिं हरिः । उः-हरिं दि्दक्षुः, अलंकरि- 🛞 हेरेवे विभाषा । स्रीप्रत्यय इत्येके । विचित्रा जगतः</p>
+<p>ण्यर्ग । उक-देखान घातुको हरिः । अ कमेरनि- तिर्हरेः-हरिणा वा । केचिदविशेषेण विभाषामिच्छन्ति ।</p>
+<p>षेधः । लक्ष्म्याः कासुको हरिः । अव्ययम्-जगत् र्शब्दानामनुशासनमाचार्येण-आचार्यस्य वा ।</p>
+<p>सुडा । सुखं कर्तुम् । निष्ठा-विष्णुना हता दैलाः । ६२६ । कस्य च वर्तमाने । राश्व ७० वर्तमानार्थस्य</p>
+<p>देखान् हतवान् विष्णुः । खलर्थाः-ईपकरः प्रपन्नो क्तस्य योगे षष्ठी स्यात् । 'न लोक-' ६२८ इति निषेधस्या-</p>
+<p>हरिणा । तन्निति प्रत्याहारः शतृशानचाविति तृशब्दादा- पवादः । राज्ञां मतो बुद्धः पूजितो वा ।</p>
+<p>रभ्य आ तृनो नकारात् । शाननू-सोमं पवमानः । ६२७ । अधिकरणवाचिनश्च ।२।३।६८। कस्य</p>
+<p>चानश-आत्मानं मण्डयमानः । शतू-वेद्मधीयन् । व्याचक्षते--- ‘तदर्हम्’ इति निर्देशात् ‘कर्तृकर्मणोः छति’ इलेतदनिलम् । तथा च ‘धायैरामोदमुत्तमम्’ इति भट्टिप्रयोगः संगच्छत इति ॥ ६२५ उभयप्राप्तौ--- । कृतीलनुवर्तते, तेनान्यपदार्थलाभाद्रहत्रीहिरिलाह------------------------------------ उभयशब्देन कर्तृकर्मणी परामृश्येते । तेनैकस्मिन् कृति कर्तृकर्मणोः प्राप्तिलाभादाश्चर्यमिदमोदनस्य पाको ब्राह्मणानां च प्रादुर्भाव इत्यत्र नायं नियमः प्रवर्तते । तत्पुरुषे तु त्यादेवात्रातिप्रसङ्घ इति भावः ॥ पूर्वसूत्रेणैव सिद्धे नियमार्थमिदमिति ध्वनयति—कर्मण्येवेति । एवं च कर्तरिषष्ठीप्रतिषेधोऽस्य सूत्रस्य फलं, न तु कर्मणि षष्ठीविधानमिति स्थितम् ॥— स्त्रीप्रत्यययोरिति । 'स्त्रियां किन्' इलधिकारे विहितयोरिलर्थः ॥--नायं नियम इति । अकाकारयोः प्रयोगे कर्मण्येव षष्ठी, न तु कर्तरीति यो नियम उक्तः स न प्रवर्तते, किंतु कर्त्तर्यपि षष्ठी प्रवर्तत इति फलितोऽर्थः ॥ कथं तर्हि ‘सुट् तिथोः’ इति स्प्रे ‘सुटा सीयुटो बाधा न’ इति वृत्तिः ? अत्राहुः--कर्तुः करणलविवक्षया तृतीया बोध्येति ॥--मेदि- केति । मेदनं मेदिका । ‘पर्यायाईणोत्पत्तिषु’ इति ण्तुच् । ‘घाल्धर्थनिदेंशे ण्तुऌ वक्तव्यः’ इल्पनेन ण्तुलिसेके । ‘युवोर- नाकों' स्नियां टापि 'प्रसयस्थात्-' इति इलम् ॥--विभित्सेति । मेत्तुमिच्छा । भिदेः सनि 'हलन्ताच' इति किला- द्रुणाभावः । 'अ प्रखयात्' इलकारप्रखये टाप् ॥------------------------------------ षष्ठीनिषेधफलकस्य ‘उभयप्राप्तौ’ इति सूत्रस्य तत्रैव कर्तरि षष्ठीसंपादनफलकस्य ‘स्रीप्रत्यययोरकाकारयोः’ इति वचनस्य च प्राक् स्थितलात् कर्तर्येव विभाषा अनेन शेषवचनेन क्रियते, न तु कर्मणीत्याशयेनोदाहरति-जगतः छतिईरेई- रिणा वेति ॥-अविरोषेणेति । अकाकारभिन्ने कृन्मात्रे इलर्थः ॥-अन्ञासनमिति । अनुशिष्यंते-असाधुश- ब्देभ्यः प्रविभज्य बोध्यंते येनेति करणे ल्युट् ॥ ६२६ राज्ञां मत इत्यादि । 'मतिवुद्धिपूजार्थेभ्यश्च' इति वर्तमाने क्तः । ‘पूजितो यः सुरासुरैः’ इलादौ तु भूते को, न तु वर्तमाने । तेन तृतीया तत्रोपपचते । न च ‘मतिबुद्धि-’ इति सूत्रेण भूते कस्य बाधः शङ्काः । 'तेन' इत्यधिकारे 'उपज्ञाते' इति लिङ्गेनाबाधज्ञापनात् ॥ ६२७ अधिकरण-। अयमपि निषेधापवादः ॥ --आसितमिति । आसते अस्मित्रिलासितं, 'कोऽधिकरणे च-' इलधिकरणे कः ॥-इदमेषामिति । कर्तीर षष्ठीयम् । सकमंकेभ्यस्लधिकरणे के कृते कर्तृकर्मणोर्द्वयोरपि षष्ठी, अनभिहितलाविशेषात् । इदमेषां भुक्तमोदनस्य । 'उभ- यप्राप्तौ कर्मणि’ इल्पयं नियमस्तु नेह प्रवर्तते, ‘कर्तृकर्मणोः कृति’ इलनन्तरस्या एव षष्ठ्यास्तन्नियमाभ्युपगमात् । एतच कौस्तुमे स्पष्टम् ॥ ६२८ न लोका---। जिवृक्षितरूपविनाशप्रसङ्गात् तृनामिखत्र णलं न कृतम् । उश्व उकश्व अकौ, लश्व जकौ चेति विग्रहः ॥ ल इति लडादीनां सामान्यग्रहणं, तेषां च साक्षात्प्रयोगो न संभवतीति तदादेशा गृह्यन्त इत्याह--- लादेशा इति । उदाहियन्त इति शेषः ॥ कटं कारयांचकारेत्यत्र कृत्संज्ञकतिङन्तामन्तेन योगेऽपि कटस्य ‘कर्तृकर्मणोः कृति' इति षष्ठी न भवति, 'आमः' इति छुकोऽपि लादेशलादिलाहुः ॥ नन्वेवमपि 'बभ्रिर्वज्रं पपिः सोमं ददिर्गाः' इलत्र 'न लोका-’ इति निषेधाप्रवृत्तेः षष्ठी दुर्वारैव, न हि किकिनौ लकारौं, नापि तदादेशौ । नैष दोषः । ‘किकिनौ लिट् च’ इस्पनेन लिट्कार्यातिदेशः क्रियते, न तु लिट्संज्ञा । तथा च विशेषातिदेशे च सामान्यमप्यतिदिश्यत इति नानुपपत्तिः ॥—दिद्दभु- सिति । 'सनाशंसभिक्ष उः' ॥ उकारेण कृतो विशेषणात्तदन्तमपि लभ्यत इलाशयेनाह-अलंकरिष्णुरिति । 'अलंकुञ् निराक्तञ्-' इत्यादिना इष्णुच् ॥ घातक इति । 'लषपत-' इत्यादिना उकञ् ॥--ईषत्कर इति । 'ईषदुस्युपु-' इत्या- दिना खल् । अर्थग्रहणादीषत्पानः सोमो भवतेल्प्युदाहार्थम् ॥ अव्याप्तिं परिहर्तुमाह--प्रत्याहार इति ॥--पवमान इति । 'पूङ्यजोः शानन्' ॥—मण्डयमान इति । 'मडि भूषायाम्' इदित्त्वान्नुम् 'ताच्छील्यवयोवचन-' इति चानश्---॥ अधीयनिति । 'इङ्धायों:' इति शता । शाननादिषु 'लटः' इखननुवृत्त्या लादेश इखसिद्धेः प्रखाद्वारप्रहणमाश्रीयत इति<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">22</a></sup></p>
+<p>सिद्धान्तकौमुदी ।</p>
+<p>[ पूर्वार्वे- १५६</p>
+<p>६३१। तुब्यार्थेरतलोपमाभ्यां तृतीयाऽन्यतर- तृन्-कर्ता लोकान् । अ द्विषः द्यातर्वा । सुरस-सुरं</p>
+<p>स्याम । २।३।७२। तुल्यार्थेयोंगे तृतीया वा स्यालक्षे षष्ठी । वा द्विपन् । सवोंऽयं कारकपछ्याः प्रतिषेधः । शेषे पष्टी</p>
+<p>तुल्यः सहकाः समो वा कृष्णस्य-कृष्णेन वा । अतुलोप- तु स्थादेव । ब्राह्मणस्य कुर्वन् । नरकस्य जिष्णुः ।</p>
+<p>माभ्यां किम् । तुला उपमा वा कृष्णस्य नास्ति ॥ ६२९ । अकेनोर्भविष्यदाधमण्ययोः । २।३।७०।</p>
+<p>६३२। चत्र्थां चाशिष्यायुष्यमद्रभद्रकुशल्खु- भविष्यत्यकस्य भविष्यदाधमर्ण्यार्थेनश्च योगे षष्टी न</p>
+<p>खार्थहितैः । २। ३। ७३। एतदर्थेयोंगे चतुर्थां वा स्यालहेत स्यात् । सतः पालकोऽवतरति । वर्जं गामी । शतं दायी ।</p>
+<p>पष्ठी आहिषि । आयुष्यं चिरंजीवितं कृष्णाय-कृष्णसं ६३०। कृत्यानां कर्तरि वा । २। ३।७ ३। पष्टी वा</p>
+<p>वा भूयात् । एवं मद्रं भद्रं कुशलं निरामयं सुखं शं अर्थः स्यात् । मया-ममं वा सेव्यो हरिः । कर्तरीति किम् ।</p>
+<p>प्रयोजनं हितं पथ्यं वा भूयात् । आशिषि किम् । देवद- गेयो माणवकः साम्नाम् । 'भव्यगेय-' २८९५ इति कर्तरि</p>
+<p>त्तत्यायुष्यमस्ति । व्याख्यानात्सर्वत्रार्थयहणम् । महभ- यहिधानादनभिहितं कर्म । अत्र योगो विभज्यते----</p>
+<p>द्रयोः पर्यायत्वादन्यतरो न पठनीयः ॥ इति षष्ठी ॥ कृत्यानाम । उभयप्राप्ताविति नेति चानुवर्तते । तेन</p>
+<p>अथ सप्तमी। नेतव्या वर्ज गावः झण्णेन । ततः---कर्तरि या ।</p>
+<p>६३३। आधारोऽधिकरणम् ।१।४।४५। कर्तृकर्म-</p>
+<p>द्वारा तन्निष्ठक्रियाया आधारः कारकमधिकरणसंज्ञः स्यात् । उक्तोऽर्थः । भावः ॥—तन्निति । तच्छीलादिपु 'तृन्' इति विहितस्तृन्प्रखयः ॥ तृन्निति प्रखाहारग्रहणानिखं निषेधे प्राप्ते विकल्पमाह— हिप इति । 'द्रिष अप्रीतौ' इलस्मात् 'द्रिषोऽमित्रे' इति विहितो यः शतृप्रलयस्तत्प्रयोगे वा षष्ठीनिषेध इलर्यः ॥--- सवाँ ऽयमिति । 'अनन्तरस्य-' इति न्यायादिति शेषः ॥-- रोषे षष्ठी दिवति । शाब्दबोधे वैलक्षण्यमस्तीति भावः । एवं चाश्वर्यो गवां दोहोऽगोपेनेखत्र शेषलविवक्षायां कर्त्तर्यपि षष्टी भवलेवेति बोध्यम् ॥ ६२९ अकेनोः---। आधमण्पें अकसा- संभवादाह-भविष्यत्यकस्येति ॥ इनस्तु उभयोः संभवादाह-भविष्यदाधमर्ण्यार्थेनश्च योग इति । यथासंख्यं तु न भवति । भाष्ये अकस्य-भविष्यति, इनः-आधमर्ण्ये च-इति योगं विभज्य व्याख्यानात् । इह भविष्यदिति स्वर्यते, तेन 'भविष्यति गम्यादयः' इत्यधिकारे विहितः 'तुमुन्ण्वुलाँ-' इति ण्वुलेव गृह्यत इत्याशयेनोदाहरति---सतः पालक इति । सत इति शत्रन्तम् ॥ यस्तु कालसामान्ये 'ण्वुलृतृचौ-' इति ण्वुलुक्तः, तत्र न निषेधः----ओदनस्य पाचकः, पुत्रपौ- त्राणां दर्शक इतीति भावः ॥—वजंगामीति । 'आवश्यकाधमर्ण्ययोर्णिनिः' इत्यावश्यके णिनिः ॥ यद्यप्ययं काळसा- मान्ये विहितस्तथापि ‘भविष्यति गम्यादयः’ इत्युक्तेर्भविष्यदर्थकः । गम्यादयः केचिदुणादयः केचिदष्टाध्यायीगता इति हरदत्तः ॥ नतु ‘गल्धर्थकर्मणि चतुर्थां च’ इत्येव सिद्धे द्वितीयाग्रहणमपवादविषयेऽपि द्वितीयाप्रवृत्त्यर्थमिति वर्जगामीति सिध्यखेवेति चेत्, अत्राहः--- इहैव स्त्रे प्रामंगामीति भाष्योदाहरणात्तत्स्त्रं नाङ्गीकियते । तेन प्रामस्य गन्तेति षष्ठ्येव साध्वी, न तु आमं गन्तेति द्वितीयेति ॥--- इतं दायीति । 'आवश्यका-' इत्याधमण्यें णिनिः । भविष्यदाधमण्यीर्थेनश्व योग इत्युक्तलान्नेह निषेधः-अवश्यं करोत्यवश्यंकारी कटस्य । गम्यादिलाभावाद्वर्तमानेऽप्ययम् ॥ ६३० कृत्यानाम्---। ‘कर्तृकर्मणोः-’ इति निसे प्राप्ते विभाषेयम् ॥—सेव्य इति । ‘षेव्र सेवायां’, ‘ऋहलोः-’ इति कर्मणि ण्यत् ॥—योगो विभज्यत इति । भाष्यकारौरिति शेषः । ‘उभयप्राप्तौ’ इत्यनेन कर्तरि निषेधे सिद्धे कर्मणि निषेधार्थमिदम् । ‘गुणक- र्मणि वेष्यते’ इति तुमयप्रतिरहितस्यले-नेताऽश्वस्येखादौ चरितार्थमिति दिक् ॥ ६३१ तुल्यार्थैः---। शेषषछ्यां प्राप्तायां विकल्पेन तृतीया अनेन विधीयते, तया मुक्ते षष्ठ्येव भवेत्तदाह—पक्षे षष्ठीति । बहुवचननिर्देशादेव पर्याययहणे सिद्धे ‘तुल्याथेंः’ इल्पर्थप्रहणं पदान्तरनैरपेक्ष्येण ये तुल्यार्थास्तेषां प्रहणार्थ, तेन गौरिव गवय इलादौ नेलाहुः ॥ कथं तर्हि---‘तुलां यदारोहति दन्तवाससा’ इति कालिदासः, ‘स्फुटोपमं भूतिसितेन शंभुना’ इति माघश्च । उच्यते---‘सह युक्तेऽप्रधाने’ इति तृतीया । न चात्र सहशब्दयोगो नेति शङ्काम् , विनापि तद्योगं तृतीयेखभ्युपगमात् । वेति वर्तमानेऽन्यतरस्यांग्रहण- मुत्तरस्त्रे चकारेण सस्यानुकर्षणार्थम् । अन्यथा हि तृतीयैवानुकृष्येत, संनिहितलात् ॥---तुल्य इति । तुलया संमित- स्तुल्यः । ‘नौबयोधर्म-’ इलादिना यत् ॥—तुला उपमा वेति । तोलनं तुला । अस्मिन्नेव सूत्रे णिळुगडोर्निपातनात्साधु- रिति माधवः । उपमितिरुपमा । 'आतश्चोपसमें' इलङ् ॥ ६३२ हितमिति । 'हितयोगे च' इलनाबिषि चरितार्थमिलाबि- ष्ययं विकल्प इति भावः ॥--व्याख्यानादिति । स्त्रेऽर्थशब्दोऽपि प्रथङ् निमित्तं, तथा च द्वन्द्व एवायं, न लर्थशब्देन~ बहुत्रीहिरिति भावः । इति षष्ठी ॥ ॥ ६३३ आधारः—। आध्रियंतेऽस्मिन्नित्याधारः । 'अध्यायन्याय-' इति सूत्रे 'अव- हाराधार-' इत्युपसंख्यानादधिकरणे घञ् । स चाधारः कस्येत्याकाङ्कायां कारकाधिकारात्कियाया इति लभ्यते । इयं च संज्ञा साक्षात् कियाधारयोर्ने संभवति पराभ्यां कर्तृकर्मसंज्ञाभ्यां बाधितलात्, अतो व्याचष्टे-कर्तृकर्मद्वारेति । एवं च नेति ज्ञाप्यत इति ब्लीकुर्वन्ति; कारकारकरणम् ]</p>
+<p>तत्त्वबोधिनीव्याख्यासंधलिता ।</p>
+<p>१५७ ६३४। सप्तम्यधिकरणे च ।२।३।३६। अधिकरणे</p>
+<p>हेतुतृतीयाऽत्र आप्ता तन्निवारणार्थमिदम् । सोमा- सप्तमी स्वात्, चकाराद्दरान्तिकार्थेभ्यः । औपैश्ठेषिको</p>
+<p>ऽण्डकोशः । पुष्पलको गन्धसूगः । योगविशेषे किम् । वैषयिकोऽभिव्यापकश्चेत्याधारस्त्रिधा । कटे आस्ते, स्थात्यां</p>
+<p>वेतनेन धान्यं छनाति । पचति । मोक्षे इच्छाऽस्ति । सर्वसिन्नात्माऽस्ति । वनस्य दूरे अन्तिके वा । 'दूरान्तिकार्थेभ्यः-' ६०६ इति विभक्ति-</p>
+<p>६३५। यस्य च भावेन भावलक्षणम् । राश्रा १०१ नुयेण सह चतस्रोऽत्र विभक्तयः फलिताः । &amp; क्तस्येन्वि-</p>
+<p>यस्य क्रियया क्रियान्तरं लक्ष्यते ततः सप्तमी स्वात् । णेयस्य कर्मण्युपसंख्यानम् । अधीती व्याकरणे ।</p>
+<p>गोपु दुह्यमानासु गतः । 🛞 अर्हाणां कर्तृत्वेऽनर्हाणाम- अधीतमनेनेति विग्रहे ‘इष्टादिभ्यश्च’ १८८९ इति कर्त-</p>
+<p>कर्तृत्वे तद्वैपरीत्ये च । सृत्सु तरत्सु असन्त आसते । रीनिः। अ साध्वसाध्रप्रयोगे च । साधुः कृष्णो</p>
+<p>असन्सु तिष्ठत्सु सन्तत्तरन्ति । सत्सु तिष्ठत्सु असन्तत्त- मातरि । असाधुर्मातुले । 🛞 निमित्तौत्कर्मयोगे।</p>
+<p>रन्ति । असत्स तरत्स सन्तत्तिष्ठन्ति । निमित्तमिह फल्टम् । योगः---संयोगसमवायात्मकः ।</p>
+<p>६३६। पष्टी चानादरे ।२।३।३८। अनादराधिक्ये चर्मणि द्वीपिनं हन्ति दन्तयोईन्ति कुञ्जरम् । केशेषु चमरीं हन्ति सीम्नि पुष्कलको हतः ॥ १ ॥</p>
+<p>भावलक्षणे पष्ठीससम्यौ स्तः । रुदति रुद्तो वा प्रावा- भूतले घट इत्यादौ अस्तीति कियाध्याहारो बोध्यः ॥ ६३४ त्रिधेति । एतच ‘संहितायाम्’ इति सूत्रे भाष्ये स्पष्टम् । नवामास्त इसाद्यर्थ सामीपिकमधिकरणं चतुर्थमपि केचिदिच्छन्ति ॥—-कटे आस्त इति । कर्तृद्वारा कियाधारस्गोदाहरणमिद्मु कर्मद्वारा कियाधारस्य तु—स्थाल्यां पचतीति ॥ वैषयिकाधारमुदाहरति—मोक्षे इच्छास्तीति ॥ अभिव्यापकस्य तु— सर्वसिमित्रिति । तिलेषु तैलमित्याद्यप्यभिव्यापकस्योदाहरणमाहुः ॥—चतस्त इति । प्रातिपदिकार्थमात्र इत्यर्थः । ‘दूरा- न्तिकार्थेभ्यः-' इत्यत्येहानुवर्तनादधिकरणेऽप्येता बोध्याः ॥ &amp; क्तस्येन्विषयस्यति । इन्=इनन्तः शब्दो विषयः=वर्तनभ्- मिर्यस्य क्तान्तस्पेलर्थः ॥ अन्ये त्वाहुः-इनो विषय इति षष्ठीसमासः । विषयशब्देनेह प्रकृतिरुच्यते । क्तान्तस्पेनः प्रकृतलादिति ॥----अधीती व्याकरणे इति । भावे क्तप्रत्यये तत ‘इष्टादिभ्यश्व’ इति कर्तरीनौ कृते पश्चाद्रणभूतकि- यया संबध्यमानं व्याकरणमनभिहितं कर्मेति कृतपूर्वांकटमितिवद्वितीया प्राप्ता । मासमधीती व्याकरणे-इत्यादौ लकर्मकै- र्धातुभिर्योगनिमित्तस्य कालकर्मणो बहिरङ्गलादिहायहणमिति सप्तम्यभावः । न चैवं तत्र द्वितीयाऽपि न स्यादिति वाच्यम् । लक्ष्यानुरोधेन द्वितीयाविधाने व्यक्तिपक्षाश्रयणात् । एतच कौस्तुमे स्थितम् ॥ &amp; साध्वसाधुप्रयोगे च। यत्रार्चा न विवक्षिता, किं तु तत्त्वकथनमात्रं तत्रापि सप्तम्यर्थं वार्तिकेऽस्मिन् साधुग्रहणं, साधुर्भत्यो राज्ञीति यथा । ‘साधुनिपुणा- भ्याम्' इति सूत्रे साधुग्रहणं लर्चायां विवक्षितायां प्रतियोगे सप्तमीनिष्टत्यर्थमिति विवेकः ॥ 🗞 निसित्तमिह फलसिति । यदि तु कारणमित्युच्येत, तर्हि जाड्येन बद्ध इत्यादावतिप्रसङ्गः स्यादिति भावः ॥—चर्मणीति । चर्मद्वीप्यादीनां सम- वायः संबन्धः ॥-हेततृतीयेति । तादथ्यें चतुर्थांत्यपि बोध्यम् ॥-सीमाऽण्डकोश इत्यादि । तथा च मेदिनी- कारः----‘सीमा घाटस्थितिक्षेत्रेष्वण्डकोशेषु च स्त्रियाम्' इति । 'अथ पुष्कलको गन्धम्गे क्षपणकीलयोः' इति च ॥ हरद- त्तस्तु-पुष्कळकः=शङ्कः । सीम्नि सीमज्ञानार्थ हतो-निहतः-निखात इत्याह । अस्मिस्तु पक्षे सीमपुष्कळकयोः संयोगसंबन्धः ॥ ६३५ यस्य च। निर्ज्ञातकाला हि किया अनिर्ज्ञातकालायाः कियायाः कालपरिच्छेदकलाल्रक्षणं, तत्र प्रसिद्धकियाश्रययोः कर्तृकर्मणोर्वाचकात् बाह्मणादिशब्दाछक्ष्यलक्षणभावसंबन्धे षष्ठ्यां प्राप्तायासियं सप्तमी । लक्षकलमिह कियायाः साक्षात्, आश्रयस्य तु ब्राह्मणादेः क्रियाद्वारेणेति बोध्यम् । ब्राह्मणेष्वधीयानेषु गत इति कर्तर्युदाहरणम् ॥ कर्मण्याह—गोषिव- ति ॥---अर्हाणामित्यादि । यत्यां कियायां ये उचितास्ते--अर्हाः । तेषां कर्तृत्वे विवक्षिते सति तत्र सप्तमी वाच्या ॥ तथा यस्यां कियायां येषां कर्तृलमनुचितं तेषामकर्तृले विवक्षिते च सप्तमी वाच्या ॥ तथा तद्वैपरीले-येषां कर्तृलमुचितं तेषामकर्त्वले. येषां तु नोचितं तेषां कर्त्वले च सप्तमी वाच्येलर्थः ॥ आद्यमुदाहरति--सत्सु तरत्स्वति । सन्तो हिं तरणकियाहाः कर्तारश्च ॥ द्वितीयमुदाहरति-असत्सु तिष्ठत्स्विति । अत्र तरणकियायामसतामनईलमकर्तृलं च तिष्ठत्खिखनेन प्रतीयते ॥ तद्वैपरीखे प्रथममुदाहरति-सत्सु तिष्ठत्स्वति । सतां हि तरणमुचितं तेषां चाकर्तृलं तिष्ठत्खित्यनेन योखते ॥ द्वितीयमुदाहरति—असत्सु तरत्त्स्वति । असतां हि तरणमनुचितं तेषां च कर्तृलं तरत्सु इत्य- नेन गम्यते ॥ यद्यपीदं ‘यस्य च भावेन-’ इत्येव सिद्धं, तथापि लक्ष्यलक्षणभावाविवक्षायां सप्तम्यर्थमिदमिति कैयटा- हनः । तत्त्वतस्तु व्यर्थमेवेदमिखन्ये ॥ ६३६ षष्ठी चानाद्रे ॥ अनादर इति । 'यस्य च भावेन' इत्यनेन सप्तमी । अनादरे सति यो भावं लक्षयतीति । तदेतत्फलितमाह-अनादराधिक्य इति । केवलभावलक्षणे सप्तम्येव, अनादरा- नियामकं न तु व्यवहितम् । २ निमित्तादिति--- ‘मुक्ताफलाय करिणम्’ इत्यादौ तु ‘कियार्थोपपदस्य’ इत्यादिना चतुर्था, तत्र झन्तीति शेषः । सुक्ताफलान्याहर्तुमिलर्थः । ३ प्राझाजीदिति---अनादरपिशिष्टं प्रवजनं धालर्थः । ज्ञाप्यज्ञापकभावः षष्ठीसप्तम्योरर्थः ।</p>
+<p>[ पूर्वार्ध-</p>
+<p>सिद्धान्तकौमुदी । 846</p>
+<p>६४१ । साधुनिपुणाभ्यामचांयां सप्तम्यप्रतेः जीत् । रुद्न्तं पुत्रादिकमनादृत्यं संन्यसवानित्यर्थः ।</p>
+<p>।२।३।४३। आभ्यां योगे सप्तमी स्यादचायां, न त प्रतेः ६३७। खामीश्वर थिपतिइत्यान् जाक्षिमतिभू-</p>
+<p>प्रयोगे । मातरि सःधुनिंदुणे वा । अर्चायां किम् । प्रसूतेश्च ।२।३।३९। एतैः सप्तभियोंने पष्टीसप्तम्यो सः ।</p>
+<p>निपुणो राज्ञो भृत्यः । इह तत्त्वकथने तात्पर्यम् । क्ष अप्र- षष्ठ्यामेव प्राप्तायां पाक्षिकसन्नम्यर्थं वचनम् । गवां-गोषु</p>
+<p>त्यादिभिरिति वक्तव्यम् । साधुनिंपुणो वा मातरं वा स्वामी । गवां-गोप वा प्रसूतः । गा एवानुभवितुं</p>
+<p>प्रति, परि, अनु वा। जात इत्यर्थः ।</p>
+<p>६४२ । प्रसितोत्सकाभ्यां तृतीया च । २। ३। ४४। ६३८। आयुक्तकुरालाभ्यां चासेवायाम्।२।३।४०।</p>
+<p>आभ्यां योगे तृतीया स्याचात्सप्तमी । प्रसित उत्सुको वा आभ्यां योगे पष्टीसप्तम्या सत्सात्पर्येऽर्थे । आयुक्तो व्यापा-</p>
+<p>हरिणा-हरौ वा । रितः । आयुक्तः-कुशलो वा हरिपूजने-हरिपूजनस्य वा ।</p>
+<p>६४३। नक्षत्रे च लुपि । २।३।४५। नक्षत्रे प्रकुलथें यो आसेवायां किम् । आयुक्तो गौः शकटे । ईपद्युक्त इत्यर्थः ।</p>
+<p>लुप्संज्ञ्या लुप्यमानस्य प्रत्ययस्यार्थस्तत्र वर्तमानात्त्तीया- ६३९ । यतस्व निर्घारणम् । २।३।४१। जातिगुण-</p>
+<p>सप्तम्यौ स्तोऽधिकरणे। कियासंज्ञाभिः समुदायादेकदेशस्य प्रथक्वरणं निर्धारणं</p>
+<p>मूलेनावाहयेदेवीं श्रवणेन विसर्जयेत । थतस्ततः षष्टीसप्तम्यौ स्तः । नृंणां-नृषु वा बाह्यणः</p>
+<p>मूळे अवणे इति वा। लुपि किम्। पुष्ये शतिः। श्रेष्टः । गवां-गोषु वा कृष्णा बहक्षीरा । गच्छतां-गच्छत्सु</p>
+<p>६४४ । सप्तमीपञ्चम्यौ कारकमध्ये । राशण वा धावन र्राघिः । छात्राणां-छात्रेषु वा मैत्रः पटुः ।</p>
+<p>इक्तिद्वयमध्ये यो कोलाध्वानो ताभ्यामेते स्तः । अद्य ६४०। पञ्जमी विभक्ते । २। ३। ४२। विभागो विभ-</p>
+<p>भुक्त्वाऽयं द्यहे-द्यहाद्रा भोक्ता, कर्तृशक्तयोर्मध्येऽयं</p>
+<p>कालः । इहस्थोऽयं कोशे-कोशाद्वा लक्ष्यं विध्येत्, क्तम । निर्धार्थमाणस्य यत्र भेद एव तत्र पञ्चमी स्यात् ।</p>
+<p>कर्तूकर्मशक्त्योर्मध्येऽयं देशः । अधिकैशब्देन योगे सप्त- माधुराः पाटलिपुत्रकेभ्य आख्यतराः । धिक्ये तु षष्ठीसप्तम्याविति निष्कर्षः ६३७ स्वामीश्वर-। 'स्वाम्यर्थ-' इति वक्तव्ये स्वाम्यादित्रयग्रहणं पर्यायान्तरनिष्ट- त्त्यर्थम् । ‘विरूपाणामपि समानार्थानाम्’ इत्येकशेपोऽत्र न भवति' खरूपपरलेन समानार्थकलाभावात् ॥—दायादः— दायमादते इति दायादः । सोपसर्गादप्यादन्ताद् अत एव निपातनात्कः । गवां गोषु वा दायाद इत्यत्र यद्यपि गवामिँ त्येतत्समुदायविशेषणं, तथापि दीयतेऽसौ दाय इति व्युत्पत्त्या अवयवार्थभूतमंशं रपृशत्येव, तथा चात्र गवात्मक- स्यांशस्य आदातेति फलितोऽर्थः ॥ ६४० पञ्चमी विभक्ते ॥-भेद् एवेति । न तु शब्दान्तरोपात्तसामान्याकान्ततेति भावः ॥—तत्र पञ्चमी स्यादिति । नन्वेवं माथुरा इत्यत्रापि पञ्चमी स्यात् । मैवम् । पूर्वसूत्रामहानुवर्तते, तेन यतो- निर्धार्थते तत एवेल्पर्थात् निर्धारणावधेरेव पश्चमीप्रवृत्तेः ॥ अनभिहिताधिकारान्माशुरा इलत्र नातिप्रसङ्ग इलन्ये ॥--- माथुरा इति । न ह्यत्र निर्धारणाववेर्निर्धार्चनागस्य च गवां कृष्णा इत्यादाविव सामान्यविशेषभावोऽस्ति, किंतु शब्दोपात्तयो- र्धमंगोर्विरोध एव ॥ इदं च सूत्रं वुद्धिपरिकल्पितापायमाश्रित्यापादानप्रकरणे भाष्ये प्रत्याख्यातम् ॥ ६४१ साधुनिपुणा- भ्यामचौयां--- ! 'पुण कर्माणि शुमे' अस्मान्निपूर्वादिगुपधलक्षणः कः । 'अर्च पूजायाम्' अस्माद्भौवादिकात् 'गुरोश्च हलः' इत्यप्रत्यये टाप् । चौरादिकात्तु 'ण्यासथन्थ-' इति युचि-अर्चनेति स्यात् ॥---निपूणो राज्ञ इति । साधुराब्दप्रयोगे लर्चा विना सप्तमी भवस्येव, 'साध्वसाधुप्रयोगे च' इति वार्तिकात् ॥---अप्रत्यादिभिरिति । 'लक्षणेत्थम्-' इति सूत्रोपात्ताः प्रत्यादयः ॥ ६४२ प्रसितोत्सुकाभ्यां-1 'तत्परे प्रसितासक्तौ' इत्यमरः । उत्सुकसाहचर्यात् प्रसितोऽपि तत्पर एवेह ग्रह्यते, रूव्या च। तेन प्रकर्षेण सितः-ग्रुङ इसर्थे न भवति ॥ ६४३ नक्षत्रे च सुपि। छप्ताब्दोऽत्रार्थविशेषे लाक्षणिक इल्पाशयेनाह-यो लुप्संज्ञयेत्यादि ॥-अधिकरण इति । एतच ‘सप्तम्यधिकरणे च’ इल्पतो मण्डूकप्रुलाऽनुवर्तत इति भावः ॥ अधिकरणे किम्? मूलं प्रतीक्षते, मूलाय स्पृहयति ॥—मूलेनेति । ‘नक्षत्रेण युक्तः कालः’ इत्यणो ‘लुब- विशेषे' इति छप् ॥ नक्षत्र इति किम् १ पत्रालेषु तिष्ठति । इह 'जनपदे छप्' इति छप् ॥ ६४४ सप्तमीपञ्चम्यौ---। 'काल-- ध्वनोरत्यन्तसंयोगे' इत्यतः काळाध्वनोरित्य. तच्च पचम्या विपरिणम्यते, तदाह-यौ काळाध्वानौ ताभ्या- मिति । इह कालाध्वभ्यां विभक्त्योर्यथासंख्यं न भवति, अखरितलात् ॥-अद्य भुक्त्वाऽयमिति । नन्वत्र कर्ता एक एव, तत्कथं कारक्योमेध्ये कालः । सल्पम् । नात्र शक्लाश्रयं द्रव्यं कारकमिति व्यवहियते, किंतु शक्तिरेव । सा च कालमे- दाद् भिचत एव । एका हि अय मुजेः साधनम्, अपरा बहेऽतीते मुजेः । तदेतबाचष्टे---कर्तृशकरयोर्मध्येऽयं काल ९ नृणामिति---बहुवचनं तु उद्भूतावयवमेदविवक्षया । तिरोहितावयवमेदविवक्षया निर्द्धारणविषये एकवचनं तु असाध्वेवेति बोध्यम् । २ कालाध्वानाविति---- यद्यपि अवध्यवधिमतोः साजात्यनियमेन कालाध्वानौ कारकमध्ये न संभवतः, तथापि शक्तिपदेन<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">23</a></sup></p>
+<p><em>Scan pages 137–164 of the <a href="https://archive.org/details/wg1054">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p137-1">
+<p>परिच्छेचपरिच्छेद्कभावेनेति---न चैवं द्रोणो व्रीहिमानयेत्यस्य साधुतागत्तिरिति वाच्यम्, प्रातिपदिकार्थांदिसाहचर्येण नाम्नोः संवन्धे समानविभक्तिकनामान्तरार्थान्वय एव, परिमाणे प्रथमायाः साधुत्वबोधनात् । २ परिमाण इति-परिमाणशब्देन च संख्या- कालतिरिक्तं परिच्छेदकमात्रं गृह्यते, व्याख्यानात् । तेन पलं द्यतमित्यादावपि प्रथमेति केचिदाहुः । ज्ञानानुकूलव्यापाराश्रयलम् । २ तमप्महणं किमिति-अवयवद्वारा समुदायस्य प्रश्नः, कर्तुरुदेश्यं कमेल्येवास्तु इति भावः ।&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>अभिहिते दिवति--- 'उक्तार्थानामप्रयोग' इति न्यायेन दितीयाया अप्राप्तेरिति भाव: । दिर्वद्धमिति न्यायस्तु नेहाश्रीयत इति भावः । २ इत्यर्थं इति - अत्र तुमुनः साधुत्वायेष्यत इत्यध्याहार्यम् । अन्यथा क्रियायोंपपदाभावात्तुमुन्दुर्लभः । विषष्टक्ष ऽपि संवर्ध्य छेत्तुमिष्यते इति यत् तदसांप्रतमित्यर्थः । ३ तथायुक्तमिति----तथायुक्तत्वं च समभिव्याहृतधालर्थप्रधानव्यापारप्रयोज्यफलाश्रयत्वम् ।&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-2">
+<p>देष्यमपीति पाठ: ।&#160;<a class="footnote-backref" href="#fnref:p139-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>कर्मसंज्ञक इति----अत एवास्यते मास इति कर्मणि लादयोऽपि, अकर्मकपदे निषेध्यसमर्पककर्मपदेन कालादिरूपकर्मणाम- अहणेनाकर्मत्वाभावेन लादय इति बोध्यम् । २ गमयतीति - विष्णुमित्रकर्तृको यद्यत्तकर्मकगमनानुकूलदेवदत्तकर्तृकव्यापारानुकूलो वर्तमानो व्यापार इति बोधः।&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>‘लोपः शाकल्यस्य’ इलस्येव दार्ष्टान्तिके जङ्लस्याप्यप्रवृत्तिप्रसङ्गात् । न चायं गकारान्त एवास्लिति शङ्ग्राम् । ‘कस्य च&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-2">
+<p>अभिनिविशते इति----अभिनिवेश आग्रहः । सन्मार्गविषयकाग्रहानुकूलज्ञानानुकूलो व्यापार इति बोधः । २ उपर्यादिषिवति---- उपयोदीनां द्विरुक्तानां समीपोध्वाधोदेशादिवृत्तित्वमर्थः ।&#160;<a class="footnote-backref" href="#fnref:p143-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-3">
+<p>सि० कौ०&#160;<a class="footnote-backref" href="#fnref:p143-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>हेतुभूतेति----जपाभिन्नहेतुज्ञानजन्यज्ञानविपयो वर्षणमिति वोध: । २ 'पराऽपि हेतौ तृतीया' इति लिखिते पाठः ।&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-2">
+<p>सुसिक्तमिति-सेकगतपूज्यत्वचोतकः सुः, कियापूज्यत्वकृते तत्तत्कियाकर्तुः पूज्यत्वे गम्ये एवैषा संज्ञा । अत एव ‘सुषिक्तं किं तव’ इत्यत्र न ।&#160;<a class="footnote-backref" href="#fnref:p145-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>पदार्थेति—पदस्याप्रयुज्यमानपदास्तरस्यार्थः पदार्थः । एवं च–यत्पदप्रयोगं विनाऽपि येनापिना तदर्थों द्योवते तादृशापेः कर्मप्रवचर्नायत्वमित्यर्थः । २ न त्वपिनेति—-बिन्दुना योगेऽप्यपिद्योत्यसंबन्धेनानन्वय इत्यर्थः । कर्मप्रवचनीयद्योत्यसंबन्धप्रतियोगित्वमेव तशुक्तत्वम् , प्रकृते चापिधोत्यसंबन्थस्य बिन्दुः प्रतियोगी न सपिंरिति भावः । ३ कालेति----अत्यन्तसंयोगश्च गुणक्रियाद्रव्य+ वदमावस्यापि । अत एव 'मासं भोजनाआव' इति सिध्यति । ४ क्रियायामिति---एतच कारकाथिकाराछभ्यते ।&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>माषवापोत्तरं तत्रैव क्षेत्रे तिलवापे तिलैः सह माषान्वपतीति भवति । ४ अक्ष्णा काण इति----यद्यपि अक्ष्येव काणं तथापि अवयत्र- भर्मेस्य समुदाये आरोपात् शरीरे तदवच्छिन्ने च व्यवहारो निरूढः । ५ काणस्वेति----छेशतोऽपि दर्शनसामर्थ्यहीनत्वं तत्त्वम् ।&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>समवायसम्बन्धेन प्रीत्साश्रयापेक्षया यदन्यत्तत्कर्त्तुकाभिलापो रुचथात्वर्थः । प्रीत्याश्रयकर्त्तकः किञ्चिद्विपयक इच्छाविशेषोऽभिलाषः । तथाचाभिरूपते रुच्यर्थकत्वाभावान्न तयोगे सम्प्रदानत्वम् । अत एव हरिर्भक्तिमभिरुषतीत्यत्र न हरे: सम्प्रदानत्वमित्याशय: ।&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>मोक्षमिति — मोक्षोऽप्यवस्यदेयत्वेन ऋणं भवत्येव । २ भार्यामीर्घ्यतीति — नात्र भार्यां प्रति कोपः, किंतु परैर्द्रस्यमानां तां न सहत इत्येव । एवं च अत्र न भार्याम्प्रति कोप इति न तस्याः सम्प्रदानत्वमिति भावः । ३ पूर्वच्यापारस्योति---शंसनस्ये- लर्थः । ४ प्रोत्साहयतीति-ओथामेत्यादि शब्देरिति श्रेषः ।</p>
+<p>सि॰ कौ॰ १९&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>पर्याध्यर्थग्रहणमिति-व्याख्यानादिति भावः । २ स्वस्तीति-स्वस्तिशब्दोऽनव्ययमपि, 'प्रतिगृह्णामि ते धेनुं कुटुम्वाथें विश्रेषतः । स्वस्तिर्भवतु मे नित्यं सुखं चानुत्तमं तथा' इति भविष्योत्तरपुराणात् । 🛛 ३ चेष्टायां किमिति---गतैः क्रियारूपलात्प्रश्नः । शरीरव्यापारस्यैवात्र अहणमित्यत्तरम् ।&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>जुगुप्सत इति—अनिष्टसाधनताज्ञानरूपा निन्दा जुगुप्सतेरर्थः । पापापादानिकाऽनिष्टसाधनतेति बोधः । अनिष्टसाधनताज्ञानपूर्विका निद्वत्तिरर्थः । पापापादानकानिष्टसाधनताज्ञानपूर्वकपरावृत्त्यनुकूलो व्यापार इति वा बोधः । २ प्रवृत्तिविघात इति----भक्ष्यसंयो- गादिजनकन्यापाराभावानुकूलो न्यापार इत्यर्थ: ।&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>दिशि दृष्ट इति—शब्दमहणसामर्थ्यादिति भावः । २ पद्धमीति—पञ्चम्यपीलर्थः । तेन ‘करस्य करभो बहिः’ इलपि सूपपादम् । ३ भूमादिति----ज्ञाननिष्ठजन्यजनकभावस्य विषये आरोपो बोध्यः । धूमज्ञानजन्यं वहिज्ञानमिति वोधः ॥&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>अद्रव्येति----द्रव्यभिन्नवचनेभ्य इत्यर्थः । द्रव्यशब्देनात्र सर्वनामपरामर्शयोग्यं लिङ्गनिरूपितविशेष्यं वा गृहाते । २ कर्मादी- नामपीति---आदिपदेन कर्तुरपि ग्रहणं, 'क्तस्य च वर्तमाने' इत्यत्र भाष्ये छात्रस्य इसितमिति प्रयोगात् ।&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-2">
+<p>एधो दकस्पेति--- म्थः कर्ता, दक्तस्य--- उदक्तस्य । एधशब्दोऽदन्तः पुंलिङ्गः 'कारके' इति सूत्रे भाष्ये प्रयुक्तः । 'एधाः पक्ष्यन्तीति' सान्तः छीवो वा, इति ।&#160;<a class="footnote-backref" href="#fnref:p157-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>समर्थयोरिति----समपर्यायसंश्र•देन सह सुप्सुपेति समासः । शकन्ध्वादित्वात्कतन्तवत्पररूपं वा । तुल्यार्थयोरिति भावः ।&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>सि० कौ०&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>पूर्वयोगेति—-पतेन अत्रापि शेष इति नानुवर्तते, पूर्वसूत्रात्तदर्थस्थेति चानुवर्तते इति ध्वनितम् । २ कर्तृकर्मणो- रिति----कर्तुसाइचर्यात्कर्मापि थात्वथें भेदेनान्वय्थेव गृह्यते । तेन क्रियाविशेषणानां कर्मत्वेऽपि न ततः षष्ठी । ३ तदित इति । तदितान्तराक्तियहमात्रप्रयोज्योपसितिविषयक्रियायाः कर्तीरे कर्मणि च मा भूदित्यर्थः । इतपूर्वीत्यत्र कियायास्तादृशोपस्थितिविषय- त्वान कर्मणि कर्तरि वा षष्ठीति भावः ।&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>नालमनोरमायां 'लादेश' इत्यविभक्तिको निदेश: । तत्र 'अविभक्तिकनिदेशोऽयं लादेशोदाहरणसूचनार्थः' इत्युक्तम् ।&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>तदाधारकालग्रहणान्न टोषः । पष्ठयपवादोऽयम् । खानन्तरकालवृत्तित्वादिकं विभक्त्यर्थः । 🛛 ३ अधिकशब्देनेति—कर्तरिक्तप्रत्ययान्ता- ध्यारूढशब्दार्थकाथिकशब्देनेत्यर्थः । कर्मणिक्तप्रत्ययान्ताध्यारूढशब्दार्थकाथिकशब्दयोगे तु ‘अधिको लोको हरिणा’ इति प्रथमेव ।&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-15.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. स्त्रीप्रत्ययप्रकरणम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. स्त्रीप्रत्ययप्रकरणम्
+</div>
+</div>
+</a>
+<a href="chapter-17.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. अव्ययीभावः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. अव्ययीभावः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

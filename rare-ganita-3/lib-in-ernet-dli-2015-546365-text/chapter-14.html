@@ -1,0 +1,776 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-in-ernet-dli-2015-546365-text/chapter-14.html">
+<link rel="prev" href="chapter-13.html">
+<link rel="next" href="chapter-15.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. प्रकरण दूसरा-लघंढक - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. प्रकरण दूसरा-लघंढक
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sri Siddhanta Siromani (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धांत शिरोमणि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धान्त शिरोमणि-प्रथम खंडंः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+हितीय खंड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रकरण पहिला-अतलक स्तेत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. मकरण तिसरा-पद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. प्रकरण चौथा ॥ स्तवन ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रकरण पांचवा-लावणी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. प्रकरण-छड्डा-होरी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. प्रकरण सातवा-व्याख्यान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीय खंडः॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. मकरण पहिला-नवतत्व
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. प्रकरण दूसरा-लघंढक
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-14.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. प्रकरण दूसरा-लघंढक
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 प्रकरण दूसरा-लघंढक
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. प्रकरण तीसरा-भवनदार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. मकरण पांचवा-विमानिकद्वारा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. मकरण उहा-गुणठाणाहार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मकरण छेवा-गणवागादार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. मकरण सातवां-पदवीटार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. प्रकरण दसवा-रुपी अरुपी दार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. प्रकरण इग्यारवा-सो वोलनो वासठियो॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. प्रकरण वारवा-९८ वोछनो वासठीयो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. प्रकरण तेर्वा-योगको वासठियो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. प्रकरण चवदवां-४३ वोलकी अल्पाबहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. प्रकरण सोलवा ६२ बोलकी अल्पावहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. प्रकरण सतरवा दिसाणुवाई
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. मकरण अहारवां-लद्धी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. प्रकरण एकोणीसवां-कायस्थित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. प्रकरण वीसवा-गतागत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. प्रकरण एकवीसवॉ-संजया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. प्रकरण याचीसग्रा-नियता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. रकरण देवीसवा-पच ग्रमति तीनग्रप्तीनो स्वरुप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. चोवीसग-टस आगक यंत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. मकरण पंचीसवा–इद्रियद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. प्रकरण छन्वीसवा सम्यक्तव स्वरूप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. प्रकरण सत्तावीसवा-प्रमाणबोध॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. मकरण अहोपीसवा-चौँल घेॉछनी छड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. प्रकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. प्रकरण एकतीसवा-५६३ जीवके / मेढनी चर्चा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ मुनिवरेष्वभ्यर्थना ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+(अथ शुद्धि पत्रम्)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 प्रकरण दूसरा-लघंढक
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-">Chapter 9: प्रकरण दूसरा-लघंढक<a class="headerlink" href="#chapter-9-" title="Permanent link">&para;</a></h1>
+<h2 id="91-">9.1 प्रकरण दूसरा-लघंढक<a class="headerlink" href="#91-" title="Permanent link">&para;</a></h2>
+<p>प्रकरण दूसरा-लघंढक.</p>
+<p>॥ माथा ॥</p>
+<p>, शरीर (१) अनग्गहणा (२) सघयण (३) सठाण (४) कसाय (५) तइहुंति सन्नाओ [६] लेसि (७) दीय [८] समुघाए (९) सनि (१०) चेदेय (११) पज्जत्ती ॥ १ ॥ (१२) दिठी (१३) दंशण (१४) नाण [१५] अनाणे (१६) जोग (१७) उवओगे (१८) तहा रुम्मं आहारे (१९) उपयाय (२०) ठिई (२१) समोहाए (२२) चवण (२३) गया गई (२४) पांग (२५) जोगे (२६). ॥ २ ॥</p>
+<p>अर्थ:--- ( श्वरीर-ते ५ उदागीन शरीर (१) वैक्रेय शरीर (२) आहारीक भगीर (३) तैजस भरीर (४) कार्यण सरीर (4].</p>
+<p>विवेचनः—उटार कहिये अेट तथा मुक्ति इस शरीरसूं 'जावे, जिसको उदारीक जगीर कहिये. ॥ १ ॥ वैक्रेय क्षरीरः-ते मन इच्छित रूप ननाचे, जिससें वैकेय शरीर कहिये ॥ २ ॥ आहारीक शरीर:- त्ते चवदे पूर्पधारी मुनिराज ससे हरवाने शरीरमेंसूं पूतलो काढे जिसको आहारीक शरीर कहिये ॥ ३ ॥ तैजस शरीरः---ते आहा- रादिक एद्रलकु पचावे जिससे तैजस बरीर कहिये ॥ ४ ।। कार्मण शरीर-ते आहागटिक पुटलने खाचे जिससे कार्मण झरीर कडिये.॥५॥</p>
+<p>ँ भकरण दूसरा-लघुर्दंडक.</p>
+<p>`૨५१</p>
+<p>(२) अप्रमहणा-ते २ ॥ भप्रवारणिक (१) उत्तर वैक्रेग (२) विवेचनः--भगभागीक ते गुलगो शरीग। जघन्य आंगुल ने असख्या- नेषें भाग । उत्कृरी हजार योजन जाझेरी ॥ १ ॥ उत्तर प्रेक्रेय ते जपन्य आगुल ने असल्यातेम भाग उरक्तरी लाख योजननी अवग्गहणा ॥ २॥</p>
+<p>(3) श्राययण ते ६ वज्रतःपभ नाराच शंप्रयण (१) त्रायभ नाराच ग्रायण (२) नाराच जवयण (३) अर्द्धनाराच शघयण (४) कीलीका भाषण (५) छेपर जापण (६).</p>
+<p>विवेचनः-- नज्ञ की जी-- नज् को पायो-वज्रका गर्नट-- रायन हुवे जिसको वज्ञद्रपभ नागच जपयण कडिये. ॥ १ ॥ वज्ररो पाटो व गण ए दोन हुनै कीली नथी जिसको उद्यभ नाराच गंपयण कहिये. ॥ २ ॥ नागच-ते वज्रम्यी वधनहुरे जिंगने नाराजधारयग कडिये. ॥ ३ ॥ अर्ह्त वजपयी वधन हुनै जिसको अर्द्ध नाराच सनयग कहिये. ॥ ४ ॥ कीठी ते हाड कीली सयुक्त हुवै जिसको कीलिका धापयण कहिये. ॥ ५ ॥ छेप्रट-ते हाड चर्मस न या होय-जिसको छेवट जत्रयण कहिये. ॥ ६ ॥</p>
+<p>( ४ ) संठाण-ते ६ सम चौरस सठाण (१) नग्रो र परिमडल सठाण (२) साटियो सठाण (२) वापन सठाण (४) हुव्ज सठाण (५) हडक सठाण (६) शोभायमान हुवै निसको समेधीग्स सठाण कडिये ॥ १ ॥ नयोग ते यट लमान बरीर हो तथा उपरलो अग नोभाषमान हुने निसको</p>
+<p>नग्रोध परिमडल संठाण कहिये ॥ २ ॥ सादीयो-ते नीचलो अग भोभायमास हुनै, जिसको सादियो संठाण कहिये ॥ ३ ॥ वार्वञ-- सम्पग् मिथ्यादृष्टी (३)</p>
+<p>विवेचनः- सम्यग्दधी--ते देव गुरु धर्म ययार्थ मांनै जिसको सम्पग्दृष्टी कहिये. ॥ १ ॥ मिय्याहर्टी--ते अपवार्थ माने जिसकों मिथ्यादृष्टि कहिये ॥ २ ॥ सम्पग् मिथ्पादृष्टि-ते यथार्थ अपथार्थ दोनूं सममाने जिसको सम्यग् मिथ्याइट्टि कहिये ॥ ३ ॥</p>
+<p>(१४) दर्शन--ते ४ ॥ चक्षु दर्शन (१) अचक्षु दर्शन (२) अवधि दर्शन (३) केवल दर्शन (४)</p>
+<p>विवेचनः--चंक्षू--ते नेत्र कमी टर्शन ते देखे जिसको चक्ष दर्शन कहिये ॥ १ ॥ अचछ-ते नेन विना च्यार इंटी करी दर्शन ते देखे जिसको अचछ दर्शन कहिये ॥ २ ॥ अवधिदर्शन-ते अवधि करीनें देखे जिसको अपृषि दर्शन कहिये ॥ ३ ॥ केवल द- भीन-ते सपूर्ण समस्त पदार्थ देखे जिसको केवल दर्शन कहिये॥४॥</p>
+<p>[१५] णाणते ज्ञान-५. ॥ मति ज्ञान (१) श्रुत ज्ञान (२) अवधि ज्ञान (३) सनपर्यव ज्ञान (४) केवल ज्ञान (५)</p>
+<p>विवेचनः---गति ज्ञान-ते आपकी बुद्धीसें पर्चेद्रिय ओर छठो मन--यहपट् करीने पदार्थने जाणे--जिसको मति ज्ञान कहिये ॥१॥ श्रुत ज्ञान ते सुणवा करीनें जाणें जिसको श्रुत ज्ञान कहीये ॥२॥ अवधिज्ञान ते मर्यादा लीया मत्यक्ष द्रव्य क्षेत्र काळ भाव जाणे जिसको अवधि ज्ञान कहिये ॥ ३ ॥ मनपर्यंवज्ञान ते सनी पचे- द्रीका, मनोगत भाव प्रत्यक्ष जाणे जिसको मनपर्यवज्ञान कहिये ॥ ४ ॥ केवळज्ञान ते संपूर्ण समस्त पदार्थ ओर द्रव्य क्षेत्र काल भाव जाणे जिसको केवलझौन कहिये "-५ ॥ [१६] अगाण-ते अग्रान ३ ॥ मनि अग्रान (१) श्रुत अज्ञान र) निभग आज्ञान (३). रिवेचन .~ मनि अज्ञान ते (५) इदिय ओर छठो मन ये के करीनें रार्थनें अपयार्थ जाने जिसको मति अज्ञान फहिये ॥ १ ॥ श्रत ज्ञान-ते ग्रुणवा करीनें अवधार्थ ज्ञान हुवे जिसको थ्रा अज्ञान हिये ॥ २ ॥ विभग ज्ञान-ते विपरीत ज्ञान होय जिसको विभग ान कहिये ॥ ३ ॥ (१७) जोग ते (१५) मनका फेट (४) सत्य मनयोग (१) ।सत्य मनयोग («) मिश्र मनयोग (३) व्यवहार मनयोग (४) ॥ ारय भाषा (५) असत्य भाषा (६) मिश्र भाषा (७) व्यवहार भाषा ८) उदारीक काययोग (९) उदारिक मिश्रकायको योग (१०) किंप काय योग (११) वैक्रिय प्रिवकायको योग (१२) आहारिक ताययोग (१३) आहागिक मिश्रकायको योग ( १४ ) कार्मण काय มิศ (१५) แ विवेचनः-सत्य मनयोग-ते यथार्थ चिंतवणा करे (यथा) वटनें घटही चिंतवे जिसको सत्य मन योग कढिये ॥ १ ॥ असत्य ान योग ते अयथार्थ चिंतत्रणा करे (यथा) घटनें पट चिंतवे जि-' तको असत्य मनो योग कडिये ॥ २ ॥ पिश्र मन योग ते सांच इठ तामिल चिंतवे (यथा) मुचिकारा घटनें ताम्र घट चितवे जिसको मिश्र मन योग कहिये || ३ || व्यवहार मन योग ते सत्य मृपा दोहूंही नही. जिसको व्यवहार मन योग कहीयें ॥ ४॥ ओर सत्य भा- पादिक के च्यार भेद पूर्ववत् जानना ॥एव ॥८॥ हिवे सात कायाके योग ॥ ज्वारिक ते के छ निस्पें उदारिक शरीरको व्यापार होय जिसको उदारिक काययोग कहिये ॥ ९ ॥ उदारिकमें द्जा शरी(नो ग्यापार मिल्यो होय जिसको उदारिक मिश्रकाय योग कहिये॥१० चैकिय शरीरनो व्यापार होय जिसको वैक्रेय शरीर काययोग क ये ॥ ११ ॥ वैक्रेयका व्यापारमे दूसरे शरीरका सर्वध होय जिसः मैकेय मिश्र काययोग कहिये ॥ १२ ॥ आहारिक शरीरनो व्याप होय जिसको आहारिक काययोग कहिये ॥ १३ ॥ आहारिक ब्यापारमें दूसरे शरीरका व्यापार होय जिसको आहारिक मिश्र का योग कहिये ॥ १४ ॥ कार्मण योग ते केवल, कार्मण शरीरको व्य पार हुवै जिसको कारमण योग कहिये ॥ १५ ॥</p>
+<p>(१८) उपयोग-ते ॥१२ ॥ पांच ज्ञान॥ तीन अज्ञान॥ चा दरसण ॥ नांग पूर्ववत जांणचा ॥</p>
+<p>[ १९ ] तहाकम्म आहारे याने आहार छैवे जिसका बोग मेद ॥ व्याघात आश्री (१) और निर्व्याप्रात आश्री [२]</p>
+<p>विवेचनः--व्याघात आश्री ते लोकनें अतमें रहे हुवे जीव ज घन्य तीन दिसको जरकुष्टी चार दिशनो तथा पांच दिशनो आहार छेवे (१) निर्व्याघात आश्री ते लोकके, मध्यमें रहे हुवे जीव छै</p>
+<p>नाम पूर्व दक्षिण दिशनो आहार ग्रहण करे ॥ २ ।</p>
+<p>Fimi, पश्चिम उत्तर ऊंची नीची ॥</p>
+<p>विवेचनः---समोहया भरण ते मरणातिक समुद्धात करी भेणी बांग्मरे जिसको समोहया मरण कहिये ॥ १ ॥ असमोहया मरण ते विना सम्रदयात गरे अर्थात चदुक्रनी गोळीके समान सिधो जाय उपजे जिसको असमोहया मरण कहिये ॥ २ ॥</p>
+<p>(२३)चरण ते एक समयमे कितनें जीव चये जयन्य १--२--३ उत्कृण सख्याता असल्याता अनंता चवे ॥</p>
+<p>ि २४ ] गया गई ते गती और आगती. । गती ते आय परण करीनें किनन दंहरुमे, जावे उसको गनी कहिये ॥ १ ॥ आगती ते आयु परण करीनें कीतनें टडकनो जीव आप पर उपजे उसको आगती कहिये ॥ २ ॥</p>
+<p>(२५) प्याण ते माण ॥ १० ॥ श्रोतेंद्रिय बलमाण [१] च- सरिंद्रिय यल्जमाण [२] घोणेद्रिय वलमाण (३) रसनेंद्रिय बलमाण [४] स्पर्शेद्रिय [4] मन चलनाण (६) वचन चलनाण (७) काय षलपाण (८) खासोगंबास उठपाण (९) आयु चलपाण ( १०)</p>
+<p>( २६ ) जोग ते समुचय ३ ॥ मनजोग (१) वचनजोग (२) कायजोग (३) ॥ इति गाथार्थः ॥</p>
+<p>॥ अथ २४ दंडक ऊपरे २६ दार कहे छे-</p>
+<p>सात नारकीनो एक ढंडक ॥ * सातेही नारकीये शरीर पावे तीन ॥ वैकीय [१] तैजस (२) कार्षण (३)<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">1</a></sup></p>
+<p>अवग्गाहणा ।। समुचय सादोही नारकीनी, जवन्य आपलके असख्यातमे भाग ॥ उत्कृष्टी पांचगे घत्रपनी ॥</p>
+<p>उत्तर वैकेय अपग्गहणा समुचप जघन्य आग्नलने सख्यातमे भाग ॥ उत्कृष्टी हजार धनुपनी ॥ हिवे न्यारी न्यारी कहे छे ॥</p>
+<p>पेइली नारकीनी भव धारणिक अवग्गाहणा पुणा आठ वगुप और छे अयुलनी ॥ उत्तर देकेय उन्कृष्टी साडा पंधरा धनुष और षारा अग्रुलनी ॥ अवग्गहणा ॥ दृजी नाग्वीमें भव वारगिक साझ पधरा बन्नुष और वारा अग्रुलनी उत्तर वैक्रेय सवा इक्तीस घनुपनी अवग्गरणा ॥</p>
+<p>तीजी नारकींने भवधारणिक सवाइक्तीस धनुपनी उतर पैकेय साडे वासट धन्नपनी अवग्गहणा ॥</p>
+<p>चौथी नारकीमें भव धारणिक साडा वासट धनुपनी उत्तर वैक्रेय सवासे-वनुपनी-अवग्गहणा ॥</p>
+<p>प्रांचवी नारकीमें भन धारणिक सनासे धनुपनी उत्तर वैक्रेप ( अढाईसै धनुपनी अनग्गाहणा ॥</p>
+<p>पुट्टीमें भव धारणिक अढाईसे धठुपनी उत्तर वैक्रेय ५०० पां- चसे धनुपनी अवग्गाइणा ॥</p>
+<p>सातवी नारकीमें भग धारणिक पांचसे बनुपनी उत्तर वैक्रेय इजार घनुपनी अवग्गाहणा ॥ २ ॥</p>
+<p>सप्रयण सातेही नारकीमें नयी ॥ ३ ॥ ' 'संजाण सातोही नारकीमे एक इंडक पाथे ॥ ४ ॥</p>
+<p>कपाय सातोहीं नारकीमें चारही पाने ॥ ५ ॥</p>
+<p>सजा सातोधी नारकीमें चारुही पावे ॥ ६ ॥</p>
+<p>छेशा सम्रचय नारकीमें ३ पावे ॥</p>
+<p>हिवे न्यारी २ कहे छे॥</p>
+<p>पेहली इजीमे कापोत ॥ तीजीमे कापोत और नील ॥ कापो- तका पणा नीलका थोडा।। चौथीमे नील।। पांचवीमे नीलऔर कृष्ण ॥ नील ता घणा कृत्णका थोडा।। उडीमें एक कृत्ण।। सातवीमे महा कृत्ण ॥ ७ ॥ इद्रिय सातही नारकीमें पाच पांचे ॥ ८ ॥</p>
+<p>मग्रद ग्रात-सातोही नारकीमें चार चार पावें पहली ॥ सत्री असनी पहली नरकका अपर्याप्तामें सन्ती असनी दोत्तंही पावे असनी आय उपजे जिणस ॥ पहली नारकीना पर्याप्तामें शेष ५-६ नार- कीमें सन्नीही जपावे ॥ १० ॥</p>
+<p>वेद--साताहीमे एक नपुसक वेट पावे ॥ ११ ॥</p>
+<p>पजत्ते पर्याप्त ५ पावे भाषा मन सायेही पूरी करें जिलसू पांच गिगणी ॥ १२ ॥</p>
+<p>दिधी साताहीमें ३ पावे-सातमीरा अपर्याप्ताने १ मिच्याद्ववि पावे ॥ १३ ॥</p>
+<p>दरसण-साताहीमें तीन तीन पाने केवल दर्शन टरंगों ॥ १४ ॥</p>
+<p>नाण--ते ज्ञान सात्रहीमे ज्ञान २ पात्रे ॥ मथम सातमीरा अप- र्याप्तामें ज्ञान नास्ति ॥ १५ ॥</p>
+<p>अज्ञान-साताहीमें तीन तीन पाचे ॥ १६ ॥</p>
+<p>जोग-साताहीयें ॥ ११ इग्यारे २ पाचे ४ मनका-४ वचनका ३ कायाका वैकिय, वैकिय मिश्र, कारमण एव ११. ॥</p>
+<p>उपयोग साताहीमे ९ नव २ पावे ॥ तीन ज्ञान ३ अज्ञान ३ दरसन एव ९ सातमीरा अपर्याप्तामे ६ ॥ तीन ज्ञान नास्ति ॥ १८॥</p>
+<p>आहार ६ दिशाको छेने॥ १९॥</p>
+<p>उत्रवाय ऊपजे एक समयमें सातांईमिं जवन्य १--२--३ उत्कृष्टा असख्याता उपजे सातूंहीमे ॥ २० ॥</p>
+<p>थिती ॥ सम्रचय जघन्य १० हजार वरसकी उत्कृष्टी ३३ सा- गरकी न्यारी २ कहै छे ॥</p>
+<p>पहिली नारतीनी थितीनें जवन्य १० इजार बरसकी उत्कृष्टी १ सागरकी ॥ १ ॥ दुजी नाग्कीनी स्थिती जघन्य १ सागरकी उत्क्रधी ३ सागरकी ॥ २ ॥ तीजी नारकीनी स्थिती जघन्य ३ सागग्की उत्कृष्टी सातसागरकी ॥ ३ ॥ चोथी नारकीनी स्थिति जवन्य ७ सागरनी उत्कृष्टी १० सागरनी ।। ४ ।। पांचमी नारकीनी स्थिती जयन्य १० सागग्नी उत्कृटी १७ सागरनी ॥ ५॥ छट्ठी नारकीनी स्थिती जघन्य १७ सागरनी उत्कृरी २२ सागरनी ॥ ६ ॥ सातवी नारकीनी स्थिती जघन्य २२ सागरनी उत्कृशी ३३ सागरनी ॥७॥२१॥</p>
+<p>समोहया असमोहया ॥ मरण साताहीमें ढोय २ पार्वे ॥ २२ ॥</p>
+<p>चवण सात्रहीमे एक समयमें जधन्य १-२-३ चवे उत्छहा असंख्याता चवे ॥ २३ ॥</p>
+<p>गतागत--पहलीसू छढ्ठी ताई २ टडककी गति ओर २ की। आगति तिर्यच पचेंद्री, मनुपत्ती ॥ सातमीमे आगत २ की एहीज गत १ तिरजच पचेद्रीकी ॥ २४ ॥</p>
+<p>माग साताहीमें १० टस २ पाने ॥ २५ ॥</p>
+<p>जोग_साताहीमे तीन २ ूँपावे ॥ २६ ॥</p>
+<p>|| इति प्रथम टडक नरकाग्य ||</p>
+<p>हिवे १० भ्रुवनपतीना १० दस दहक ॥ *तेमा शरीर पावे ३ तीन ॥ बेक्रेप--तेजस--कार्मण ॥ १ ॥ अवग्गहणा ॥ अत्र घारणीक भवनपतिनी ॥ जपन्य अगुलनो असख्यातमो भाग ॥ उत्कृष्टी सात हातनी ॥ अने ॥ उत्तर बैक्रेय करे तो जपन्य अग्रलने सख्या- तमे भाग-उत्क्री लाख योजननी ॥ २ ॥ सघयण नथी ॥ ३ ॥ सठाण पावे एक ममचडर सलठाण ॥ ४ ॥ कपाष पाने चार पिण टेवताने लोभ घणो ॥ ५ ॥ सहा पावे चार ॥ पण ॥ देवतार्के परिग्रह सज्ञा घणी ॥ ६ ॥ छेजा पांत्रे चार कृष्ण छेजा ॥ नीष्ठ छेशा--कापुत छेशा--तेजुछेशा ॥ ७ ॥ इद्री पावे पाच ५ ॥ ८ ॥ समुद्र पात पांच पावे ॥ वेदनी कपाय मारणांतिक // वैकेय ने तेज- स ॥ ९ ॥ सही असही वे जाणता ॥ १० ॥ वेद पावे वें स्त्री ने पुरुष ॥ ११ ॥ मजा ५ पाने भाषा मन भेला नाने तिण आश्री ।।१२ ।। इही पावे तिन ।। १३ ॥ दर्शण पावे तिन केवल दर्शन नही ॥ १४ ॥ ज्ञान पाने तिन ॥ मतिज्ञान, श्रुतज्ञान, अचधिज्ञान ॥ १५ ॥ अज्ञान पांवे तिन ॥ मतिअज्ञान, शृतअज्ञान, विभगअज्ञान ॥ १६ ॥ जोग इग्यारे ॥ चार मनना, चार वचनना, तिन कायाना॥ वैकेय वैक्रेपनो मिश्र ।। कार्मण कायजोग ।। एव इग्यारे ॥ १७ ॥ उपयोग पावे नव " तिन ज्ञान " तिन अज्ञान ॥ तिन दर्शन " एवं नव ॥ १८ ॥ आहार ॥ जप्रन्य ने उत्कृष्टो छ दिसनो छे ॥ १९ ॥</p>
+<p>खववाय ते जवन्य एक समये १-२-३ उपजे उत्कृष्टा असल्याता</p>
+<p>उपजे ॥ २० । स्थितीः--<sup id="fnref:p344-1"><a class="footnote-ref" href="#fn:p344-1">2</a></sup></p>
+<p>भवन पतिमां दक्षण दिसना ॥ असुर कुमारनी ॥ जघन्य दश इजार वरसनी ॥ उत्कृष्टी एक सागरनी ॥ तेइनी देवी- नी जघन्य दश इजार वरसनी ॥ उत्कृष्टी साडा त्रण परयो- पमनी ॥ तेहना नवनी कायना देवतानी ॥ जघन्य टस हजार वरसनी उत्कृही दोढ पल्योगमनी ॥ तेइनी देवीनी जघन्य दस हजार वरसनी ॥ उत्कृष्टी पेंाण पल्यनी ॥ उत्तर दिसना असुर कुमारनी स्थिती ॥ जघन्य दसहजार नरसनी ॥ उत्कृष्टी एक सागर झाझेरी॥ तेहनी देवीनी स्थिति जयन्य दशहजार वर्षनी ॥ उत्कृष्टी साढाचार पल्योपमनी ॥ तेहना नवनिकायना देवतानी स्थिति जघन्य दसहजार वरसनी ॥ उत्कृष्टी वे पल्योपम देस ऊंणी ॥ तेइनी देवीनी स्थिति जघन्य दस हजार वरसनी ॥ उत्कृष्टी एक पल्योपम देस उणीनी ॥ २१ ॥ समोहिया असमोहिया ए दोय मरणपावे ॥ २२ ॥ चवण ते जवन्य एक समयमें १-२-३ चवे उत्कृष्टा असख्याता चवे ॥२३॥</p>
+<p>गयागई ते गति पाचनी वादर पृथ्वी (१) पांगी (२) वनस्पती (३) तिर्यच पचेंद्रिय [४] ओर मनुष्य [५] एवं (५) आ गति दो- यनी तिर्येच पेंचेद्रिय (१) और मनुष्य (२) एवं ढोय ॥ २४ ॥ मांग दस पावे ॥ २५ ॥ जोग तिन पावे (२६)</p>
+<p>॥ इति दस भवनपतिना दस दडक सपूर्ण ॥</p>
+<p>॥ हवे पांच स्थावरना पांच दंडक कहे छे ॥</p>
+<p>पृथिवी (१) पाणी (२) तेऊ (३) वनस्पति (४) ए चारमें शरीर तिन ॥ उदारिक तेजस ने कार्मण ॥ अने वाउमे शरीर पावे र्चार ॥ उदारिक वैक्रेय तेजस नें कार्मण ॥ १ ॥ अवघेणा भव धा- रणिक पृथिवी पाणी तेड ॥ जघन्य नें उत्कृष्टी अंगुल नें असंख्यातमे गग ॥ उत्तर देकेंग नथी वाऊकायमें भवधारणिक उत्तरवेक्रेय ज० ३० आगुल ने असय्यातमे भाग अनें वनस्पतिनी जघन्य अंगुल ने असख्यातमे भाग ॥ उत्कृषी हजार जोजन झाझेरी कुमल भुप्रखनी उत्तरवैक्रेय नथी॥ २ ॥ सघयण एक छेवड़ ॥ ३॥ संठाण एक इंडरू ॥ हिवे पाचेना सठाण न्यारा २ कहे छे ॥ प्रथिवीन संठाण मसुरनी टाल तथा चडमाने आकारे ॥ १ ॥ पाणीन सठाण पाणीना परपोटानें आकारे ॥ २ ॥ तेउनु सठाण सोयना भाराने आकारे ॥ ३ ॥ वायरात्र सठाण धजापताकाने आकारे ॥ ४ ॥ वनस्पतिनं संठाण नाना प्रकारत ॥ ५ ॥ ४ ॥ कपाय चारे ॥ ५ ॥ संहा चार ।। ६ ॥ छेशा नादर पृथिनी पाणी बनस्पतिमें चार २ पावे पेहेली ॥ अने पाचुहिम्रक्षायावरोमे बाटर तेऊ बाऊमे लेवा तिन पावे षेहेली ।। ७ ॥ इद्री पावे एक कायाकी ॥ ८ ॥ सम्रदयात प्रथित्री पाणी तेड बनस्पतिमें ॥ ३ ॥ पावे वेदनी कपाय मारणांतिक ॥ अने वायरामें समुद्रात च्यार पावे वैक्रेय वधी ॥ ९ ॥ सज्ञी ते पांचे थावर असड़ी ॥ १० ॥ वेद पावे एक नपुमक ॥ ११ ॥ पर्यां चार पांचे ॥ आहार पर्या ॥ श्वरीर पर्या ॥ इद्री पर्या ॥ श्वासोश्वास पर्या ।। १२ ।। दृष्टि पावे एक मिथ्यात ।। १३ ।। दर्शन पावे एक अचक्ष दर्श्वन ॥ १४ ॥ ज्ञान नथी ॥ अज्ञान पावे दोय मति अज्ञान ॥ श्रुत अज्ञान ॥ १५ ॥ जोग पृथिवी पाणी तेडवनस्पतीने तीन पावे ॥ उदारीक ॥ १ ॥ उदारिकनो मिश्र ॥ २ ॥ कार्मण काय जोग ॥३॥ अने वायरामें पांच ते ॥ वैक्रेय वैक्रेयनोमिश्र ॥ एवे वध्या ॥ १६॥ जपयोग पाने तीन॥ दोय अज्ञान ॥ एक अचछ दर्शन ॥ एवं तीन ॥ १७ ॥ आहार ॥ जघन्य तीन दिसनो उत्कृष्टी छै दिसनो लेवे ॥ १८ ॥ खबवाय ते पृथ्वी अप तेउ वाऊ ए ,च्यार थावरोमें पाछं थागर आश्री समय २ मे असख्याता उपजे निरतर॥ पाचेंांदी थावरोमें जघन्य एक समयमे १-२-३ ऊपजे उत्कवा असंख्याता ऊपजे ॥ १९ ॥</p>
+<p>स्थिति एथित्रीनी जयन्य अंतर्षूहर्त उत्फ्रग्री २२ हजार वरसनी आडनी जघन्य अंतमू० उत्कृ० ७ इजार वरसनी हेऊनीर्तनी॥जघ० अतर्भू० उत्कृप्टीत्रण अहोरात्रनी ॥ ३ ॥ बायरानी जघन्य अतर्मृहुर्तनी उत्कृष्टी त्रग हम,र वरसनी ॥ ४ ॥ वनस्पतिनी जघन्य अतर्प्रहेर्तनी उत्कृष्टी दसहजार चरसनी ॥ २० " समोहिया असमोहिया मरणदोनुही पावे॥ २१॥ च्वण ते पृथवी आदि च्यार थावरोमें समय २ असख्यां- ता चवे वनस्पतिमे समय २ अनंता चवे ॥ २२ ॥ गया गई वादा पृथ्वी पाणी वनस्पती ए तीनोकी आगती २३ की नारकी वरजी सुक्ष्म पृथ्वी पाणी वनस्पतीकी गति १० ते [4] थावर (३) विग- र्लेद्रीय तिर्यच पचेंद्रिय मनुष्य तेख वाऊनी नयकी गति ओर दशकी आगती पृथ्वीनी परे ॥ २३ ॥</p>
+<p>माण पांचे ने चार ।। एक इंद्रिपणु ।। १ ।। कायवलु ।। २ ।। श्वासो श्वास ॥ ३ ॥ आउखु॥ ४॥जोग पावे एक ऊाय जोग ॥ २६ ॥</p>
+<p>।) इति पांच थांवरना पांच दडफ ।।</p>
+<p>॥ हिवे तीन विगलेंदीयना २ दंडक कहे छे ॥ '</p>
+<p>वेइद्री तेरद्री चोर्रिंद्रीमां शरीर पांत्रे तीन ।। उटारिक तेजसग ।। १ ।। अवगाइणा भवघारणिक वेइंद्रीनी जघन्य कार्मण ॥ अंगुलनो असरयात्तमो भाग उत्कृष्टी वारा जोजननी ॥ तेरिंद्रीनी जघन्य अगूलनो असख्यातमो भाग उत्कृष्टी तिन गाउनी ॥ चउर्रि- द्रीनी जघन्य अगुलनो असख्यातमो भाग ॥ उत्कुष्टी चार गाउनी उत्तर वेक्रेय नथी ॥ २ ॥ सघयण पावे एक छेवटु ॥ ३ ॥ सठाण पावे एक हुंडक ॥ ४ ॥ कपाय पावे चारे ॥ ५ ॥ सज्ञा पावे चारे ।। ६ ॥ छेत्रा पाचे तीन पेहेली ॥ ७ ॥ इंदी चेरिंहीने टेाकाया ।।१। जिभ (२) तेरिंदीनें इडी तीन ॥ नासिका बधी ॥ चउरिटी रें इदी चार । आख वधि ॥ ८ ॥ सहुद्धात पावे तीन वेदनी कपाय ने मारणांति? ए तीन ॥ ९ ॥ संज्ञी नास्ति असज्ञी हे ॥ १० ॥ वेट एक नपुसव पावे ॥ ११ ॥ पर्या पांच पावे मन नही ॥ १२ ॥ द्रष्टी पावे दे।य । समकित द्रधी ने ॥ मिथ्यात इग्री ॥ १२ ॥ ढर्जन वेइडी तेइडीमें एव अचक्ष दर्शन॥ च अरिंदीमें दो दर्शन॥ चक्षु दर्शन ने " अचलु दर्शन । 11 १४ 11 ज्ञान वे-मति ज्ञान ने श्रुत ज्ञान 11 १५ 11 अज्ञान पावे के मति अज्ञान १ श्रुत अज्ञान २ ॥ १६ ॥ लोग पावे चार उठारिक १ उदारिकनो मिथ २ कार्मण काय जोग ३ व्यप्रहार बचन ४ ॥ १७। उपयोग पावे वेइदी तेइद्रीनें पांच ॥ वे ज्ञान वे अज्ञान एक अचध् दर्शन । ए पांच ॥ चडरिंद्रीनें उपयोग छ ॥ ने ज्ञान दे अज्ञान दे दर्शन ए डे ॥ १८ ॥ आहार ले ॥ जप्रन्य अने उत्कृष्टी छ दिमने छेने ॥ १९ ॥ उबवाय ते एक समयमे जघन्य १--२--३ उपडे उत्कृष्टा असल्याता उपजे ॥ २० ॥ स्थिति वेंद्रीनी जघन्य अतर्ग्रह र्तनी उत्कृष्टी पारे वरसनी " तेइद्रिनी जघन्य अतग्रेहर्तनी उत्कृष्ट ओगण पचास टिवसनी॥ चर्डारटीनी जघन्य अत्रमुंहर्तनी उत्कृष्ट छै महिनानी ॥ २१ ॥ समोहया । अने असमोहिया गरण दोय पार्वे ॥ २२ ॥ चचण ते एक समयमे जघन्य १--२-३ चवे एत्हुए असरयाता चत्रे ॥ २३ ॥ गया गई ते टक्षकी गति० टलनी अ गति पाच थावर तीन विकलेदी विर्यच पचेद्री ओर महुत्य एव १० ॥ २४ ॥ माण बेडियमे पाते डै. स्पर्श (१) रसना (२) यायाल [३] श्वासोश्वास [४] आउग्न (५) वचन (६) ए उँ ॥ तेर्रि. हि सात माण । ते नासिका गधी । चडरिंद्रीनें आठ माण आंख वधी ॥ २५ ॥ जोग देाय ॥ वचन जोग ने काय जोग ॥ ॥ २६ ॥ ll इति अण विगलेंद्रीना त्रण दडक ll</p>
+<p>॥ हिवे वीसमो तिर्यच पंचेद्रियनो दंडक. ॥</p>
+<p>जिनरा २ भेट असन्नी तिर्यंच पंचेडी १ और सन्नी तिर्यंच पंचेंदी ॥ २ ॥</p>
+<p>ंहिवे असली तिर्यच पचेंद्री पर २६ द्वार जतारिये छे ॥ शरीर पाने ॥ ३ ॥ उदारिक तेजस कार्मण ॥ १ ॥</p>
+<p>अवग्गहणा भव धारणीक जघन्य आंग्रुल ने असख्यातमो भाग उत्कृष्टी हजार योजननी ॥ स्थलचरनी जघन्य आंगूल ने असरया- तमो भाग उत्कृष्टी पृथक् * गाउनी ॥ रें,चरनी जेवन्य आधल ने असंख्यातमो भाग उत्कृष्टी पृथक् धनुपनी ॥ उरपरनी जघन्य आग्- ल ने असख्यातमे भाग उत्कृष्टी पृथक् योजननी ॥ भुजपरनी जपन्य आंगूल ने असख्यातमा भाग उत्कृष्टी पृथक् धनुष्यनी॥ २ ॥ उत्तर वैकेय नास्ति ॥ इदिय पाचोहीमें पांच पांच पांचे ॥ ८ ॥</p>
+<p>स्थिती−नघन्य पाचोहीनी अंतर्मुहुर्तनी उत्कृष्टी जलचरनी कोड पूरवनी ॥ स्थलचरनी चौर्यांशी हजार वरसनी ॥ खेचरनी वहोत्तर हजार वरसनी ॥ उरपरनी त्रेपन हजार वरसनी अजपरनी वंयालीस इजार वरसनी ॥ २१ ॥</p>
+<p>गति आगति-नावीसनी गती ते विमानिक ज्योतिषी वरजीने भोप वानीस दडकनी ॥ आगति दशनी चौरेंद्रियवत् ॥ २४ ॥ माण पावे नग ॥ श्रोत्र व यो ॥ २५ ॥</p>
+<p>शेपद्वार चौरेंद्रियवत् ज़ाणवा ॥ २६ ॥ इति ॥</p>
+<p>* प्रयक्-दोयसे लेका नातक कहिये ।</p>
+<p>शरीर पावे चार ॥ आहारीक टळपो ॥ १ ॥ अवघहणा जघन्य सर्वनी आगुलने असम्ब्यातमे भाग उत्कृष्टी जलचरनी इजार योज- ननी ॥ स्थलचरनी छे गाऊनी ॥ खेचरनी पृथक् धनुपनी ॥ डरप- रनी इजार योजननी ॥ ग्रुज परनी पृथक् गाउनी ॥ ये भव धारणिक अवग्गइणा कही ।। हिरे उत्तर वैकेय अप्रगहणा सर्वनी जवन्य आगूलने सख्यातमो जाग ॥ उत्कृष्टी सर्वनी नवक्षे योजननी ॥२॥ र्थाययण छे पावे 11311 सठाण छे पाये n8॥ कपाय पावे 8 " 4 " सज्ञा पावे चार ॥ ६ ॥ छेन्ना पाँगै छे ॥ ७ ॥ इद्रीय पाँगै पाच ॥ ८ ॥ समुद्धात पावे पांच ॥ प्रथम ॥ ९ ॥ सन्नी है ॥ असन्नी नास्ति ॥ १० ॥ वेद पावे तीन ॥ ११ ॥ परजा पावे छे ॥ १२ ॥ इष्टी पावे तीन ॥ ॥१३ ॥ दर्शन पाचे तीन ॥ केवल दर्शन दर्जित ॥ १४ ॥ ज्ञान पावे भयम तीन ॥ १५ ॥ अज्ञान पानै तीन ॥ १६ ॥ जोग पानै तेरा ॥ आहारी क वर्नित ॥ १७ ॥ उपयोग पाने नव ॥ तीन ज्ञान तीन अ- ज्ञान तीन दर्शन ॥ १८ ॥ आहार जघन्य उत्कृष्ट छे दिसनो छेवे 11 १९ 11 जनभाष ते एक समयमेजघन्य 11 १-२-३-उपजे उत्क्रष्टा असख्याता उपजे ॥ २० ॥ स्थिती जयन्य सर्वनी अंतर्ग्रहर्तनी ॥ उत्कृष्टी जलचर उरपर गुजपरनी कोड २ पूर्वनी ( पूरव किसको फहिये ॥ शितर लाख कोड नर्प उप्पन्न इनार कोड वर्ष वीते जि- सको एक पूरव कहिये ॥ ) स्थळचरनी तीन, पल्योपमनी ॥ खेच- रिनी पल्पोपमना असम्ज्यातमा भागनी ॥ २१ ॥ समोहया असमो- हया मरण दोनुही पाने ॥ २२ ॥ चवण ते एक समयमे जघन्य १-२-३ चर्ने उत्कृष्टा असख्याता चर्ने ॥ २३ ॥ गतागति ते स- त्री तिर्यच पचेद्रीनी २४ नी गति ॥ आगति २२ नी ॥ २४ ॥ , 1, 18 ( माण १० दश पावे॥ २५॥ जोग ३ पावै॥ २६॥</p>
+<p>॥ इति तिर्यच पचेद्रीनो वीसमो दडक ॥</p>
+<p>॥ हिवे एकवीसमो मनुष्यनो दंडक कहे छे॥</p>
+<p>जिनरां दोव भेद ॥ असनी मनुष्य १ और सन्नीमनुष्य २ ॥ सन्नी मनुष्यना भेद २ ॥ कर्म २ूमि १ आर अकर्म भूमि २ ॥ हिये असनी मनुष्य उपरे २६ द्वार उतारिये छे ॥ शरीर पावे तीन पृथ्वी वत् ॥ १ ॥ अवग्गहणा भत्र धारणिक जघन्य उत्कृष्ट आगृलने अ- संख्यातमो भाग ॥ २ ॥ सघयण १ पावे चरम ॥ ३ ॥ सठाण एक पावे चरम ॥ 28 ॥ कपाय चार पावे ॥ ५ ॥ सज्ञा पावे चार ॥ ६ ॥ छेशा पावे तीन प्रथम ॥ ७ ॥ इद्रीय पावे पाच ॥ ८ ॥ सम्रुद्घान पांचे तीन मधम ॥ ९ ॥ असन्ती है ॥ सम्नी नास्ति ॥ १० ॥ वेट पांचे १ नपुसक ॥ ११ ॥ प्रजा पांचे चार ॥ अधूरी मथम ॥ १२ ॥ इन्टी पावे एक ॥मिध्याइण्टि ॥१३॥वर्शण पावे एक ॥अचधा ॥१४॥अ ज्ञान नास्ति ॥ १५ ॥ अज्ञान टोय प्रथम पावे ॥ १६ ॥ जोग पावे ३ । उटारिक उटारिकनो मिश्र कार्मण जोग ॥ १७ ॥ उपयोग पावे तीन तथा चार ॥ पूर्ववत् ॥ १८ ॥ आहार जघन्य उत्कृष्ट छे दिसनो छेवे ॥ १९ ॥ उत्रवाय ते जघन्य एक समयमे १-२-३ उपजे जरकुष्टा असरग्याता उपजे ॥ २० ॥ स्थिती जघन्य उत्कृष्ट अतर्म्रह- र्तनी ॥ २१ ॥ समोहना असमोहमा मरण दोन्हरी पावे ॥ २२ ॥ चवण एक समयमें जघन्य १-२-३ चवे उत्कृष्टा असख्याता चवे ॥ २३ ॥ गतागति ते असन्त्री मनुष्यनी दसर्री गति ॥ पाच स्थावर । तीन विकलेंडी तिर्थेच पचेडी मनुष्य । एर दश ॥ आगति</p>
+<p>* तथा केंड कोड माने</p>
+<p>પછ, મચબ્ आटकी ॥ पूर्व कवा जिसमेस तेउ वाउ टळया ॥ २४ ॥ माण पावे आह ८ ॥ मन यचन पाण टळ्या ॥ २५ ॥ जोग पावे १ कायजोग ॥२६॥</p>
+<p>॥ इत्ति असन्नी मनुष्य उपरे २६ द्वार ॥ ॥हिवे कर्म भूमी सन्नी मनुष्य उपरे २६ दार कहे छै॥</p>
+<p>तेमां शरीर पांचे पाच ॥ १ ॥ अवग्गहणा भव धारणिक सम्न- चय जवन्य आग्रलने असख्यातमे भाग उत्कृती पांचरो घठ्रपनी ॥ उत्तर बैक्रेय सम्बंध जपन्य आंगुलने संख्यातमे भाग उत्कृष्टी लाख योजननी ॥</p>
+<p>पांच भर्त पाच ईरवर्त ये दस क्षेत्रोंमें छे आरा वर्ते । जिसमे अवसर्पणी काल आ श्री अवग्गडणा कहे छे।</p>
+<p>पेहले आरे लागतां ३ गाऊनीं अग्रगहणा उतरतां २ गाऊनीं ॥ १॥ दजे जारे लागता टो २ गाऊनीं उतरता एक गाऊंनी ॥३ ॥तीजे आरे लागतां एक १ गाऊनी उत्तरतापाचरो ५०० धनुपनी ॥ ३ ॥ चौथे आरे</p>
+<p>लागतां पाचरो घनुपनी उतरता सात ७ हातनी ॥ ४ ॥ पांचमे आरे लागतां सात ७ हातनी जतरता एक १ हातनी ॥ ५ ॥ छट्ठे आरे लागतां १ एक हातनी उत्तरतां एक हात मठेरी ॥ ६ ॥</p>
+<p>॥हिवे उत् सर्पणी काल आश्री अवग्गहणा कहे छे॥</p>
+<p>पेहेलो आरो लागता १ हाथ मठेरी उत्तरता एक हातनी ॥ दुनो आरो लागता १ हार्तेनी टतरतां ७ हातनी ॥ २ ॥ तीजो आरो लागता सात ७ दातनी जतरता पांचरो प्रजुपनी ॥ ३ ॥ चौथो आरो न्य- गतां पांचरो धनुपनी उतरतां १ एक गाऊनी ॥ ४ ॥ पाचमो आरो लागतां १ एक गाऊनी उत्तरतां २ दोय गाऊनी॥ ५ ॥ छहो आरो लागता २ दोय गाऊनी उत्तरतां ३ तीन गाऊनी ॥ ६ ॥</p>
+<p>पांचमाविदेदमें जघन्य आंगुलनें असख्यातमे भाग चत्छरी पांचको धनुपनी ॥ २ ॥</p>
+<p>सघयण पांचे छे ॥ ३ ॥ संठाण पांचे छे ॥ ४ ॥ कपाय पावे मार ॥ ५ ॥ सज्ञा पावे चार ॥ ६ ॥ छेशा पावे छे ॥ ७॥ इदिय पांवे पांच ॥ ८ ॥ समुद्रात पावे सात ॥ ९ ॥ सन्नी है । असन्नी नास्ति ॥ १० ॥ वेद पावे तीन तथा अवेदी पिण हुवे ॥ ११ ॥ परजा पाचे छे ॥ १२ ॥ दृष्टी पाचे तीन ॥ १३ ॥ टरशण पावे चार ॥ १४ ॥ ज्ञान पाचे पाच ॥ १५ ॥ अज्ञान पावे तीन ॥१६॥ जोग पांचे पंधरा तथा अयोगी पिण हुवे ॥ १७ ॥ उपयांग पांचे वारा ॥ १८ ॥ आहार जवन्य उत्कृष्ट छे दिसनो छेवे ॥ १९ ॥ जववाय ते जधन्य एक समयमे १-२-३ उपजे उत्क्राहा स- ख्याता उपजे ॥ २० ॥ स्थिती समुचय जघन्य अंतर्म्रहूर्तनी उत्कृष्टी क्रोड प्ररानी ॥</p>
+<p>हिवे पांच भत्ती पांच ईरवर्तमें अवसर्पणी काल</p>
+<p>आश्री स्थिती कहे छैं----</p>
+<p>पेइलो आरो लागता ३ पल्योपमनी उतरतां २ पत्योपमनी ॥ १ ॥ दुनो आरो लगगतां २ पल्योपमनी उतरता १ पल्योपमनी ॥ २ ॥ तींजो आरो छागतां १ पत्योपमनी उत्तरतां क्रोड पूरवनी ॥ ३ ॥ चैाथो आरो लागतां कोड पूरवनी जितरतां एकसोवीस (१२०) वरसनी ॥ ४ ॥ पांचगो आरो लागतां एकसोवीस (१२०) (२०) वरसनी उत्तरता सोछे [१६) वरसनी ॥ ६ ॥</p>
+<p>॥ हिवे उत्त सर्पणी काल आश्री स्थिनी कहे छे॥</p>
+<p>पेहलो आगे लागता १६ वरसनी उतरता २० वरसनी ॥१॥ द्जो असे लागतां २० वरसनी उतरतां १२० वरसनी ॥ २ ॥ तीजो आरो लागतां १२० वरसनी उत्तरतां कोड पूरपनी ॥ ३ ॥ श्रीथो आरो लागतां कोड पूरवनी उत्तरता एक पल्योपममनी ॥ १॥ पाचो आरो लागता एक पल्योपमनी उत्तरता २ पल्योपमनी ॥ ५ ॥ छद्वो आरो लागतां २ पन्योपमनी उतरता ३ पल्योपमनी ॥ ६ ॥ पांचमाविदेहमां जपन्य अतर्म्रहर्तनी उत्कृष्टी कोड पूरवनी * ।।२१।।</p>
+<p>समोहया असमोहया मरण टोय पावे ॥ २२ ॥ चवण एक स- मयमे जघन्य १--२--३ चवे ॥ उत्कृष्टा असख्याता चवे ॥ २३ ॥ गतागति कर्यधूमी सन्नी मनुष्यनी गत २४ टडकनी ॥ आगत २२ नी तेऊ वाऊनो दंडक वर्जी ॥ २४ ॥ प्राण पावे दस ॥ २५ ॥ जोग पावे ३ । मनजोग । वचनजोग । कायजोग ॥ २६ ॥ इति ॥</p>
+<p>॥ हिवे युगुलिक मनुष्य ऊपरे २६ डार कहे छे ॥</p>
+<p>शरीर पावे तीन उदारिक तेजस कार्मण ॥ १ ॥ अवग्गहणा<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">3</a></sup><sup id="fnref:p354-2"><a class="footnote-ref" href="#fn:p354-2">4</a></sup> कनीं ॥ उत्हण्टी २ गाऊँनी ॥ पाच इरिवास पांच रन्यकरासमें जघन्य देश उणी २ गाऊनीं उत्कृष्टी २ गाऊनी ॥ पांच हेमवय पाच हरणवयमे जघन्य देश उणी २ गाऊनी उत्कृती १ गाऊनी॥ छप्पन अंतर्दीपामें ( ८०० ) आठहो धनुषनी ॥ २ ॥ शवयण पावे १ वज्र ऋषभ नाराच संघयण ॥ ३ ॥ संठाग पावे १ सम चौरस ॥ ४ ॥ कपाय पावे चार (४) ॥ ५ ॥ संज्ञा पावे चार (४) ॥ ६ ॥ छेशा पाचे ४ पेड्रेली ॥ ७ ॥ इंद्रीय पाचे पांच (५) ॥८॥ समुद्घात पावे तीन [ ३ ] मथम ॥ ९ ॥ सन्नी हे असन्नी नांस्ति ॥ १० ॥ वेद पावे दोय ( २ ) ॥ ११ ॥ परजा पावे छे ॥ १२ ॥ दृष्टी पांचे (१) एक मिथ्यादृष्टी पत्यसुं ऊगां आज्ञत्वावाळामें॥ १ पल्योपमस छेकर तीन पल्योपमनो आउखातांइ दृष्टी पात्रे (२) होय ॥ सम्यक्दछी और मिथ्याइछी ॥ १३ ॥ टर्जन पावे [ २] दोय चक्षु दर्शन और अचक्षु टर्शन ॥ १४ ॥ ज्ञांन एक पल्पोपम्सू डणा आडखात्राळांमें नांस्ति ॥ एक पल्योपमस् तीन पल्यो- पमना आऊखावाळामे ज्ञान पावै (२) दोप मथम ॥ १५॥ अज्ञान पावे दोय (२) ॥ १६ ॥ जोग पावे ज्यारा ४ मनका ४ व- चनका ॥ एव ८ ॥ उदारिक ॥ ९ ॥ उदारिकनो मिश्र ॥ १० ॥ कार्मण ॥ एव ११ ॥ १७ ॥ उपयोग १ पच्योपमसू ऊणा आउखा- बाळामे ४ पाचे ॥ अज्ञान टोय, दर्भग टोय ॥ एक पल्पोप्यना आ- जरतासू ३ पल्योषमना आउरताताइ उपयोग पाचे छे॥ २ ज्ञान २ अज्ञान २ टरसण ॥ १८ ॥ आहार जघन्य उत्कृष्ट छे दिसनी छेवे ॥ १९ ॥ उबनाय एक समयमें जधन्य १-२-३ ऊपजे उत्कृष्टा संख्याता ऊपजे ॥ २० ॥ स्थिति जघन्य क्रोड पूरव जाझेरी उत्छ- हरिवास पाच रमकवासमें जघन्य देव ऊणी २ पल्पोपमनी उत्कृष्टी २ पल्योपमनी पाच हेमाय पाच एरणवयमें जान्य देश उणी १ पच्योपमनी उत्कृष्टी १ पत्योपमनी ॥ टपच (५६) अतर द्विपाम ज- यन्य उत्कृष्ट परयोपमरा असर यानमा भागनी ॥ २१ ॥ समोहया असमोहया मरण २ पावे ॥ २२ ॥ चनण एक समयमे जघन्य १-२-३ चबे उत्कृष्टा संग्याता चवे ॥ २३॥गतागति एक पल्यस् उणा आउखा राला जगलिया ही ओर छपन (५६) अतरदीपती जुगलियाती ॥ गति ११ नी १० दस भगनपति ओर जाणव्यतर एव ११॥ पाच टेवकुरु पाच उत्तरकुरु पाच हरियास पाच रम- कताम पाच हेमाय पाच एरणाय ए (३०) अफर्म शुमि ग्रगछि- यानी १३ वी गति ॥ ज्योतिपी प्रिमाणीक ॥ ए २ टडक बध्या ॥ आगति सर्व जुगलियानी २ नी ॥ तिर्घच पचेंडी (१) ओर मनुष्य (२) ॥ २४ ॥ माण १० पांचे ॥ २५ ॥ जोग ३ पांचे ॥ २६ ॥</p>
+<p>इति ईनवीसमी मनुष्यनो दढक ॥ ॥ हिवे २२ मो वाणव्यंतराना दंडक उपर २६ दार कहे छे॥</p>
+<p>वाणव्यतरनो अग्नितार भवनपतीनी परे जाणवो (नवर) आ- उखानो फेर ॥ नाणव्यंतर देवतानो आउखो जवन्य १० हजार ब- रसनो उत्कटो १ पच्योपमनो ॥ वाणव्यतरोंनी देनीनो जयन्य १० / हजार वररानो उत्कृष्टो अर्द्ध प्रयोपमनो ॥ इति २२ मो वाणव्यतरनो र्देडक ॥</p>
+<p>॥ हिवै ज्योतिपीनो अधिकार कहिये छे ॥</p>
+<p>तेवीस द्वार तो भवनपतिनी परे जाणवा ॥ शेष ३ वोलनो मरी ज्योतिपी विगाणी कमे ऊपजे नही ॥ १० ॥ रिथती ते चंद्रपानी जनन्य १ परुयोपमना चोया भागनी उत्कृष्टी १ परुयोपम १ लाख वरसनी तेहनी देवीनी जपन्प पल्योपमना ¦चोया भागनी उत्कृष्टी' अर्द्ध पल्योपम पाचसे वरसनी ॥ ब्रहनी जपन्य तो पूर्ववत उत्कृष्टी १ पल्योपम १ इजार वरसनी तेहनी देवीनी जघन्य पूर्ववत् उत्कृष्ठी अद्धि पत्योपमनी ॥ नसत्रनी जघन्य पूर्वपत् उत्कृथ्टी अर्द्ध पश्योप- मनी ॥ नक्षत्रनी देवीनी जवन्य पल्पोपमनो चोयो भाग उत्क्रप्टो परयोपमनो चोयो भाग जाझेरो ।। तारानी जपन्य परयोपमना ८ मा भागनी तेहनी देवीनी जत्रन्य पत्योपमनो ८मो भाग उत्कृष्टी पत्यो- पमना ८ मो भाग जाझेरी ॥ ए पांचानीं स्थिति जाती आश्री जा- णवी ॥ इंद्रनी तो उत्कृप्टीज हुवै ॥</p>
+<p>॥ इति २३ मो ज्योतिपिनो टडक ॥</p>
+<p>॥ हिवे विमाणिक देवतां उपर २६ दार कहे छे ॥</p>
+<p>विमाणिक टेवतामें १२ तो स्तर्ग तेइनां नाम ॥ सुधर्म देवलोक (१) ईशान देवलोक (२) सनत्कुमार देवलोक (३) माहेंद्र टेव- लोग (४) ब्रह्मदेवलोक (५) स्रांतक देवलोक (६) महा शुक देवलोक [ ७ ] सहस्रार दे० (८) आनत देवलोक (९) माणत डे॰ (१०) आरण दे॰ (११) अच्युत दे॰ (१२) हिवे नव- ग्रीवेकके नागः- ॥ भद्र (१) सुभद्र (२) सुजात [३] सुमानस (४)</p>
+<p>भिय दर्भने (५) सुदर्शने (६) अमोघ (७) सुमति भद्र (८) जसोधर</p>
+<p>(९) ॥ हिवे पांच अणुत्तर विमाणके नामः-विनय (१) विनयंत (२) जयत (३) अपराजित (४) सर्वार्थसिद्ध (५) एव २६ यामे ॥</p>
+<p>गरीर तो ३ पाने चैक्रिय १ तेजस २ कारमण ३ ॥ १ ॥ अ- बगगहणा भव धारणीक समुचय जघन्य आंगुलने असल्यातमे भाग- नी उत्कुष्टी ७ हातनी ॥ उत्तर वैक्रैय जयन्य आंधूलने संख्यातमे भागनी उत्कृष्टी छाख योजननी 1 पारमां देवलोक आगे उत्तर वैक्रिय न स्ति ॥</p>
+<p>॥ हिवे भवचारणिक उत्कृष्टी न्यारी २ कहे छे ॥</p>
+<p>पहिला द्ञा स्वर्गमे ७ हातनी ॥ तीजा चौथामे ६ हातनी ॥ पांच- में छहामें ५ हातनी ॥ सातम आठमामें ४ हायनी॥ ९ नवमां दसमां इग्यारा चारामें ३ हाथनी ॥ नवप्रैवेकमे २ हाधनी ॥ पाच अणु- त्तर विमाणमें १ हाथनी ॥ २ ॥ सघयण नास्ति ॥ ३ ॥ सठाण भ- वनपतिनी परे ॥ ४ ॥ कपाय पावे चार ॥ ५ ॥ सहा पावे चार ॥ ६ ॥ छेशा पाचे समुचय ३ - तेज् १ पद्म २ शुक्र ३ ॥ दिवे न्यारी २ कहे छे।। पहला दूजामे तेज़ा। तीजा चोथा पाचमांमे पद्म ॥ छहायी आगे शुक्त ॥ ७ ॥ इदिय पावे पांच ॥ ८ ॥ समुद्गत पात्रे मयम पाच ॥ १२ मा स्वर्गतांः महत्ति रूप है। आगे ३ तो म्ट्रसिस्प देजस वैक्रिय सत्तारूप है ॥ ९॥ सत्री है असत्री नास्ति॥ १०॥ वेद पहिला दुजामें २ पावे--सी बेट १ पुरुष बेट आगे १ पुरुष चेट ॥ ११ ॥ परजा ५ भवन पतीवत् ॥ १२ ॥ स्टरी १२ मा स्वर्मताई ३ । मव- ग्रीवेकमें २ सम्यक् इल्टी १ मिल्याइप्टी २ ॥ पाच अणुत्तः विमा- नमें १ सम्पग्हच्छी ॥ १३ ॥ दरमण पावे ३ ॥ १४ ॥ ज्ञान पावे ३ ॥ १५ ॥ अज्ञान ३ नत्रग्रीवेकनाई अणुत्तर दिमानमें अज्ञान नारित ॥ १६ ॥ जोग ११ चार मनरा ४ वचनरा वैक्रिय वेक्रियना रिश्र कारमण ॥ १७ ॥ उपयोग नव ग्रेवेक्ताई ९ पावे अणुत्तर वि- मानमें उपयोग पांचे छे ॥ ३ अज्ञान नास्ति ॥ १८ ॥ आहार न्य उत्कृष्ट छे दिसनो छेवे ॥ १९ ॥ उववाय ते ८ मा स्वर्ग एक समयमें जघन्य १-२-३ उपजे उत्कृष्टा असंख्याता उपजे ९ मा स्वर्गस् आगे जधन्य १-२-३ उ.पजे उत्कृष्टा संख्य उपजे ॥ २० ॥ स्थिति समुचय जघन्य १ पल्योपमनी उत्कृष्टी सागरनी ॥</p>
+<p>॥ न्यारी न्यारी कहे छे ॥</p>
+<p>पहेला देवलोकमें जवन्य १ पल्योपमनी उत्कृष्टी दो सागरन देवीनी जाति टोय परिगृहीता १ आर अपरिगृहीता ॥ परिगृहीत स्थिती जघन्य १ पत्योपमनी उत्कृष्टी सात पत्योपमनी ॥ अपनि हीतानी स्थिती जघन्य ? प्रत्योपमनी उत्कृष्टी ५० ण्ल्योपमर्न दूजा देवलोकमा जघन्य १ पल्योपम जाझेरी उत्कृष्टी दोसागर जाई II देवी परिग्रहीतानी जघन्य १ पल्योपमनी जाझेरी उत्कृष्टी पल्योपमनी अपरिरृहीतानी जघन्य १ पल्योपम जाझेरी उत्कृष्टी " पल्योषमनी ॥ तीजा देवले कमे जवन्य २ सागरनी उत्कृष्टी सागरनी ॥ चोथा देवलोकमे जवन्य २ सागर जाझेरी उत्कृष्टी सागर जाझेरी ॥ पांचमे देवलोकमें जघन्य ७ सागग्नी उत्कृष्टी १ सागरनी ॥ उक्वे देवलोकमें जवन्य १० सागरनी उत्कृष्टी १४स गरनी ॥ सातमा देवलोइमें जघन्य १४ सागरनी उत्कृष्टी १ सागरनी ॥ ८ में देवलोक्में जधन्य १७ सागरनी उत्कृष्टी १ सागरनी ॥ ९ मा देवल्गेनमें जघन्य १८ सागरनी उत्कृष्टी १ ं सागरनी ॥ १० मा देवलोक्से जधन्य १९ सागरनी उत्कृष्टी ? सागरनी ॥ ग्यारमा देवलोक्में जयन्य २० सागरनी उत्क्रप्टी २ मागरती ॥ बारमा हेपलोक्से जगरय २१ सागरनी उत्कप्टी २ सागरनी ॥ प्रथम ग्रेनेकमे जयन्य २२ सागरनी उत्कुष्टी २३ सा- गरनी ॥ दना ग्रैवेकमे जवन्य २३ सागरनी ॥ उत्कृष्टी २४ साग- रनी । तिजा गैवेक्रमें जयन्य २४ सागरनी । उत्कृष्टी २५ सागर- नी । चोया ग्रेवेक्रमें जघन्य २५ सागरनी । उत्कृष्टी २६ सागरनी। पाचमा ग्रेवेकमें , जनन्य २६ सागरनी । उत्कृष्टी २७ सागरनी । छडे ग्रेवेकमें जवन्य २७ सागरनी । उत्कृष्टी २८ सागरनी । सात- वा ग्रेवेकमें जतन्य २८ सागरनी । उत्कृष्टी २९ सागरनी । आठ- मा ग्रेवेकमें जयन्य २९ सागरनी । उत्कृष्टी ३० सागरनी । नवमां ग्रैवेकमें जपन्य ३० सागरनी। उत्कृष्टी ३१ सागरनी। विजयता- दिक चार अनुत्तर निमानमें जवन्य ३१ सागरनी । उत्कृष्टी ३३ सागरनी । सर्वार्थ सिद्ध विमानमें जधन्य उत्कृष्ट ३३ सागरनी । २१ ॥ मरण समोहया असमोहया दोनूही पावे । २२ ॥ चवण आ- टमां स्वर्गताई जपन्य एक समयमें ॥ १--&gt;-३ चवे ॥ उत्कृष्य असल्याता चवे ॥ नवमा स्तर्गेसू छेकर सर्वार्थं सिद्धर्ताई</p>
+<p>जपन्य एक समयमें ॥ १-२-३ चवे । उत्कृष्टा सख्याता चवे ॥ २३ ॥ गतागति पहिला दुना देवलोकनी पाचकी गती ।यादर पृथ्वी (१) पाणी (२) वनस्पति (३) तिर्येच पचेंद्रीय [४] महुत्य (५) एव (५) आगति दोयनी तिर्येच पर्चेद्रीय (१) महुत्य [२] ए दोय तीमा स्वर्गम् छेकर आठमा स्वर्गतांई दोयकी गति दो- यकी आगति ॥ तिर्यच पचेंद्रीय और मञ्जूष्य ॥ नवमा स्वर्गमुं छेकर सर्वार्थसिद्धताई एक मनुष्यनी गति और आगति ॥२४॥ माण पाचे (१०) ॥ २५ ॥ जोग पावे (३) मन जोग । बचन जोग । काय जोग॥ २६॥</p>
+<p>।। इति २४ मो विमानिक देवनो टंडक ॥</p>
+<p>हिवे सिद्धनो द्वार कहे छे ॥ शरीर नयी अग्नरीरी है ॥ १॥ अवग्गहणा जचन्य एक हात आठ आगुलनी ॥ मझम चार हात सोला अंगुलनी ॥ उत्द्रष्टी (३३३) घनुष वत्तीस आगुलनी ॥ या आतम मदेशां की अवग्गहणा जाणवी ॥ २ ॥ सघयण नास्ति । असघयणी है। ३।। संठाण नास्ति । अमूर्तिक है ।। ४।। कपाय नास्ति । अकपायी है ॥ ५ ॥ सज्ञा नास्ति। नो सत्रा बहुत्ता है ॥६॥ छेश नास्ति । अलेगी है ॥ ७ ॥ इंदिय नास्ति । अनिद्विय है ॥ ८ ॥ समुद्धत नास्ति । असमुद्धाती है ॥ ९ ॥ सन्नी असन्नी नास्ति । नोसनी नोअसनी है ॥ १० ॥ चेद नास्ति । अवेटीहै ॥ ११ ॥ परजा नास्ति । नोमजाप्त नोअमजाप्त है ॥ १२ ॥ दृष्टी एक सम्यक हब्दी है ॥ १३ ॥ दरसग एक केवल दरसण है ॥१४॥ ग्यान एक केवल ज्ञान पावे ॥ १५ ॥ अज्ञान नास्ति ॥ १६ ॥ जोग नास्ति । अयोगी है ॥ १७ ॥ उपयोग पावे दोय केवलज्ञान (१) केवल टरसण (२) ॥ १८॥ अहार नास्ति । अणाहारीक है ॥ १९॥ जनवाय ते उपजवो नास्ति । एक समयमें सिद्ध हुवे तो १-२-३ जत्कृटा (१०८) सिद्ध होवे १ सो ३२ ताई सीजे तो ८ समाताई - रीजे ॥ देतीससो ४८ ताई सीझे तो ७ समाताई सीझे ॥ गुणंचा- र तोमाउनाई 'सीबे तो' ६' समाताई सीबे ॥ ( ६१ सो ७२ ) तां रे जीके नो ५ समाताई सीके । ( ७३ सो ८४ ) ताई सीके तो ४ संपाधई भीने ॥ (८५ सो ९६) तांई सीझे तो ३ समांतांई सीझे ॥ (५७ सो १०२) तांइ सीझे, तो २ समार्ताइ सीक्षे ॥ (१०३'सो1१०८) तांई, सीझे तो एक समातांई सीझे " ९ळे दिरह पठे ॥ २० ॥ थिति आधु कर्मनी नास्ति। एकसिद्ध आश्री “ साइये अपज्जन सीये ” कहिजे । आदिहै । अत नथी । घणा सिद्ध आश्री “ अणाईंये अपज्जनसीये ” (यानें ) आदिभी नास्ति ओर अतभी नास्ति ॥ २१ ॥ समोहया असमोहया मरण दोनूही नास्ति ॥ २२ ॥ चरण नास्ति ॥ २३ ॥ गतागति नास्ति आगति १ मनुष्यना इडकनी ॥२४ ॥ पाण नास्ति । निश्चय माणपावे (४) सुल [१] सत्ता [२] गोध (३) चेतन (४) ॥ २५ ॥ योग नास्ति अयोगी है ॥ २६ ॥</p>
+<p>॥ इति सिद्ध द्वार ॥</p>
+<p>॥ इति श्री सिद्धान्त शिरोमणो दितीय खण्डे</p>
+<p>लघुदंडकाख्यं दिनीय प्रकरणम् ॥ पाथडे (१६१६६) सोळे इजार एकसे उत्सट योजन और एक योजनका त्यायीआ ढो भागना अंतर छे ॥ ४ ॥ पाचमी नारकीके ५त्येक पायडे सवा पचीस हजाग [२५२५०] योजनको अतर छे ॥ ५ ॥ छही नारकीके प्रत्येक पाथडे साहा वावझ इजार [ ५२५००] यो- जनको अतर छे ॥ ६ ॥ सातमी नारवीमें पाथहो छे पिण अंतर नथी॥ ७॥</p>
+<p>॥ इति अतर्द्वार ॥ ३ ॥</p>
+<p>हिवे नरङावासां डार कहे छे ।।</p>
+<p>देहेली नारकीना तीम लाख नरकावासा [१] द्जी नारकीना (२५०००००) पचीस लाख नरकावासा (२) तीकी नारकीना [ १५००००० ] पधरा लाख नरकावासा ॥ ३ ॥ चोथी नारकीना टस लाख [ १०००००० ] नरकात्रासा ॥ ४ ॥ पाचमी नारकीना तीन लाख ( ३००००० ) नरकावासा ॥ ५ ॥ छ्ठी नारकीना एक लाख नरकावासा (१०००००) ॥ ६ ॥ सातवी नारकीना [५] पाच नरकावासा ॥ ७ ॥ एव सर्व मिली सादेंगि नारकीना चवज्याशी लाख (८४००००) नरकावासा जाणवा ॥ ॥ हिवे नरकावासा कितना रुंवा चौडा छे ते कहे छे ॥</p>
+<p>केइएफ नरकावासा संख्याता येाजनका छे॥ केइएक असख्याना येाजनका है ॥ संख्याता असल्याता योजनमो मान कहे छे ॥ एक भीत्र गतीनो धणी तथा चपल गतीनो धभी देवता आठ लाख पचास हजार सातको चालीस योजनको एक इग ठो भरे ॥इसी चालसे छे महिना तक चाले ॥ और चालनां जितनो क्षेत्र स्पर्भे उसको सख्याता</p>
+<p><em>Scan pages 335–363 of the <a href="https://archive.org/details/in.ernet.dli.2015.546365">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p340-1">
+<p>ते सात नारकीना नांम -धमा (1) चसा (२) सीला (२) क्षे बगा (ध) गिठा (७) मधा (६) साधवई (७) हिवे साल नाग्धीना गोत्र -रतनप्रमा (१) सकरप्रमा (२) बालुप्रमा (३) पंकप्रमा (४) भूमममा (भ) वमप्रसा (१) तमातमप्रमा (७) प सालनो पृक् र्षण्क आणयो ॥&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-1">
+<p>तेह नाम ----असुर हमारे (१) नाग कुमार (२) सुवर्ग कुमार (१) अगिन कुमार (४) विद्युल कुमार (५) दीप कुमार (६) उद्दधि कुमार (७) दिशा कुमार (८) पवन कुमार (९) स्तनित कुमार (१०) पू दश धडक भवनपतिना जौगवा॥&#160;<a class="footnote-backref" href="#fnref:p344-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>भव धारणिक जवन्य पांचको धनुप जाझेरी उत्कृप्टी ३ गाऊनीं कर्म · भूमि ग्रुगुलिया आश्री कही ॥ हिवे अऊर्म भूमी ग्रुगुलीया आश्री कहे छे ॥ पांच देवकुरु पांच उत्तरकुरूमे जघन्य देश उणी ३ गा-&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-2">
+<p>कोड प्रयस अधिक आउछो तथा पांचरी धुनुपसे अधिक धगाहणा युगुरिक सनुष्यके गिवाय अन्य सनुष्यकी नु ष्ट्री तीन पल्योपमनी ॥ चे कर्म शूमिक जुगळीया आश्री कही ॥ हिवे अफर्मभूमि आश्री कहे छे ॥ पांच देवकुरुमें ॥ पाच उत्तरकुर्रमें ॥&#160;<a class="footnote-backref" href="#fnref:p354-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-13.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. मकरण पहिला-नवतत्व">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. मकरण पहिला-नवतत्व
+</div>
+</div>
+</a>
+<a href="chapter-15.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. प्रकरण तीसरा-भवनदार">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. प्रकरण तीसरा-भवनदार
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

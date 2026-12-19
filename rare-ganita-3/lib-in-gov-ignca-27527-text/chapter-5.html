@@ -1,0 +1,1110 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-in-gov-ignca-27527-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>अनुक्रमणिका - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bharatiya Jyotishashtra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारतीय ज्योतिःशास्त्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रकाशकाचे दोन शब्द
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+के. ज्योतिर्विद शंकर बाळकृष्ण दीक्षित यांचें त्रोटक जीवनवृत्त
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+पहिल्या आवृत्तीची प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भाग पहिला. वैदिक काल आणि वेदांगकाल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. विभाग दुसरा. प्रकरण पहिलें.— वेदांगें
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भाग दुसरा. ज्योतिःसिद्धांतकालञ्चा ज्योतिःशास्त्राचा इतिहास.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. प्रकरण २.भुवनसंस्था.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">अनुक्रमणिका<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">अनुक्रमणिका<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>भारतीय ज्योतिःशाम्त्र.</p>
+<p>अनुक्रमणिका.</p>
+<p>&lt; के. दीक्षित यांचे त्रोटफ जीवन- १ प्रकाशकाचे दोन शब्द. ২ সংগ্রন ৭</p>
+<p>वत्त</p>
+<p>५ पहिल्या आवृत्तीची प्रस्तावना</p>
+<p>उपोद्धात. आद्य चमत्कार</p>
+<p>भूवनसंस्था ... ज्योतिषशास्त्राचे लक्षण...</p>
+<p>ग्रहगति ज्योतिषशास्त्रांतल्या आद्य कल्पना</p>
+<p>अयनचलन ज्योतिषाच्या तीन स्कंधांची उत्पत्ति</p>
+<p>कालगणनेची युगपद्वीत गणित, संहिता, जातक या स्कंधांचीं</p>
+<p>प्रस्तृत ग्रंथाचें नांव, विषय, भाग-</p>
+<p>लक्षणे, त्यांचे विषय, अंगे</p>
+<p>इत्यादि</p>
+<p>प्रभाग</p>
+<p>भाग पहिला.</p>
+<p>वैदिककाल आणि वेदांगकाल यांतील ज्योतिःशास्त्राचा इतिहास.</p>
+<p>विभाग पहिला-वैदिककालः सामन्य निरूपण</p>
+<p>युगे चार ...</p>
+<p>पंचसंवत्सरात्मक यूग विश्वोत्त्पत्ति ...</p>
+<p>वर्ष विश्वसंस्था ...</p>
+<p>मास चंद्र ... पृथ्वी, अंतरिक्ष, यौ</p>
+<p>वर्ष सोर चंद्राचें स्थान</p>
+<p>सावनचांद्रसें।रमानें विश्वाचें अपारत्व</p>
+<p>अयर्ने सकल भुवनांस आधार सूर्य ऋतूंस कारण सूर्य</p>
+<p>ऋत्</p>
+<p>ऋतसंख्या ... वायूस कारण सूर्य<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">1</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">2</a></sup> तिथि</p>
+<p>प्रतिमुहूर्त, कला, काष्ठा,</p>
+<p>নম্বর্ন अष्टका</p>
+<p>नक्षत्रांचीं नांबें, देवता, लिंग, व्यष्टका, उदृष्ट चंद्रकला, चंद्रप्रकाश ...</p>
+<p>ৰখন. अमावास्वेस चंद्र कोठें असतो</p>
+<p>रोडिणभिजापनि कथा ... दर्श, पर्व, अनुमति, राका, सिनी-</p>
+<p>नक्षत्रीय प्रजापति</p>
+<p>वाली, कुहू</p>
+<p>ऋक्ष, दिव्यश्वान, देवी नोंका चंद्रसूर्यगति</p>
+<p>ग्रहणें</p>
+<p>દ્ર ेवार</p>
+<p>ग्रह</p>
+<p>૬ રૂ दिनमान</p>
+<p>उल्का, धूमकेतु विषुव</p>
+<p>গ্ৰমকান্ত र्वदेवसाचे भाग-दोन, तीन,</p>
+<p>वर्षारम</p>
+<p>पांच, पंधरा ( मुहुर्त )</p>
+<p>वैदिक कालींचें ज्योतिषशास्त्रज्ञान शक्रुरुष्णपक्षांतील दिवसाच्या व</p>
+<p>रात्रीच्या मुहूर्ताचीं नांबें</p>
+<p>देवांचा दिवस</p>
+<p>विभाग दुसरा-वेदांगकाल.</p>
+<p>प्रकरण पहिलें-वेदांगें. 🤻 ज्योतिष</p>
+<p>मेषादिराशि, सौरमास ( १ ) ऋग्वेद्रज्योतिषांतील</p>
+<p>पर्वगण</p>
+<p>ऋचांचा अर्थ</p>
+<p>कालविभाग तेच क्षेत्रविभाग (२) यजुर्वेदज्योतिषांतील</p>
+<p>( ) अथर्वज्योतिष</p>
+<p>ऋचांचा अर्थ</p>
+<p>कालमार्ने</p>
+<p>ऋग्वजुर्वेदांगज्योतिषविचार</p>
+<p>करणें<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">3</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">4</a></sup><sup id="fnref:p51-3"><a class="footnote-ref" href="#fn:p51-3">5</a></sup></p>
+<p>ग्रहणे ... महाभारत ( १०७-१२७)</p>
+<p>993</p>
+<p>तेरा दिवसांचा पक्ष</p>
+<p>994 काल ...</p>
+<p>900</p>
+<p>ग्रह, त्यांची दक्रगति, युति, भारत- चुगपद्वति, वेदांगज्योतिषपद्वति</p>
+<p>905</p>
+<p>यद्रकीलान स्थिति</p>
+<p>श्ववणावर उद्गयन</p>
+<p>398</p>
+<p>990 इतर गोर्षा</p>
+<p>990</p>
+<p>ग्रहज्ञान</p>
+<p>999</p>
+<p>ग्रहगतिज्ञान</p>
+<p>924</p>
+<p>वार ...</p>
+<p>992</p>
+<p>पांडवांचा काल ...</p>
+<p>924</p>
+<p>992</p>
+<p>নধার ...</p>
+<p>सृष्टचमत्कार, संहितास्कंध इतर तारा</p>
+<p>925</p>
+<p>993 चोग, करणें, मेषादिसंज्ञा, सौरमास ११३</p>
+<p>भारतकालचे ज्योतिषज्ञान</p>
+<p>920</p>
+<p>पहिल्या भागाचा उपसंहार.</p>
+<p>मेषादि संज्ञा शतपथवाह्मणकाल</p>
+<p>920</p>
+<p>936 कत्तिकादिगणनाकाल</p>
+<p>वार आणि मेषापि संज्ञा कधीं प्रचा-</p>
+<p>926 वेदकाल ...</p>
+<p>923</p>
+<p>रांत आल्या</p>
+<p>158 नक्षत्रपद्धति मूळची कोणाची १</p>
+<p>यैदिककालांतले आणि वेदांगका-</p>
+<p>925 चैत्रादि संज्ञा आणि त्यांचा प्रवृत्ति-</p>
+<p>ळांतले ग्रंथ</p>
+<p>135</p>
+<p>वैदिककालीं वर्ष सायन</p>
+<p>930</p>
+<p>काल</p>
+<p>युगपद्धति ... - वर्षारंभ</p>
+<p>932</p>
+<p>989 मार्गशीर्षादि गणना ...</p>
+<p>रोहिणीशकटमेद आणि ग्रहज्ञान</p>
+<p>932</p>
+<p>983 वैदिककालाची मर्यादा</p>
+<p>रुत्तिकादि गणना</p>
+<p>984</p>
+<p>936 वेदांगकालमर्यादा</p>
+<p>वैदिककाल आणि वेदांगकाल यांतलि</p>
+<p>930 वारांच्या क्रमाची उपपत्ति</p>
+<p>ज्योतिषज्ञान</p>
+<p>986</p>
+<p>भाग दुसरा.</p>
+<p>ज्योतिःसिद्धांतकालच्या ज्योतिःशास्त्राचा इतिहास.</p>
+<p>े १ गणितस्कंध</p>
+<p>प्राचीनसिद्धांतपंचक 🚥</p>
+<p>(१) मध्यमाधिकार. प्रकरण १ ज्योतिषग्रंथांचा इतिहास</p>
+<p>पिता महसिद्धांत</p>
+<p>आाण मध्यमगति</p>
+<p>वसिष्ठ सिद्धांत ...</p>
+<p>944</p>
+<p>... 975 /विषयोपकम</p>
+<p>निरनिराळे वासिष्ठ आणि</p>
+<p>पहिला आर्यभट ( जन्मशक ३९८ ) १९०</p>
+<p>रोमक सिद्धांत ... १५४</p>
+<p>तीनपक्ष</p>
+<p>989.</p>
+<p>रोमक सिद्धांत ...</p>
+<p>... 948</p>
+<p>अंक्संजा</p>
+<p>959.</p>
+<p>निरनिराळ्या ग्रंथांतील</p>
+<p>ग्रहभगण</p>
+<p>... 952</p>
+<p>युगपद्धनि</p>
+<p>वर्षमानें</p>
+<p>953.</p>
+<p>... 945</p>
+<p>पृथ्वीची दैनंदिनगति</p>
+<p>पुढिशसिद्धांत ...</p>
+<p>... 960</p>
+<p>994</p>
+<p>निरनिगळे पुलिश सिद्धांत</p>
+<p>٩٤٦</p>
+<p>योग्यता</p>
+<p>996</p>
+<p>यहशुद्धि ( निरंनिराळ्या सि-</p>
+<p>सूर्यसिद्धांत ...</p>
+<p>... 9Er</p>
+<p>द्वांतांची आधुनिक सू</p>
+<p>यांतील भगणादि मानें ... १५६</p>
+<p>क्ष्मांशीं तुलना ) शक ४२० पूर्वींचे पोरुष ज्योतिषग्रं-</p>
+<p>... 955</p>
+<p>मंदोचें आणि पात यांची तु- थकार–लाट, सिंह, प्रयुम्न, विज-</p>
+<p>यनंदी</p>
+<p>लना ...</p>
+<p>वराहामिहिर ( शक ४२७ ) सूर्यसिद्धांतादिक पांच सिद्धांत</p>
+<p>390</p>
+<p>श्रीषेण आणि विष्णुचंद्र</p>
+<p>( वर्तमानकाळचे )</p>
+<p>... 955</p>
+<p>296</p>
+<p>अपेश्रिष</p>
+<p>बह्मगुप्त ( जन्मशक ५२० )</p>
+<p>... 965</p>
+<p>... 298</p>
+<p>यांतील भगणादिमाने, युग-</p>
+<p>इतर बाह्यसिद्धांत</p>
+<p>... 290</p>
+<p>पद्धति</p>
+<p>भगणादि मार्ने ...</p>
+<p>... २१८</p>
+<p>900</p>
+<p>कालविचार</p>
+<p>ं वर्षमान</p>
+<p>... 295</p>
+<p>902</p>
+<p>ं सूर्यां हे दुर्वत</p>
+<p>सायन ...</p>
+<p>229</p>
+<p>900</p>
+<p>यःशुद्धि, वेघ ...</p>
+<p>229</p>
+<p>900</p>
+<p>योग</p>
+<p>रालम ...</p>
+<p>રરર</p>
+<p>900</p>
+<p>ंबीज</p>
+<p>दोन सूर्यसिद्धांतांचा संबंध १७९</p>
+<p>... २२६</p>
+<p>ज्योति:शास्त्रस्थिति</p>
+<p>... ૨૨૬</p>
+<p>लाट</p>
+<p>960</p>
+<p>लख ( सुमारे शक ५६० )</p>
+<p>... 220</p>
+<p>पुज्यत्वकाल</p>
+<p>पद्मनाभ</p>
+<p>... २२९</p>
+<p>सूर्यसिद्धांतानुसारी<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">6</a></sup></p>
+<p>... 230</p>
+<p>305 वरुण</p>
+<p>रुपाराम ...</p>
+<p>दिनकर (शक १५००) राजमृगांककरण (शक ९६४) ... २३८</p>
+<p>500</p>
+<p>गंगाधर ( शक १५०८)</p>
+<p>200 करणकमलमातंड (शक ९८०) ...</p>
+<p>235</p>
+<p>रामभट ( शक १५१२) करणप्रकाश ( शक १०१४)</p>
+<p>२७८</p>
+<p>240</p>
+<p>श्रीनाथ (शक १५१२)</p>
+<p>200</p>
+<p>तीन पक्ष ...</p>
+<p>282 भास्वतीकरण (श्वक १०२१) ...</p>
+<p>विष्ण</p>
+<p>205</p>
+<p>मछारि ( शक सुमारें १५२४ )</p>
+<p>્યાતાંશવદ્વાતિ ... ··· ...</p>
+<p>ZYY</p>
+<p>२८१</p>
+<p>२८१ करणोत्तम (शक १०३८) ...</p>
+<p>विश्वनाथ ... ...</p>
+<p>224</p>
+<p>नृसिंह ( जन्मशक १५०८ ) महेश्वर ( जन्मशक सुमारें १००० )</p>
+<p>263</p>
+<p>284</p>
+<p>शिव ( जन्मशक १५१० ) अभिलवितार्थचिंतामणि</p>
+<p>284</p>
+<p>... 263 शक १०७२ पूर्वींचे दुसरे ग्रंथ व</p>
+<p>२८३</p>
+<p>रुष्ण</p>
+<p>रंगनाथ ( शक सुमारें १५२५ )</p>
+<p>पंथकार ...</p>
+<p>... 264</p>
+<p>278 भास्कराचार्य ( शन्मशक १०३६ )</p>
+<p>यहप्रबोध (शक १५४१)</p>
+<p>... 264</p>
+<p>२४६ अनंतदेव ( शक ११४४ ) 💀</p>
+<p>मुनीश्वर ( जन्मशक १५२५ )</p>
+<p>२८६</p>
+<p>... ૨५૪</p>
+<p>दि्वाकर ( जन्मशक १५२८ )</p>
+<p>... 200 आदित्यप्रतापसिद्धांत ... वाविलालकोश्वन्ता ( शक १२२० )</p>
+<p>कमलाकर (जन्मशक सुमारें १५३०) २८७</p>
+<p>२५४</p>
+<p>रंगनाथ ( शक १५६५ )</p>
+<p>... २८९ ग्रहासीद्भि (शक १२३८)</p>
+<p>२५४</p>
+<p>नित्यानंद् ( शक्र १५६१ )</p>
+<p>... २८९ नार्मद् (शक सुमारें १३००)</p>
+<p>244 नृसिंह ( बापूदेव, जन्मश. १७४२) ३००</p>
+<p>केशव, महादेव, महादेव, गं- नीलांबरशमां (जन्मश. १७४५)</p>
+<p>309</p>
+<p>गाधर विनायक ( केगे लक्ष्मण छन्ने, जन्म-</p>
+<p>नृसिंह (श. १४८०) ...</p>
+<p>390</p>
+<p>शक १७४६)... ...</p>
+<p>309</p>
+<p>प्रकरण २ अुवनसंस्था. विसाजी रघुनाथ हेहे ( जन्मशक</p>
+<p>कक्षायोजनें</p>
+<p>... 390</p>
+<p>9 Urg) ... ... 303</p>
+<p>শুন্নিস্যা ...</p>
+<p>... 320 रघुनाथाचार्यं ( जन्मश. १७५० )</p>
+<p>304</p>
+<p>योजन केवंडें</p>
+<p>320 रुष्णशास्त्री गोडचोले ( जन्मशक</p>
+<p>भुवनाधार ...</p>
+<p>... 329</p>
+<p>304</p>
+<p>आकर्षण, भूवर्णन, आकाशदर्शनें, विद्यमान ज्योतिषगणितग्रंथकार ...</p>
+<p>308</p>
+<p>मेरु, सप्तलोक ...</p>
+<p>322</p>
+<p>र्वेकटेश वापूजी केतकर ( ज-</p>
+<p>भूवायू प्रवहादि वायु ...</p>
+<p>323</p>
+<p>न्मश. १७७५ )</p>
+<p>306</p>
+<p>ग्रहभगण, ग्रहप्रकाश ...</p>
+<p>323</p>
+<p>बाळ गंगाधर टिळक ( जन्म</p>
+<p>महविक्षेप ...</p>
+<p>328 er. 90000)</p>
+<p>300</p>
+<p>विनायक पांडुरंग सानापूरकर</p>
+<p>प्रकरण २े अयनचलन.</p>
+<p>(जन्मश. १७८०) ... ३०७</p>
+<p>निरनिराब्या सिद्धांतांतलीं मानें</p>
+<p>... 325</p>
+<p>सुधाकर द्विवेदी ( जन्मश.</p>
+<p>संपाताचें पूर्ण भ्रमण कीं आंदोलन</p>
+<p>332</p>
+<p>अयनगतिसूरूमत्व ...</p>
+<p>306</p>
+<p>333 शक ९५० पूर्वींच्या ग्रंथांची आण-</p>
+<p>इतर राष्ट्रांचा शोध ...</p>
+<p>334</p>
+<p>सी माहिती ...</p>
+<p>305</p>
+<p>शून्यायनांशवर्षाचें सुक्ष्मत्व</p>
+<p>334</p>
+<p>मुसलमानांत हिंदु ज्योतिषाचा</p>
+<p>अयनगति आणि शून्यायनांश काल-</p>
+<p>कसा' काढिला ...</p>
+<p>प्रसार</p>
+<p>330</p>
+<p>પુર્ભિશસિદ્ધાંત, આર્યમટ વ-</p>
+<p>रेवतीयोगतारेचा अयनांशांशीं संबंध</p>
+<p>334</p>
+<p>अयनगतिमान कधीं निश्चित केलें</p>
+<p>डिला</p>
+<p>... 390</p>
+<p>370</p>
+<p>वराहमिहिर, बह्मगुप्त, लख,</p>
+<p>प्रकरण ४ वेध.</p>
+<p>શ્રીધર ...</p>
+<p>... 399</p>
+<p>वेधपरंपरा ...</p>
+<p>389</p>
+<p>बृहन्मानसकरण, बलभद्र,</p>
+<p>यंत्रवर्णन …</p>
+<p>वित्तेश्वर ...</p>
+<p>... 392</p>
+<p>गोल</p>
+<p>3 YY</p>
+<p>मुंजालकत लघुमानस ( श.</p>
+<p>चकयंत्र, चाप तुर्यगोल...</p>
+<p>348</p>
+<p>393</p>
+<p>नाडीवलय, घटिका, शंकु,</p>
+<p>आर्यभट दुसरा, पृथुस्वामि,</p>
+<p>फलक, यष्टि, स्वयंवह ... ३४७</p>
+<p>भटोत्पल ...</p>
+<p>398</p>
+<p>पाश्चात्यांचे प्राचीन वेध</p>
+<p>विजयनंदी; भानुभटआणसी करणग्रंथ</p>
+<p>... 375</p>
+<p>294</p>
+<p>यंत्रग्रंथवर्णन</p>
+<p>... 349</p>
+<p>394</p>
+<p>सर्वतोभद्र यंत्रराज, धुवभ्र- शक ९९० नंतरची आणसी माहिती</p>
+<p>394</p>
+<p>श्रीपति</p>
+<p>मयंत्र ...</p>
+<p>यंत्रचिंतामणि, प्रतोद, गोला-</p>
+<p>बाईस्पत्य संवत्सर, द्वादशसंवत्सर-</p>
+<p>360</p>
+<p>नंद्</p>
+<p>... 342 वेधशालांचें वर्णन</p>
+<p>साठ संवत्सर, चांद्रसीरसंवत्सर ... ३८८</p>
+<p>... 343</p>
+<p>( २ ) स्पष्टाधिकारः</p>
+<p>दक्षिणेंत बाईस्पत्स्य संदत्सर</p>
+<p>प्रकरण १ महांची स्पष्टगतिस्थिति.</p>
+<p>पूर्णिमान्त आणि अमान्त मास</p>
+<p>365 ग्रहस्पष्टंगतचिी उपपात्ति</p>
+<p>... 348</p>
+<p>मासनाम, अधिकमास आणि क्षय-</p>
+<p>... ૩૬૨–૬૩ मंद-शीघ्रपरिधि</p>
+<p>मास</p>
+<p>350 परममंदफळांची तुळना...</p>
+<p>मध्यम आणि स्पष्ट अधिकमास</p>
+<p>... 359 रविफलसंस्कार आमचा स्वतंत्र आहे ३६७</p>
+<p>नर्मदेच्या उत्तरेस अधिकमासाची रविचंद्रकलांची उपपत्ति</p>
+<p>... 360</p>
+<p>पद्धति</p>
+<p>... 352 भुजज्या व त्रिज्या ...</p>
+<p>... 380</p>
+<p>मासारंभ ...</p>
+<p>313 क्रांति</p>
+<p>300</p>
+<p>पंचांगाची अंगें, तीं केव्हां केव्हां</p>
+<p>प्रकरण २ पंचांग</p>
+<p>प्रचारांत आलीं... विरनिराळ्या काळांचा ( सनांचा )</p>
+<p>354</p>
+<p>वार</p>
+<p>विचार</p>
+<p>309</p>
+<p>योग केष्ठां उत्पन्न झाले</p>
+<p>390</p>
+<p>गत आणि वर्तमान वर्ष</p>
+<p>309</p>
+<p>सुक्ष्म नक्षत्रे, गर्गपद्धति, ब्रह्मसिद्धांत-</p>
+<p>कलिकाल, सप्तर्षिकाल,</p>
+<p>ৰিক্স-</p>
+<p>पद्धति</p>
+<p>303</p>
+<p>मकाल</p>
+<p>निरनिराव्या प्रांतांतील पंचांगें</p>
+<p>400</p>
+<p>चेटि</p>
+<p>खिस्तीसन,</p>
+<p>থাককাল,</p>
+<p>800</p>
+<p>तीन पक्ष ...</p>
+<p>( कलचुरि ) काल</p>
+<p>308</p>
+<p>ग्रंथार्चे</p>
+<p>कोणत्या प्रांतांत कोणत्या</p>
+<p>गुप्तकाल, बलभिकाल,</p>
+<p>हिजरी</p>
+<p>प्राधान्य</p>
+<p>सन, बंगाली सन</p>
+<p>304</p>
+<p>नवीं पंचांगें...</p>
+<p>बिलायती सन, अमली</p>
+<p>केरोपंती अथवा पटवर्धनी</p>
+<p>फसली सन</p>
+<p>308</p>
+<p>दग्गणित पंचांग (रघुनाथाचार्य) ४०५</p>
+<p>सुरसन, हर्षकाल, मगी सन, कोछ-</p>
+<p>बापदेव यांचे पंचांग ...</p>
+<p>मकाल ( परशुरामकाल ) 📖 ३७७</p>
+<p>दुसरीं सूक्ष्म निरयन पंचांगें</p>
+<p>YOS</p>
+<p>नेवारकाल, चालुक्यकाल, सिंह-</p>
+<p>सायनपंचांग</p>
+<p>संवत, लक्ष्मणसेनकाल ...</p>
+<p>306</p>
+<p>पंचांगशोधनविचार</p>
+<p>इलाही सन, राज्याभिषेकशक</p>
+<p>अयनांशविचार<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">7</a></sup></p>
+<p>जातकस्कंधदृष्ट्या विचार सायननिरयन या मानांचें</p>
+<p>माह्या-</p>
+<p>23.0</p>
+<p>उत्तम माह्य मार्ग</p>
+<p>• ग्राह्यत्व तार्किकदृष्ट्या विचार ...</p>
+<p>496</p>
+<p>दुसरा मार्ग ...</p>
+<p>739 ऐतिहासिकदृष्ट्या विचार</p>
+<p>896</p>
+<p>तिसरा मार्ग</p>
+<p>880 धर्मशास्त्रदृष्ट्या विचार ...</p>
+<p>429</p>
+<p>नवीन यंथ पाहिजे</p>
+<p>449 शंकासमाधानें</p>
+<p>(३) त्रिप्रश्नाधिकार ... सायनाने तारा चुकतील, चेत्रादिसंज्ञा</p>
+<p>(8)(4) चंद्रसूर्यग्रहणाधिकार</p>
+<p>YY 3</p>
+<p>्अन्वर्थ होणार नाहींत</p>
+<p>(६) छायाधिकार निरयनानें ऋतु चुकतील, नक्षत्रेही</p>
+<p>( ७ ) उदयास्त ( दर्शनादर्शनें ) ...</p>
+<p>YYY</p>
+<p>चुकतात</p>
+<p>कालांश</p>
+<p>YYE. चेत्रादि संज्ञा योगिक नाहींत</p>
+<p>420</p>
+<p>विशेष गोष्ट</p>
+<p>YY6 तोडजोड ...</p>
+<p>725</p>
+<p>(८) शृंगोन्नति 👘</p>
+<p>YYY. आणसी शंकासमाधानें...</p>
+<p>(९) यहयुति(१०) भषहयुति</p>
+<p>840 प्रमाणांची नुलना, सिद्धांत</p>
+<p>740 संपाताचे पूर्ण अमण ...</p>
+<p>योगतारांच धुवाभिमुख भोगशर</p>
+<p>۲42 वर्षारंभ एक एक महिना मार्गे आण-</p>
+<p>योगतारांचे कदंबामिमुख भोगशर</p>
+<p>YYY</p>
+<p>ण्याचा मार्ग ...</p>
+<p>नक्षत्रतारासंख्या</p>
+<p>840 तो परंपरागत नाहीं ...</p>
+<p>नक्षत्रयोगतारा</p>
+<p>849</p>
+<p>लोकमान्य धर्मशाखसम्मत नाहीं,</p>
+<p>तारास्थितिपञ्चके</p>
+<p>नाहीं</p>
+<p>नक्षत्रांची ओळब ... धर्मशास्त्र फिरवार्वे कोणी !</p>
+<p>नक्षत्रपद्धतीचें मुळ ... व्यावहारिकदृष्ट्या विचार</p>
+<p>(११) महापात</p>
+<p>۲٤६</p>
+<p>२ संहितास्कंध.</p>
+<p>राजमार्नंड, विवाहवृंदावन, संहिताविषय</p>
+<p>... ૪૬૭ मुहूर्तग्रंथ व त्यांतले विषय</p>
+<p>विवाहपटल, मुहूर्ततत्त्व ... ४७१</p>
+<p>... YES शुभाशुभत्वाचें बीज, मुहूर्ताची आव-</p>
+<p>विवाहपटल, ज्योतिषदर्पण ... ४७२</p>
+<p>... 400</p>
+<p>श्यकता</p>
+<p>मुहूर्तमार्तेड, तोडरानंद, मुहूर्त- मुहर्तगंथांचा इतिहास ...</p>
+<p>700</p>
+<p>चिंतामणि, मुहूर्तचूडामणि,</p>
+<p>रत्नकोश, रत्नमाला</p>
+<p>200</p>
+<p>ज्योति-</p>
+<p>ज्योतिर्विदाभरण,</p>
+<p>मुहूर्तकल्पद्रुम,</p>
+<p>मुहूर्त-</p>
+<p>803</p>
+<p>माला</p>
+<p>र्निबंध yur</p>
+<p>मुहूर्तगणपति,</p>
+<p>मुहूर्तद्वीपक,</p>
+<p>YUĘ</p>
+<p>संवन्सरफल...</p>
+<p>मुहूर्तसिंधु, विद्वज्जनवछभ ४७४.</p>
+<p>YUE</p>
+<p>अद्भुतसागर, ब्यवहारप्रदीप...</p>
+<p>204</p>
+<p>शकुन</p>
+<p>३ जातकस्कंध. रूक्षण, कुंडलीचें वर्णन</p>
+<p>464</p>
+<p>नाडीग्रंथ, यवनाचार्य</p>
+<p>800 ग्रहांशीं मनुष्यांचा संबंध</p>
+<p>बृहज्जातकापासून आजपर्थ- बाबाजी काशिनाथ पटवर्धन</p>
+<p>864</p>
+<p>तचे ग्रंथ</p>
+<p>202 मनुष्यांमनुष्यांचा संबंध</p>
+<p>860</p>
+<p>YCC</p>
+<p>केरलमत</p>
+<p>460 जातकशास्त्र</p>
+<p>166</p>
+<p>प्रश्न जातकशास्त्राचा इतिहास</p>
+<p>रमल ( पाशकविद्या. )...</p>
+<p>800 जातकग्रंथांचा इतिहास</p>
+<p>463</p>
+<p>स्वन्न इत्यादिक</p>
+<p>868</p>
+<p>463</p>
+<p>·पाराशरी</p>
+<p>465</p>
+<p>নাসিক</p>
+<p>YEY</p>
+<p>जेमिनिसूत्र, भृगुसंहिता</p>
+<p>उपसंहार.</p>
+<p>रोमक टालमीहून प्राचीन</p>
+<p>400 भारतीय ज्योतिषांत परकीय</p>
+<p>काय</p>
+<p>पांचही टालमीहून प्राचीन</p>
+<p>400</p>
+<p>आहे 1</p>
+<p>मेषादि संज्ञा</p>
+<p>490 नक्षत्रपद्वति बाबिलोनची नव्हे</p>
+<p>ग्रीकांपासून आम्हीं काय घेतलें ! ...</p>
+<p>499 युरोपियनांचे अभिषाय...</p>
+<p>आमचे स्वतंत्र प्रयत्न ...</p>
+<p>494</p>
+<p>494</p>
+<p>कोलबुकर्चे मत</p>
+<p>सिद्धांतस्थापनाकाल</p>
+<p>498</p>
+<p>290</p>
+<p>व्हिटनेचें मत ...</p>
+<p>496</p>
+<p>संहिता<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">8</a></sup></p>
+<p>... ५२५ सुचीपत्र ...</p>
+<p>इतर</p>
+<p>५२९ ज्योतिषयथ</p>
+<p>... 425</p>
+<p>इतर मंथकार ...</p>
+<p>संस्कृत भार्षेतले</p>
+<p>... 425</p>
+<p>इतर व्यक्ति, लोक इत्यादि... ५४८</p>
+<p>संस्कृतेतर भाषांतील</p>
+<p>... 430</p>
+<p>स्थळें ज्योतिषग्रंथकार</p>
+<p>... 436</p>
+<p>या देशांतील</p>
+<p>संस्कृत भार्षेतले</p>
+<p>... 430</p>
+<p>परदेशांतील</p>
+<p>... 440</p>
+<p>इतर भाषांतले</p>
+<p>... 483 इतर ग्रंथ</p>
+<p>विषयानुसार सूची</p>
+<p>... 440</p>
+<p>... 484</p>
+<p>संक्षेपांचे अर्थ, ऋ. सं. १०.६८.१० = ऋग्वेद्संहिता मंडल १० वें, सुक्त ६८ वें ऋचा १० वी. ते. सं. ७. ५. ६ = तै।त्तिरीयसंहिता अष्टक (कांड) ७ वा, मपाठक ५ वा,</p>
+<p>अनुवाक ६ वा. पुढें आणसी अंक असल्यास तो पन्ना-</p>
+<p>शीचा समजावा.</p>
+<p>= वाजसनोचिसंहिता अध्याय १२ वा कंडिका १० वी. वा. सं. १२.१०</p>
+<p>= ऐतरेय ( बह्वच ) बाह्मण अध्याय ६ वा खंड २ रे. खंडाचा ऐ. बा. ६.२</p>
+<p>अनुक्रम ज्या त्या अध्यायाचा निराळा घेतला आहे. ते. बा. २०३०२</p>
+<p>= तेैोत्तिरीय बाह्मण अष्टक ( कांड ) दुसरा, भपाठक ३ रा.</p>
+<p>अनुवाक २ रा. यापुढें अंक असल्यास दशकाचा आहे.</p>
+<p>= अथर्वसंहिता, कांड नववें. सूक्त सहावें मंत्र शेचाळिसावा. લાયા સં. ૧∙૬•૪૬ शत. वा. २.१-३.१ = शतपथ बाह्मण, कांड दुसरें, अध्याय पहिला, बाह्मण तिसरें,</p>
+<p>कंडिका पहिली. तां. वा. ५.१०.३ = तांड्य वाह्मण अध्याय पांच्या खंड दहार्थे, मंत्र दुसरा. इतर संक्षेप सहज समजण्यासारखे आहेत.</p>
+<p>भारतीय ज्योतिःशास्त्र</p>
+<p>अथवा भारतीय ज्योतिबाचा प्राचीन आणि अर्वाचीन</p>
+<p>इतिहास.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0060.jpg" alt="Page 60 of the scan: a picture, a plate or a page with little text." loading="lazy" width="545" height="904">
+<figcaption><strong>Scan page 60.</strong> Page 60 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0061.jpg" alt="Page 61 of the scan: a picture, a plate or a page with little text." loading="lazy" width="545" height="904">
+<figcaption><strong>Scan page 61.</strong> Page 61 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 50–61 of the <a href="https://archive.org/details/in.gov.ignca.27527">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p50-1">
+<p>पहिला ऋत् सूर्याचे सात अश्व सूर्य एकच ...</p>
+<p>ज्ञत्वारं भ उषा एकच ...</p>
+<p>मास</p>
+<p>मध्वादिक आणि चैत्रादिक नावें पृथ्वचिं गोलत्व आणि निराधारत्व ...&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>सोरमास दिवसरात्र ...</p>
+<p>पूर्णिमान्त आणि अमान्त मास कालमानें</p>
+<p>प्रवापरपक्ष ... कल्प</p>
+<p>दिवस युग</p>
+<p>शुक्ररुणपक्षांतील दिवसांची आणि युग शब्दाचा ज्योतिषांतला सामान्य</p>
+<p>राजीची नर्वि</p>
+<p>अर्थ रचनाकाल থ্যমকান্ত स्थल वार, यह अयनचलन ... তানক यगांतील सौरमास इत्यादि उत्पात 900 पंचांग&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>कल्पसूत्रें</p>
+<p>900 वेदांगज्योतिषपद्धतीचें स्वरूप</p>
+<p>आश्वलायनसूत्र तींतील चु≆ा आाणि</p>
+<p>पारस्करसूत्र, इतर सूत्रें</p>
+<p>909 तिचा मकार&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>निरुक ....</p>
+<p>902 अपपाठ, प्रधानपाठ&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-3">
+<p>पाणिनीय व्याकरण ...</p>
+<p>903 चंद्रसूर्याच्या गति,</p>
+<p>त्या</p>
+<p>प्रकरण दुसरें-स्मृतिमहाभारत. मध्यम</p>
+<p>मनुस्मृतींतील युगपद्धति इत्यादि मास अमांत ...</p>
+<p>903 पहिलें नक्षत्र ...</p>
+<p>याज्ञवल्क्यस्मृतींतील, वार,</p>
+<p>युगप- अंकगाणित</p>
+<p>द्वति इत्यादिक&#160;<a class="footnote-backref" href="#fnref:p51-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>ग्रंथ १८१</p>
+<p>श्रीधर</p>
+<p>... 225</p>
+<p>प्रसार</p>
+<p>963</p>
+<p>महावीर ( सुमारें शक ७७५ )</p>
+<p>230</p>
+<p>शब्दयोजना; श्रीज</p>
+<p>968</p>
+<p>द्वितीय आर्यभट ( म्रुमार शक</p>
+<p>प्रमेर्ये</p>
+<p>964</p>
+<p>230</p>
+<p>सोमसिद्धांत ...</p>
+<p>अंकसंज्ञा</p>
+<p>966</p>
+<p>232</p>
+<p>भगणादि मार्ने...</p>
+<p>वसिष्ठसिद्धांत ...</p>
+<p>233.</p>
+<p>900</p>
+<p>पाराशरसिद्धांत ...</p>
+<p>233</p>
+<p>निरनिराळे वसिष्ठसिद्धांत</p>
+<p>900</p>
+<p>बलभद्र ...</p>
+<p>रोमशासिद्धांत ...</p>
+<p>966</p>
+<p>भटोत्पल ( शक ८८८ )</p>
+<p>... २३४</p>
+<p>्शाकल्योक्त ब्रह्मसिद्धांत</p>
+<p>966</p>
+<p>चतुर्वेद पृथुद्करवामी</p>
+<p>... 336</p>
+<p>श्रीपति (शक ९६१)</p>
+<p>965</p>
+<p>काल</p>
+<p>230 इतरांहून विशेष ... 205 पद्मनाभ (शक सुमारें १३२०)... 244 হৃত্য ( হাক ৭৭৬৭ ) ... 250 दामोद्र (शक १३३९) 244 रत्नकंठ ( शक १५८० ) ... 259 मकरंद ( शक १४०० ) ... 240 ... 259 केशव ( शक सुमारें ११६५ ) विद्रुण ... 240 जटाधर ( शक १६२६ ) केशव (शक १४१८) २५८ ... 352 याचे वेध ं ... दादाभट (शक १६४१) २५८ गणेशदेवज्ञ (शक १४४२) जयसिंह (शक १६५०) .... २९२ ... २५९ विशेष ... 253 રદ્વ वेधशाळा 🚬 🚥 शंकररुत बेष्णवकरण (श. १६८८) २९५ ग्रहशुद्धि 💀 🚥 २६२ मणिरामकृत महगणितचितामणि कल्पद्रमुक्ररण ... ··· 564 ( श. १६९६ ) लक्ष्मीद्रास ( शक_ १४२२ ) 250 बह्यसिद्धांतसार (श. १७०३) ... २९६ ज्ञानराज ( शक .१.४२५ ) ... 280 मथुरानाथ (श. १७०४) ... २५७. सूर्य (जन्म शक १४३०) 209 चिंतामणि (जन्मशक सुमारें १६५८) २९७ ... २७२ अनंत ( शक १४४७) राघव (श. १७३२)... ... २९७ ... २७३ ढंढिराज ... शिवकृततिथिपारिजात (श. १७३७) २९८ अनंत (शक सुमारें १४८०) ... 202 ... २९८ दिनकर ... ( থাক ৭শবশ ) २७६ यज्ञेश्वर ( वाबा जोशी रोडे ) ... 255 305 रघनाथ (शक १४८७)&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>( शिवाजीचा ) ... 305 सायननिरयनपंचांगस्वरूप शके १८०० या वर्षीं निरनिरा- ग्रहास्थिति कोणस्याही पद्धतीर्ने</p>
+<p>शुद्ध ळ्या कालांचीं वर्षे 360</p>
+<p>साधेल चांद्रसीरमानें महलावनी इत्यादि पंचांगांची नास्त- 369 वर्षारंभ ...</p>
+<p>ৰিক चुकी 306 नक्षत्रचकारंभ&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>409</p>
+<p>बर्जेसचें मत 🐽</p>
+<p>410</p>
+<p>जातकस्कंध</p>
+<p>थीबोचें मत ...</p>
+<p>404</p>
+<p>यावनी संज्ञा</p>
+<p>496 बरील मतांचें परीक्षण ...</p>
+<p>पूर्वापरविचार</p>
+<p>५२०</p>
+<p>५०६</p>
+<p>पुढील कर्तव्ये</p>
+<p>423</p>
+<p>406 गणितस्कंध...</p>
+<p>400 रोमकाहून इतर सिद्धांत प्राचीन&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: पहिल्या आवृत्तीची प्रस्तावना">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+पहिल्या आवृत्तीची प्रस्तावना
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: उपोद्धात">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+उपोद्धात
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

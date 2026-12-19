@@ -1,0 +1,851 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-in-ernet-dli-2015-546365-text/chapter-13.html">
+<link rel="prev" href="chapter-12.html">
+<link rel="next" href="chapter-14.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. मकरण पहिला-नवतत्व - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. मकरण पहिला-नवतत्व
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sri Siddhanta Siromani (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धांत शिरोमणि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धान्त शिरोमणि-प्रथम खंडंः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+हितीय खंड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रकरण पहिला-अतलक स्तेत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. मकरण तिसरा-पद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. प्रकरण चौथा ॥ स्तवन ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रकरण पांचवा-लावणी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. प्रकरण-छड्डा-होरी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. प्रकरण सातवा-व्याख्यान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीय खंडः॥
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. मकरण पहिला-नवतत्व
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-13.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. मकरण पहिला-नवतत्व
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 मकरण पहिला-नवतत्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रकरण दूसरा-लघंढक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. प्रकरण तीसरा-भवनदार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. मकरण पांचवा-विमानिकद्वारा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. मकरण उहा-गुणठाणाहार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मकरण छेवा-गणवागादार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. मकरण सातवां-पदवीटार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. प्रकरण दसवा-रुपी अरुपी दार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. प्रकरण इग्यारवा-सो वोलनो वासठियो॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. प्रकरण वारवा-९८ वोछनो वासठीयो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. प्रकरण तेर्वा-योगको वासठियो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. प्रकरण चवदवां-४३ वोलकी अल्पाबहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. प्रकरण सोलवा ६२ बोलकी अल्पावहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. प्रकरण सतरवा दिसाणुवाई
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. मकरण अहारवां-लद्धी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. प्रकरण एकोणीसवां-कायस्थित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. प्रकरण वीसवा-गतागत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. प्रकरण एकवीसवॉ-संजया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. प्रकरण याचीसग्रा-नियता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. रकरण देवीसवा-पच ग्रमति तीनग्रप्तीनो स्वरुप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. चोवीसग-टस आगक यंत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. मकरण पंचीसवा–इद्रियद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. प्रकरण छन्वीसवा सम्यक्तव स्वरूप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. प्रकरण सत्तावीसवा-प्रमाणबोध॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. मकरण अहोपीसवा-चौँल घेॉछनी छड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. प्रकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. प्रकरण एकतीसवा-५६३ जीवके / मेढनी चर्चा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ मुनिवरेष्वभ्यर्थना ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+(अथ शुद्धि पत्रम्)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 मकरण पहिला-नवतत्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-">Chapter 8: मकरण पहिला-नवतत्व<a class="headerlink" href="#chapter-8-" title="Permanent link">&para;</a></h1>
+<h2 id="81-">8.1 मकरण पहिला-नवतत्व<a class="headerlink" href="#81-" title="Permanent link">&para;</a></h2>
+<p>॥ अथ जीवना नव मेद ॥</p>
+<p>प्रथवी ॥ १ ॥ अप ॥ २ । तेत्र ॥ ३ ॥ वाउ ॥ ४ ॥ वन- स्पति ॥ ५ ॥ वेइंडिय ॥ ६ ॥ तेइंडिय ॥ ७ ॥ चडर्सिटिय ॥ ८ ॥ पर्चेडिय || ९ ॥</p>
+<p>॥ अथ जीवना दश मेद ॥</p>
+<p>एकेंद्रिय ॥ १ ॥ वेडद्रिय ॥ २ ॥ तेडद्रिय ॥ ३ ॥ चडरिंद्रिय ॥ ४॥ पंचेंद्रिय ॥ ५ ॥ ए ५ ना अमजाप्ता । अने । मजाप्ता । एव दश भेद जाणवा ॥ १० ॥</p>
+<p>॥ अथ जीवना इग्यारे मेद ॥</p>
+<p>एकेंद्रिय ॥ १ ॥ नेटटिय ॥ २ ॥ तेडद्रिय ॥ ३ ॥ चडरिंद्रिय ।। ४ ॥ नारकी ॥ ५ ॥ तिर्यच ॥ ६ ॥ मनुष्य ॥ ७ ॥ भवनपति ॥ ८ ॥ वाणध्यतर ॥ ९ ॥ ज्योतिषी ॥ १० ॥ वैमानिक ॥ ११ ॥</p>
+<p>।) अथ जीवना वारा भेद ।।</p>
+<p>प्रथमी काय ॥ १ ॥ अपकाय ॥ २ ॥ तेडकाय ॥ ३ ॥ वाड- काय ॥ ४ ॥ वनस्पति काय ॥ ५ ॥ त्रसकाय ॥ ६ ॥ ए ६ अप- जाप्ता । ने मजाप्ता ॥ एव वारा भेद जाणवा ॥ १२ ॥</p>
+<p>॥ अथ जीवना तेरा मेद ॥</p>
+<p>कुप्ण छेशी ॥ १ ॥ निल छेशी ॥ २ ॥ कापुत छेशी ॥ ३ ॥ तेजुले जी ॥ ४ ॥ पदा छे बी ॥ ५ ॥ शुकल छे जी ॥ ६ ॥ ए ६ अभजाप्ता । अने । मजाप्ता । एव ॥ १२ ॥ अने ॥ एक अछेशी 11 एव 11 १३ 11</p>
+<p>॥ अथ जीवना चवदा सेद ॥</p>
+<p>सूक्ष्म एकेंद्रियनो अमजासो ॥ १ ॥ ने मजासो ॥ २ ॥ वादर एकेंद्रियनो अश्रजाप्तो ॥ ३ ॥ ने श्रजाप्तो ॥ ४ ॥ वेइद्रियनो अभजासो ॥ ५ ॥ ने भजासो ॥ ६ ॥ तेईद्रियनो अमजासो ॥ ७ ॥ ने प्रजाप्तो ॥८॥ चडरिंद्रियनो अभुजाप्तो ॥९॥ ने प्रजाप्तो ॥१०॥ असंजी पर्चेद्रियनो अश्रजाहो ॥ ११ ॥ ने मजाहो ॥ १२ ॥ सज्ञी पर्चेद्रियनो अप्रजाप्तो ॥ १३ ॥ ने म्रजाप्तो ॥ १४ ॥ एव ज़घन्य जीवना चवदा भेट जांणवा 🏽</p>
+<p>॥ अथ उत्कृष्टा जीवना पांचसो त्रेसट ( ५६३ ) भेट कहे छे ॥ तेमा नारकीना १४ भेट ॥ तिर्यचना ४८ भेट ॥ मनुप्यना ३०३ भेद ॥ देवताना १९८ भेड ॥ एव सर्व मिली (५६३) भेड জাঁগৰা ॥</p>
+<p>।। हिवे नारकीना १४ भेद कहे छे ॥</p>
+<p>।। सात नारकीकें नाम ॥</p>
+<p>रत्नप्रभा॥ १॥ सर्कर प्रभा॥ २॥ वाळु प्रभा॥ ३॥ पक भगा ॥ ४ ॥ धूम्र भभा ॥ ५ ॥ तम मभा ॥ ६ ॥ तमातम मभा ॥ ७ ॥</p>
+<p>अर्थ ॥ रत्नमभा किसको कहिये ॥ पेहली नारकीमें १६००० योजनको १ एक रत्नकरड हैं ॥ जिसकी प्रभा पडती है । जिसको<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">1</a></sup> जिसको धुम्रमभा कहते हैं ॥ उठीमें अधारा है । जिसको तममभा कहते हैं॥ सांतवीमें महान अधारा है । जिसको तमातम भभा कहते हैं ॥ ये सात नारकीना अमजाप्ता अने मजाप्ता ॥ एव चौटां भेट জাদাৰা ॥</p>
+<p>॥ अथ सात नारकीनो यत्र करी नाम गोतादि दिसाते है ॥</p>
+<p>नारकी-नारकी-</p>
+<p>नारकीना नाग्कीना नारकी</p>
+<p>नारकी नाम</p>
+<p>रा पा-राआं- नरका वासा</p>
+<p>गोत्र</p>
+<p>पिंह</p>
+<p>तरा</p>
+<p>यदा</p>
+<p>रतन ममा १८००००</p>
+<p>2000000</p>
+<p>चमा</p>
+<p>सर्कर मभा १३२०००</p>
+<p>2400000</p>
+<p>बसा</p>
+<p>मीला</p>
+<p>चान्द्र ममा १२८०००</p>
+<p>8400000</p>
+<p>अंजना</p>
+<p>पक्त प्रभा १२००००</p>
+<p>8000000</p>
+<p>अरीवा</p>
+<p>धम्र ममा ११८०००</p>
+<p>300000</p>
+<p>९९९९५</p>
+<p>मध्या</p>
+<p>तम मभा ११६०००</p>
+<p>माधवती तमातमग्रमा १०८०००</p>
+<p>नयी</p>
+<p>॥अथ तिर्यचना ४८ मेट कहे छे॥</p>
+<p>षेइद्रियना २ भेट ॥ अप्रजाप्ता १ प्रजाप्ता २ ॥ तेइट्रियना २ भेट।। अमजाप्ता १ मजाप्ता २ ॥ चउर्रिट्रियना २ भेद ॥ अमजात्ता १ मजाग्ता २ ॥ पत्र ६ ॥</p>
+<p>॥ अथ पंचेंद्रियना २० मेद कहे छे॥</p>
+<p>जिस्का सूल भेद २ । समूर्छिंग (१) गर्मेज (२) गर्भेजरा- मूल भेद(५)जलचर(१)स्थलचर (२)खेचर (३)उर्पर (४) भुजपर (५)</p>
+<p>(१) जलचर किसको कहिये ॥ जलमे उपजे ते जलचर । कच्छ । मच्छ । इत्यादि अनेक नांम जाणवा ॥</p>
+<p>(२) स्थलचर किसको कहिये॥ प्रथ्वीपर चाले ते स्थलचर ॥ जिसका ४ भेद ॥ गंडी पदा । सनह पदा ॥ गंडी पदा ते गेंडा हाथी ममुख अनेक नाम जाणवा ॥ सनह पटा ते सिंह-श्वान प्रमुख अनेक नाम जाणवा ।।</p>
+<p>इखरा॥ दुखरा॥ इग्ररा ते अश्व-खर और खचर इत्यादि ॥ दुखरा ते गाय-भेस-वैल-मृग इत्यादि अनेक नाम जाणवा ॥</p>
+<p>(३) खेचर किसको कहिये ॥ आकाशमे चाले ते खेचर ॥ जिसका चार भेद ॥ रोम पत्नी ॥ १ ॥ चर्म पत्नी ॥ २ ॥ सम्रग पखी॥ ३ ॥ वितत पखी॥ ४ ॥</p>
+<p>रोमपखी ते रोमवाली पांखां ॥ सुप्रटो-मैना-कोयल-हस चिडी-कमेडी-इत्यादि अनेक नाम जाणवा ॥</p>
+<p>चर्मपर्खी ते चामडारी पांखा ॥ वागल-चमचेड इत्यादि अ- नेक नाम जाणवा ॥ सम्रग पंखी ते डावाराडकणा सरीखी पाखा ॥</p>
+<p>विततपखी ते अरहियारी ताडियां सरिली पालां ॥ अढाई<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">2</a></sup></p>
+<p>(४) उरपर किसको कहिये॥ पेटसे चाले से उरपर ॥ उरपरमे सर्प इत्यादि जाणवा ॥</p>
+<p>( ५ ) गुजपर ते भुजासे चाले ॥ मुजपरमे नैालिया-फिर- कांटिया-कोल-गुसा इत्यादि जाणवा ॥ ए पांच सन्नी-पांच असन्ती॥ इनका अप्रजाप्ता अने प्रजाप्ता ॥ एव २० ॥</p>
+<p>॥ अथ गर्केदियना २२ मेद कहे छे ॥</p>
+<p>पृथ्वी कायमा ४ भेद ॥ सूल्म १ ॥ अने वादर २ ॥ अम- जाप्ता ३ ॥ मजाप्ता ४ ॥ अपमण्यन्ता चार मेद ॥ सूक्ष्म १ ॥ वादर २ ॥ अमजाप्ता ३ ॥ मजाप्ता ४ ॥ तेउकायना चार भेद ॥ सूक्ष्म १॥ बादर २ ॥ अमज्यप्ता ३ ॥ मजाप्ता ४ ॥ बाटकायना चार भेद ॥ सस्य १ ॥ वादर २ ॥ जमजाप्ता ३ ॥ मजाप्ता ४ ॥ वनस्पति कायः ना छे मेद ॥ सूक्ष्म १॥ साधारण २ ॥ अने मत्येक ३ ॥ ए तीनोका अमजाप्ता अने मजाप्ता ॥ एवं सर्व मिली तिर्यचना ४८ भेद जाणवा ॥</p>
+<p>॥ अथ मनुष्यना ३०३ मेद कहे छे ॥ ll १५ ॥ कर्म भूमिना गतुष्य || ३० ॥ अकर्मभूमिना मतुष्य ॥ ५६ ॥ अंतरद्वीएना मनुष्प ॥ एव ॥ १०१ ॥ क्षेत्रना गर्भेज मनुष्यना ॥ अप्रजासा ने प्रजासा ॥ एवं ॥ २०२ ॥ ने एकसोने एक क्षेत्रना सप्रुळिंग मनुष्यना अमजाप्ता ।। एव ।। ३०३ ॥ भेट मनुष्यना ।। दिवे कर्म भूमि ते कहने कहिये ॥ असी॥ १ ॥ मसी ॥ २ ॥ कृषी ॥ ३ ॥ प् ३ मका- विदेह । एव ॥ १५ ॥ ते कर्म स्ट्रीग किहा छे ॥ एकलाख योजननो जंबुद्विप छे ॥ तेहमां ॥ १ ॥ भरत ॥ १ ॥ उरवर्त ॥ १ ॥ महाविदेह ए ३ क्षेत्र कर्म भूमिना जबुद्विपमां छे ॥ तेहने फरतो ॥ वे लाख योजननो लवण समुद्र छे ॥ तेहने फरतो चार लाख योजन- नो धातकी खडद्विप छे ॥ तेहमां ॥ २ ॥ थरत ॥ २ ॥ इरवत ॥२॥ महाविदेह छे ॥ तेइने फरतो ॥ ८ ॥ लाख योजननो । कालोदधि सम्रद्र छे ॥ तेहने फरतौ ॥ ८ ॥ लाख योजननो । अर्ध पुष्करद्विप छे ॥ तेहमां ॥ २ भरत ॥ २ इरवर्त ॥ २ महाविदेह छे ॥ एव । उ दु ॥ १२ ॥ ने ॥ ३ ॥ पनर कर्म शृमिना मनु य कबा ॥ इवे ३० अ- कर्म भूमिना मनुष्य कहे छे ॥ अकर्म भूमि ते केहने कहिये ॥ ३ कर्म रहित दश मकारना कल्पटक्षे करीने जीवे तेहने अकर्म अमिना मनप्य कहिये ॥ ते केटला छे ॥ ५ ॥ हेमवय ॥ ५ ॥ हिरणवय ॥ ५ ॥ इरिवास ॥ ५ ॥ रमकवास ॥ ५ ॥ देवकरु ॥ ५ ॥ जुतर कुरु ॥ एव ॥ ३० ॥ इवे जंबुद्विपमा ॥ १ हेमत्रय ॥ १ हिरणत्रय ॥ १ हरिवास ॥ १ रमकवास ॥ १ देनकुरु ॥ १ ज़तर कुरु ॥ एव ॥६॥ क्षेत्र जबुद्विपमां छे ॥ धातकि खडमां वे वे जाणवा ॥ एवं ॥ १८ ॥ अर्द्ध पुष्कर द्विपमा वे वे जाणवा ॥ एवं ॥ ३० ॥ अर्क्तम भूमिना मनुष्य कह्या ॥ इवे छपन अंतरद्विपना मनुष्य कहे छे ॥ जंतुद्विप- ना भरत क्षेत्रनि मर्यादानो करणहार ॥ जुल हिमनत नामा पर्वत छे ॥ ते पीछा सोनामय छे ते सो योजननो उचो छे ॥ सो गाउनो उंडो छे ॥ एक इनार वावन योजनने वारे कलानो पहोलो छे ॥ चोविश इजार नवर्शे वत्रिश जोजननो लांवो छे ॥ तेहने पूर्व पश्चिमने छेहडे वे वे डाढा निकली छे ॥ एकेकि डाढा चोराशीशं-चाराशी- जें जोजननी झाझेरी छावी छे ॥ ते एकेकि ढाढा उपरे ॥ सात-सा- त अतरदिया छे॥ ते अतरदिया किहा छे ॥ जगतिना कोट थकी ॥ ३०० ॥ जोजन खवण सग्रदमा जाइये ॥ तिवारे पहेछो अतर दियो आने ॥ ते ॥३००॥ जोजननो लागे ने पहोलो छे ॥ तिहायी 11 ४०० ॥ जोज्न जाइये II तिवारे तिजो अंतगद्वियो आवेते ॥ ४००॥ जोजन्तनो लागो ने पहोनो छे ॥ तिहांयि ॥ ५०० ॥ जो- जन जाइये तिरारे ॥ निजो असरदियो आवे ॥ ते ॥ ५०० ॥ जो- जननो लावो ने पहोलो छे ॥ तिहाथि ॥ ६०० ॥ जोजन जाइये तिवारे ॥ चोयो अतरहियो आवे ते ॥ ६०० ॥ जोजननो लानो ने पहोळो छे ॥ तिहाथी ॥ ७०० ॥ जोजन जाइये तिपारे ॥ पांचमो अत्तरद्विपो आवे ॥ ते ॥ ७०० ॥ जोजननो लागो ने पहोळो छे || तिहांथी || ८०० || जोजन जाइये तिरारे || छठो अतरद्विपो आपे ॥ ते ॥ ८०० ॥ जोजननो छांगे ने पहोळो छे ॥ तिहांधी ॥ ९०० ॥ जोनन जाइये तिवारे ॥ सा- तमो अंतरद्विपी आवे ॥ ते॥ ९०० ॥ जोजननो छांनी ने पहोळो छे ॥ एव । सात चोकु ॥ २८ ॥ अतरदिपा जागवा ॥ एमज इराती क्षेत्रनी मर्याद्वानो करणहार शिग्वरी नामा पर्वत छे ॥ ते चुल हिम- यत शरिको जाणनो ॥ तिहा पण ॥ २८ ॥ अतरद्विपा छे ॥ अठाविश दु ॥ ५६ ॥ ,अतरद्विपा जाणवा ॥ अतरद्विपाना मनुष्य ते केहने कहिंगे ॥ हेठे सप्रुद्र छे ॥ अने उपर अवर डाडामा द्विपाना रहेनार छे ॥ माटे अतग द्विपाना मनुष्य कडिये ॥ हिवे ॥ १०१ ॥ क्षेत्रना समुर्छिम मनुत्य ॥ १४ ॥ स्थानकमा उपजे छे ते कहे छे ॥ उचारे मुवाते-वडिनितमा उपजे ॥ १ ॥ पासवणे सुवाते-लघुनितमां उपजे ॥ २ ॥ खेळे सुगते-जललामां' उपजे ॥ २ ॥ सघाणे सुवाते- लिंटमां टपजे ॥ ४ ॥ वते सुवाते-नमनमां ऊपजे ॥ ५ ॥ पीते सुवाते-निला पिला पीतमा उपजे ॥ ६ ॥ पुरुएसुवाते-परुमां उ-</p>
+<p>१-खेखार २-नाकनो मेळ ३-नरसी पजे ॥ ७ ॥ सोणिए सुवाते-रुद्धिरमां उपजे ॥ ८ ॥ सुके सुवाते- विर्यमां उपजे ॥ ९ ॥ सुक पोगल परिसाहिए सुवाते-विर्यादिकना ग्रहल सकाणा ते फिरि भिना थाय तेहमां उपजे ॥ १० ॥ विगय- जीव कलेवरे सुवाते-मनुष्यना कलेवरमां उपजे ॥ ११ ॥ इत्यि प्ररिस सजोगे सवाते-सी प्ररुपना संजोगमां उपजे ॥ १२ ॥ नगर निधमणे सुवाते-नगरनी खालोमां उपजे ॥ १३ ॥ सन्वे सुचेव अम्रुइठाणे मुवाते-सर्व मनुष्य संवधि अशुचि स्थानकेांमां उपजे ॥ १४ ॥ एवं ॥ १०१ ॥ क्षेत्रना समुर्छिम यत्रप्य अमजाप्ता ॥ एव सर्व मिली ॥ ३०३ ॥ भेद मनुप्यना कढा ॥</p>
+<p>॥ हिवे देवताना १९८ मेद कहे छे॥</p>
+<p>मूळ भेद चार ॥ भवनपति (१) वाणव्यतर (२) ज्योतिर्पी (३) विमानिक (४)</p>
+<p>उत्तरमेद (१९८) ते कहे छे:-भवन पतिना दत्त मेद-असर कुमार (१)नाग कुमार (२) सुवर्ण कुमार (३) थांधि कुमार (४) विद्यत क्रमार (५) दीप कुमार (६) उद्धि कुमार (७) दिशा इमार (८) पवन कुमार (९) स्तनित कुमार (१०)</p>
+<p>॥ हिवे १५ परमाधामी कहे छे ॥</p>
+<p>अंचे (१) अंचरसे (२) सामे (३) रुद्दे (४) पिरुद्दे (५) काले (६) महाकाले (७) सबले (८) धनु (९) कुंमे (१०) वाऌ (११) वैतरणी (१२) असिपत्ते (१३) खरस्वर (१४) गहाघोपे (१५) 🔴 ॥ हिंचे सोळे प्रकारके वाणन्यंतर देव कहे छे ॥</p>
+<p>पिशाच (१) भूत (२) यस (३) राक्षस (४) किन्नर (५) किं- पुरुष (६) महोरग (७) गंधर्व (८) आणपन्नी (९) पाणपन्नी (१०) इसीवाई (११) गुईवाई (१२) कदिय (१३) महार्कदिय (१४) फोइड (१५) पयग देव (१६)</p>
+<p>॥ हिवे दस प्रकारके तिर्यक् जंत्रका देव कहे छे ॥</p>
+<p>आण जंभका (१) पाण जमका (२) लयन जमका (३) सयन जंमका (४) वत्य जमका (५) फल जमका (६) पुण्फ जमका (७) फल पुष्फ जभका (८) अमी जमका (९) वीझ जमका (१०)</p>
+<p>॥ हिवे दस प्रकारके ज्योतिषी देव कहे छे ॥</p>
+<p>चंद्रमा (१) सूर्ध (२) ग्रह (३) नक्षत्र (४) तारा (५) ए ५ चर ते अहिडिपमां छे ॥ ने ५ स्थिर ने अहिडिप वाहिर छे ॥ एवं ॥ १० ॥</p>
+<p>॥ हिचे तीन प्रकारके किल्विपि देव कहे छे ॥</p>
+<p>त्रण पलिया ॥१॥ त्रण सागरिया ॥२॥ तेर सागरिया ॥३॥</p>
+<p>।। हिवे नव लोकांतिक कहे छे ॥</p>
+<p>सारस्वत (१) आदित्य (२) विन्हि (२) वरुण (४) गईतो या (५) तोपिया (६) अच्यानाना (७) अगिचा (८) रिहा (९)</p>
+<p>॥ हिवे बारे देवलोक कहे छे ॥</p>
+<p>सुधर्म (१) इत्रान (२) सनत्कुषार (३) याहेंद्र (४) झज्य लोक (५) लतक (६) यहाशुक (७) सहसार (८) आणत (९) भाणत (१०) आरण (११) ~</p>
+<p>II हिवे नव ग्रीवेक कहे छे ।।</p>
+<p>भदे (१) सुभदे (२) सुजाए (३) सुमाणसे (४) थिय दर्शणे (५) सुदर्शने (६) आमोहे (७) सुपडिवद्धे (८) जन्नोधरे (९)</p>
+<p>॥हिवे पांच अनुत्तर विमान कहे छे ॥</p>
+<p>विजय (१) विजयत (२) जयत (२) अपराजित (४) सर्वार्थसिड ( ५ )</p>
+<p>चौदे नारकीना ४८-तिर्यचना ३०३-मनुष्यना १९८-देवता- ना एव सर्व मिली ५६३ जीवना भेद जाणवा ॥</p>
+<p>।। इति जीवतत्व समाप्त ।।</p>
+<p>॥ अथ अजीवतत्व कहे छे ॥</p>
+<p>अजीव किसको कहिये ॥ अजीव जड लक्षण सुख दुखने जाणे नही, साता असाता, वेदे नही, उपयोग रहित, परजा माण रहित, जि- सको अजीनतत्व कहिये ॥</p>
+<p>॥ अजीवतत्वके जगन्य १४ भेद॥</p>
+<p>धर्मास्तिकायका ३ भेद ॥ स्कत्र (१) देश (२) मदेश (३) अवर्मास्तिकायका ३ मेद ॥ स्कथ (१) देश (२) मदेश (३) आका- शस्तिकायका ३ भेट ॥ स्कथ [१] देश [२] मदेश [३] एन [९] दसमो काल ॥ ए (१०) मेद अरुपि अजीवना कथा ॥ हिवे रुपि अजीपना (४) भेद कहे छे ॥ पुझ्छास्तिकायका (४) भेद ॥ स्कथ (१) देश (२) मदेश (३) पग्माणु पुद्रत्र (४) एव ॥ १४ ॥ ं॥ उत्क्रधा अजीवतत्वका ( ४६० ) मेद तेहमा</p>
+<p>( ३० ) मेद अजीव अरूपीना कहे छे॥</p>
+<p>धर्मास्तिकाय-इच्य धर्की एक इच्य (१) क्षेत्रधकी लोक भगाणे (२) काल यकि अनाडि अनंत (३) मादयकि अवर्णे अगंधे--असे-अफ़ासे-अमृतिं [ ४ ] गुणथकि चलल सहाय [ ५ ] अधर्मास्ति काय--द्रव्यथकी एक द्रव्य [ ६ ] क्षेत्रधकि लोक ममाणे [ ७] कालथकि अनादि अनत [ ८ ] भावयकि अवर्णे-अगंधे-अर- से--अफासे--अमृति [ ९ ] गुण थकि स्थिर सहाय [ १० ] आका- शास्ति काग-टब्ययकि-एक द्रव्य [ ११ ] क्षेत्रयकि लोकालोक मपाणे [१२] काल यकि अनादि अनत (१३) भावधकि अप्रणे--अगवे--अरसे--अमृतिं [ १४ ] गुण यकी ॥ अगगहनादान [ १५ ] हिवे काल-द्रव्यथकी अनेक द्रव्य [ १६ ] क्षेत्रयकि-अडिट्रिप ममाणे [ १७ ] काल धकी-अनादि अनत [१८] भावयकि अवर्णे-अगधे-अरसे-अफासे-अमृति [१९] गुण- थकि वर्तना छन्नण [२०] एव ॥ २० ॥ और धर्माहित अप्रगहित आकाम्ति इन तीनेकि तीन तीन भेद अने एक काल एव सर्व पिली अरूपि अजीरना [ ३० ] मेद वादा ॥</p>
+<p>हिवे रूपि अजीवना [ ५३० ] घेड कहे रे॥ [ ४ ] थोळो [ ५ ] एक एक्रेका बर्णमाही वीस चीस भेद लाभे ॥ तें कहे छे ॥ होय २ ग र-पाच ५ रस-पाच ५ सडाण-आठ ८ स्पर्श एव बीस [२०] पचा शों ॥ १०० ॥</p>
+<p>हिवे गथ टोय २ ॥ ते दुर्गथ [१] मुगध [ ^ ` मांही तेवीस तेवीस भेद लाभे-पांच ५ वर्ण,पांच ५ रस, पांच ५ सठाण, आठ ८ स्पर्श एव २३ दु-ठियालीस [ ४६].</p>
+<p>हिवे रस पांच ५-तीखो [१] कडुवो (२) कपायलो [३] खाटो [४] मीठो (५) एकेका रसमाही वीसवीस मेटलामे-पांच ५ वर्ण, दोय २ गंध, पांच ५ सठाण, आठ ८ स्पर्श एवं वीस पचा सो [ १०० ]</p>
+<p>हिवे संठाण पाच ५--परिमडल सठाण (१) वटसंठाण (२) त्रंस सठाण ( ३ ) चौरस संठाण ( ४ ) आयतन सठाण ( ५ ) एके का सटाणमाही वीस वीस भेट लाभे-पांच ५ वर्ण,टोय २ गथ,पाच ५ रस, आठ ८ स्पर्श एव वीस पचा सो ( १०० )</p>
+<p>हिये स्पर्ध ८ आठ -खरखरो (१) सुंहालो (२) हलको (३) भारी (४) उंडो (५) ऊनो (६) छुलो (७) चोपडयो (८) एकेका स्पर्शमाही तेवीस तेवीस भेट लाभे-५ पाच वर्ण, २ दोय गंध ५ पांच रस, ६ छे स्पर्श, ५-पाच सठाण* एवं (२३) तेवीस अहा (१८४)</p>
+<p>एवं सो वर्णना--छिंवालीस गधना--सो) रसना--सो सठाणना</p>
+<p>900 एकसो चौराशी स्पर्शना ए पाचशे तीस [५३०] अजीव रूपीना</p>
+<p>और तीस [३०] अजीव अरूपीना [ जे पूर्व कढ़ा ते ] सर्व मिली</p>
+<p>(५६०) अजीवना भेद, जाणना ॥</p>
+<p>।) इति अजीव तत्व समाप्तम् (२) ||<sup id="fnref:p315-1"><a class="footnote-ref" href="#fn:p315-1">3</a></sup></p>
+<p>प्रण्य तत्व ते दुःखे दुःखे वांगे मुखे मुखे भोगवे जिसको प्रण्य त्तव कडिये ॥</p>
+<p>प्रण्य तत्वके जयन्य नव [९] भेद ते कहे छे:---</p>
+<p>अंच पुचे [१] पाण पुचे [२] लयण पुचे (३) सयण पुचे (४) वत्थ पुन्ने (५) मन पुन्ने [६] वचन पुन्ने [७] काय पुन्ने (८) नम- स्कार प्रजे (९)</p>
+<p>ए (९) नब मेदे पुण्य उपार्जे आर उत्क्रहा (४२) मेदे पुण्य भोगवे ते कहे छेः---</p>
+<p>शाता चेदनीय (१) उच गोत्र (२) मनुष्य गति (३) मनुष्यानु- पूर्व्वी (४) देवतानि गति (५) देवानुपूर्वी (६) पर्चेद्रियनि जाति [७] उदारिक शरिर [८] वैकेय गरिर (९) अहारक शरिर (१०) तैजस शरिर (११) कार्मण शरिर (१२) उदारिकना अग उपांग [१३] बैक्रेयना अग उपांग (१४) आहारकना अग उपांग (१५) वज्लरिपभ नाराच संघयण [ १६ ] समचतरज्ञ सठाण [ १७ ] भुमवर्ण (१८) शुभगध (१९) शुभरस (२०) शुभस्पर्ध (२१) अगुरु ल्रघुनाम (२२) पराघात नाम (२३) उस्वास नाम (२४) आताप नाम (२५) उग्रोत नाम (२६) शुभ चालवानि गति (२७) निर्माण नाम (२८) त्रस नाम (२९) वादर नाम (३०) मजाप्त नाम (३१) मत्येक नाम (३२) स्थिर नाम [३३] शुभ नाम (३४) सीभाग्य नाम (३५) सुस्वर नाम (३६) आदेय नाम (३७) जशो भीतिं नाम (३८) देवतानुं आउपू (३९) मनुष्यनु आउपू (४०) जाणवा ॥</p>
+<p>।। इति प्रण्य तत्व समाप्तम् ।। ३ ॥</p>
+<p>अथ पाप तल कहे छे॥</p>
+<p>पाप तत्व ते सुखे सुखे वाधे और दुःखे दुःखे भोगवे जिसको पाप तत्व कहिये ॥</p>
+<p>पाप तत्वके जघन्य अढारा ( १८ ) मेद.---</p>
+<p>प्रणातिपात (१) मृपावाट (२) अदत्तादान (३) मैधुन (४) परिग्रह (५) क्रोध (६) मान (७) माया (८) लोभ (९) राग (१०) द्वेप (११) कलह (१२) अभ्याख्यान (१३) पैसून्य (१४) परपरि बाद (१५) रति अरति (१६) माया मोसो (१७) मिछार्दसण सछ (१८)</p>
+<p>ए अढारे मकारे पाप ज्यार्जे और उत्कुछा ( ८२ ) मकारे पाप भोगवे ॥ ते कहे छेः---</p>
+<p>मतिज्ञानावरणिय (१) श्रुतज्ञानावरणिय (२) अवभिज्ञानाव- रणिय (३) मनपर्जव ज्ञानावरणिय (४) केवलज्ञानावरणिय [५] दानांतराय (६) लाभांतराय (७) भोगांतराय (८) जपभोगांतराय (९) चीर्यातराय (१०) निड्रा (११) निड्रानिड्रा (१२) मचला (१३) गचला मचला (१४) थीणद्विनिहा (१५) चक्षु दर्शनावरणिय (१६) अच्छु दर्शनावरणिय (१७) अवधि दर्शनावरणिय (१८) केवल दर्शनावरणिय (१९) निच गोत्र (२०) _</p>
+<p>वेदनीय [२१]</p>
+<p>[230]</p>
+<p>'२४] अव्रजा- मिथ्यात्व मोइनिय (२२) [२८] दौर्भाग्य नाम [२९] दुःस्वर नाम (३०) अनादेय नाम [३१] अजशोकीतिं नाम (३२) नरकनि गति [३३] नरकन आउप [३४] नरकानपूर्वी (३५) अनंतानवधि कोन (३६) मान (३७) माया (३८) छोभ (३९) अपचलाणावरणिय क्रोध (४०) मान (४१) माया (४२) लोभ (४३) पश्चखाणावरणिय क्रोध (४४) मान (४५) माया (४६) लोम (४७) सजलनो कोघ (४८) मान (४९) माया (५०) लोभ (५१) हाइय (५२) रति (५३) अरति (५४) भय (५५) शोक [48] दगडा (49) सीबेट (4८) पुरुषवेट [4९] नप्रंसकवेट (६०) तिर्यचनी गति[६१] तिर्यचनी अनुपूर्वी (६२) एकदियपणु (६३) बेइद्रियपूर्ण (६४) तेइद्रियपूर्ण [६५] चडरिंद्रियपूर्ण (६६) अशुभ चालनानी गति (६७) उपघात नामकर्म (६८) अग्रय वर्ण (६९) अग्र- भ गध(७०) अग्रम रस (७१) अग्रम स्पर्ध (७२) ऋगम नाराच सघ- यण ( ७३ ) नाराच संघयण ( ७४ ) अर्द्धनाराच संघयण (७५) किलिका सघयण ( ७६ ) छेबदु सघयण ( ७७ ) निगोह परिगंडल सडाण ( ७८ ) सादियो सठाण ( ७९ ) वामन सठाण ( ८० ) कुन्ज सडाण ( ८१ ) हडक सडाण (८२ ) एव ( ८२ ) .ोट पाप तत्वना जाणवा ॥</p>
+<p>॥ इति पापतत्वं समाप्तम् ॥ ४ ॥</p>
+<p>अथ आश्रव तत्व कहे छे॥</p>
+<p>आश्रम तत्व किसको कहिये ॥ जीवरूपीयो तलाव कर्ष रूपी- 'यो पानी आश्रवरूपी नाला करीनें आवे जिसको आश्रव तत्व कहीये।।</p>
+<p>पिण्पाल्व आश्रव [१] अत्रत आश्रव [,२] मपाट आश्रव गल वत (४१) तिर्थकर नामकर्म ॥ ४२ ॥ एव (४२) भेद प्रण्यना जाणवा ।।</p>
+<p>।। इति पुण्य तत्व समाप्नम् ।। ३ ॥</p>
+<p>अथ पाप तल कहे छे॥</p>
+<p>पाप तत्व ते सुखे सुखे वांधे और दुःखे दुःखे भोगवे जिसको पाप तत्व कहिये ॥</p>
+<p>पाप तत्वके जधन्य अढारा ( १८ ) मेदः---</p>
+<p>भणातिपात (१) मृपावाट (२) अदत्तादान (३) मैथुन (४) परिग्रह (५) क्रोध (६) मान (७) माया (८) लोभ (९) राग (१०) द्वेप (११) कल्डह (१२) अभ्याख्यान (१३) पैशुन्य (१४) परपरि वाद (१५) रति अरति (१६) माया मौसो (१७)मिंजाई सण सङ्घ(१८)</p>
+<p>ए अढारे मकारे पाप उपार्जे और उत्कृष्टा ( ८२ ) मकारे पाप भोगवे ॥ ते कहे छेः---</p>
+<p>मतिज्ञानावरणिय (१) श्रुतज्ञानावरणिय (२) अवधिज्ञानाव- रणिय (३) मनपर्जन ज्ञानावरणिय (४) केवलज्ञानावरणिय [५] दानांतगय (६) लाभांतराय (७) भोगातराय (८) उपभोगातराय (९) चीर्यातराय (१०) निड्रा (११) निड्रानिड्रा (१२) मचला (१३) प्रचला मचला (१४) धीणद्विनिहा (१५) चक्षु दर्शनावरणिय (१६) अचधु दर्शनामरणिय (१७) अवधि दर्शनावरणिय (१८) केवल दर्शनावरणिय (१९) निच गोत्र (२०) अशाता चेदनीय [२१] मिथ्यात्व मोहनिय (२२) स्थावरपणु [२३] सूक्ष्मपणुं [२४] अमजा-</p>
+<p>अथ संवर तल कहे छे॥</p>
+<p>सगर तत्व किसको कहिये ॥ जीवरूपी तलाव, कर्मरूपी पानी. आधर रूपिया नाला करी आवतांने रोके जिसकी सगर तत्व कहिये ॥</p>
+<p>सगर तत्वके जचन्य चीस (२०) भेटा-</p>
+<p>सम्कित सन् [१] व्रतपच्खाण सनर [२] अभमाद सनर (३) अरुपाय सबर (४) शुभजोग सगर (५) मणातिपात-ते जीवकी हिंसा नही करे तो सबर (६) मुपानाद-ते इड नही योछे तो संगर (७) अदत्तादान--ते चोरी नही करे तो सगर (८) मैथुन नही सेवे तो सबर (९) परिग्रह नही राखे तो सबर (१०) श्रो- बेंद्रिय वश करेतो सवर (११) चमुउद्रिय यश करे तो सगर (१२) घाणेंद्रिय बश करे तो सनर (१३) रसेंद्रिय बग करे तो सबर (१४) स्पर्शेंद्रिय वश करे तो सनर (१५) मन वश करे तो सबर (१६) वचन वश करे तो सवर (१७) काया वश करे तो सवर (१८) घड उपगर्ण झयणासे छेवे झयगासे म्रफे तो सवर (१९ सई इसग जयणासे छेचे जयणासे मुके' तो सवर ( २०)</p>
+<p>उल्कण (५७) मेहः---</p>
+<p>इर्पो सुमति (१) भाषा समनि (२) एपगा सुमति (३) आयाण भंडमच निखेरणा सुपति (४) उबार पास वण खेल जल सिंघाण<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">4</a></sup> আश्रव [६] मृपावाद आश्रव [ ७] अदत्तादान आश्रव ८ ] मैरान आश्रव [ ९ ] परिग्रह आश्रव [ १० ] ओर्तेद्रिय वसंन करे तो आश्रव [११] चक्षुइद्रिय वसन करे तोआ- अद्र १९२ ] घार्णेद्रिय वसन करे तो आश्रव [१२ ] रसेंद्रिय वसन करे तो आश्रव [ १४ ] स्पर्वेंद्रिय वसन करे तो आश्रव ( १५) यन वसन करे तो आश्रव [१६] वचन वसन करे तो आश्रव (१७) काय वसन करे तो आश्रव ( १८ ) भड उपगर्ण अज्जयणासे छेवे अज्ञयनासें मेळे तो आश्रव ( १९ ) सुई कुसग अझयणासे छेवे ओर अन्नयणासे मेळे तो आश्रव ( २० )</p>
+<p>उत्कृष्टा (४२) मेदः---</p>
+<p>पांच (५) आश्रव ओर पांच (५) इद्रियके भेद (पूर्व कबा जे) एव दस (१०) क्रोध (११) मान (१२) माया (१३) ं लोभ (१४) और तीन (३) अथुभ जोग ते मन (१५) वचन (१६) काया (१७) और (२५) किया तेइना नांगः--</p>
+<p>कायिया ( १८ ) अधिगरणिया ( १९ ) पाडपिया ( २० ) पारितावणिया (२१) पाणाइ वाईया (२२) आरंभिया (२३) परिग्गहिया ( २४ ) मायावत्तिया ( २५ ) अपचखाणवत्तिर्या ( २६ ) मिडादंशणवत्तिया ( २७ ) दिठीया ( २८ ) प्रुठिया ( २९) पाइचिया (३०) सामतो वणिया (३१) नेसथिया (३२) सहथिया (३३) अणवणिया (३४) विदारणिया (३५) अणाभोगी (३६) अ- णवकंखवतिया (३७) अनापडगी (३८) साम्रदाणी [३९] पेजवतिया [४०] दोसवतियां (४१) इरियावहिया क्रिया (४२) एव (४२) मेद আश्रव तत्वना जाणवा ॥</p>
+<p>॥ इति आश्रव तत्व समाप्तम् ॥ ५ ॥</p>
+<p>निर्जरा तत्वके जघन्य (१२) मेदः-</p>
+<p>अनसण (१) अगोदरी (२) भिक्षाचरी (२) रस परि रयाग (४) कान केंच (५) पडिसलीणया (६) ए ॥६। भेड पाय तपना कया ॥ हिवे ॥ ६ ॥ भेड अन्यतर तपना कहे छे। प्रायधित्त [9] चिनय [6] चेयावच [९] सजाय [१०] ध्यान [११ फाउमगा १२ एव ॥ १२ ॥</p>
+<p>हिवे विस्तार करी निर्जराना मेद कहे छे:-</p>
+<p>[१] अनसण-ते तीन (२) अहार तथा चार [४] अहारके स्याग करे ॥ तिणरा दोय [२] भेद ॥ ईतरिय [१] और आव[२]। ईतरिय--ते उपवासाटि छै-महिने तक तप करे जिणने ईतरिय कहिये ॥ १ ॥ आव-ते जाव जीमतक अहारनो त्याग करे जि णने आव कहिये ॥ २ ॥</p>
+<p>तिणरा (२) मेट ॥ पाटोपगमन (१) भक्त मत्याख्यान (२) पादोपगमन किणने कहिये । पडिया इक्षनी डालनी परे हाले चाले नहीं । जिणरा (२) भेद । व्याघात धकी (१) निरव्याघात धर्फ (२) ॥ व्यायात--ते उपदव उपझ्यां करे (१) निरव्याघात--ते विन जपदन जपज्यांही करे (२) चोविहारने पडिकमणा रहित । भगत मत्याख्यान--ते तीन अहारका तथा चार अहारका त्याग करे। तिणरा (२) भेद । व्याधात यकी (१) नें । निरव्यायात थकी करें [२] ॥ इलन चलनकी किया करे । पडिकमणा सहित सथारो करे जिगने भगन मत्याख्यांन कहीजें ॥ २ ॥ इति अगसग ॥ १ ॥ (२२) परिसइ कहे छे ॥ अत्रा परिसइ (१) तृपा परिसइ (२) शीत परिसह (३) ताप परिसह (४) दश मश परिसह [५) अवेल परिसह (६) अरति परिसह (७) स्त्री परिसह (८) चरिया परिसह (९) निसिया परिसह (१०) सेना परिसह (११) आकोग वचन परिसह (१२) वध परिसह (१३) जाचता परिसह (१४) अलाभ परिसह (१५) रोग परिसह (१६) व गस्पर्भ परिसह (१७) मेल परिसह (१८) सरकार पुरस्कार परिसह(१९) प्रज्ञा परिसह(२०) अज्ञान परिसह (२१) टशाग परिसह (२२) ॥ ए ॥ २२ ॥ ने ॥ ८ ॥ पूर्वे कवा ते ॥ एरं ॥ ३० ॥ सति (३१) मुति (३२) अज्ञवे (३३) मरवे (३४) लापने (३५) सने (३६) सनमे (३७) तते (३८) चियाए ( ३९ ) वभवेर वासे ( ४०) ॥ ए ॥ १० ॥ मकारे जति- धर्म आराधगे॥ नें॥ १२॥ भाषना भावनी ॥ ते कहे छे, ॥ अ- नित्य भावना (१) अञरण भावना (२) ससार भावना (२) एकत्व भावना (४) अणिच भावना (५) अधुचि भावना (६) आश्रव भावना (७) सवर भावना (८) निर्मरा भावना (९) स्रोक भावना (१०) वो ग भावना (११) धर्म भावना (१२) ॥ ए ॥ ४० ॥ ने. ॥ १२ ॥ ५२ ॥ सामायक चारित्र (५३) छेतो षस्थापनिय चारित्र ॥ ५४ ॥ परिहार विग्रुढ चारित्र ( ५५ ) छक्ष्म संपराय चारित्र ॥ ५६ ॥ जथाख्यात चारित्र ॥ ५७ ॥ ए ॥ ५७॥ भेद सवर तत्वना जाणवा ॥</p>
+<p>॥ इति सवर तत्व समाप्तम् ॥ ६ ॥</p>
+<p>॥ अय निर्जरा तल कहे छै ॥ निर्जरा ते देस थर्की कर्म तोडीने देस थकी जीपने</p>
+<p>ক্র करे ।। जिनको जिनेस बाब सहिये ॥ नकी मतीत राखे ॥ १ ॥ रागदेप अल्प करे ॥ २ ॥ रसका फलको विचार करे ॥ ३ ॥ दीप सम्रद्राटिक क्षेत्रको विचार करे ॥ ४ ॥</p>
+<p>धर्मध्यानग ४ लक्षण -</p>
+<p>जिनाज्ञा स्माणे रहे ॥ १ ॥ समकित निश्चल राखे ॥ २ ॥ उपदेशनी रुचि राखे ॥ ३ ॥ मूत्र सिद्धातनी मतीत राखे ॥ ४ ॥ धर्म यानग (४) आल्यन ते किसा ॥ २ ॥ वाचना ते वाचणीरो छेवो ॥ १ ॥ पुज्रणा ते सढेहनो पुछिचो ॥ २ ॥ परियदृणा ते ग्या- नको चितारयो ॥ ३ ॥ यस्म कथा ते घरमनो कहिये ॥ ४ ॥</p>
+<p>धर्मण्यानरी ४ अनुपेक्षा ते कहे छेः---</p>
+<p>अनुभेक्षा-ते अर्थको चित्वगो तिणरा चार भेट ॥ ओ ससार सर्व अनित्य छे ॥ इण रीतस विचार्यो ॥ १ ॥ इण समारमें कि- णहीरो सरणो नधी ॥ २ ॥ ओ जीव एकलॅ आयो एकलो जाव- सी । कोई लारे चाले नथी ॥ ३ " ससार चार गति दुखनो भडार छे ॥ ४ ॥ इति धर्म यानरा १६ भेट सपूर्ण ॥ शुरू व्यानग [ ४ ] भेद ॥ शह्र अर्थको भेट निचारवो ॥ १ ॥ एक द्रष्यको द्रव्य गुण पर्यायको विचारनो ॥ २ ॥ मुख्य क्रिया रत्ववी ॥ ३ ॥ समस्त जोग छेइया रुधवी ॥ ४ ॥ शुक्र भ्यानरा ( ४ ) लक्षण ॥ देह यजी आत्मा ज़दी चिंतवे ॥ १ ॥ सर्व ससारको त्याग करे ॥ २ ॥ देवादिकका उपसर्गसु चले नही ॥ २ ॥ यमत भागमें म्रुरजे नहीं ॥ ४ ॥</p>
+<p>हिवे शुरू ज्यानका [ ४ ] आरुंबन ते किसा ॥ क्षमा ॥ १ ॥ निरलोभता ॥ २ ॥ सरल्ता ॥ ३ ॥ निराभिमानता ॥ ४ ॥</p>
+<p>लौकीक सबधी विनयका (७) येड ॥ गुरु समीपे वरतवो [१] गुरांकी मरजी ममाणें रहिवो (२) ज्ञानाटिक निमत्ते भात पांणी आणि देवो (३) ग्यांननो दातार जागी निनय करिवो (४) ऊपसमते सम- ताभाव राखिवो (५) मस्याव ते अवसर देख वरतवो (६) सर्व का- रजमें सन्मुख वरतवो (७)</p>
+<p>व्यावचका (१०) भेट । आचार्यनी [१] ऊपाभ्यायजीकी (२) नवदीक्षत शिष्यकी [3] रोगी ग्लांनीकी (8) तपसीकी (५) विवर- जीकी [६] सथरमीकी (७) कुलकी (८) गगकी (९) सबकी[१०]॥ इणं दसों की ज्यावच करे। एव व्याप्रचका भेद (१०) हिवे सजायका (५) भेद ।। वाचणा ते गुरु समीप वाचगी छेवे (१) पडी पुछणा ते संदे- हनो पूछवो (२) परियहणा ते वारंवार गुणवो (३) अणुष्येहाते अर्थनो चिंतविवो (४) घरम कथा ते घरम कहिवो (५)॥ हिवे ध्यां- नका चार [8] भेट ॥ आर्त्तध्यान [१] रुद्र व्यान (२) घरम ध्यांन [३] शुक्त ध्यांन (४) आत्ते ध्यानरा [४] भेट ॥ अमनोह्न शह्य । रूप-रस-गंत्र फरसनो विजोग चिंतविवो ॥ १ ॥ मनोब घव्द । रूप-गव-रस-फरसनो सजोग चितविवो ॥ २ ॥ रोगाहिक उपनां विजोगनो चितविवो ॥३॥ काम भोगादिकना सजोगनो चिंतविवो॥४॥</p>
+<p>हिवे आत्त ‘यानरा ४ लक्षण कहे छेः—</p>
+<p>मोटे सादे विलापनो करिवो ॥ १ ॥ दीनपणो आणिमो ॥२॥ आंध्र नांखवो ॥ २ ॥ निसासो ग्रेल्हवो ॥ ४ ॥ ॥ रूप्यानका चार (४) उक्षण ॥ हिंस्याका भाव भवतें ॥ १ ॥ कुकास हिंस्या दिढावे ॥ २ ॥ हिंस्यामें लवलीन रहे ॥ ३ ॥ हिंस्या करि जाव जीव छगे पश्चात्ताप नहीं करें ॥ ४ ॥ धरम ध्यानका ४ भेट ॥ जिन बच- नकी मतीत राखे ॥ १ ॥ रागदेप अल्प करे ॥ २ ॥ करमका फलको विचार करे ॥ ३ ॥ दीप समदादिक क्षेत्रको विचार करे ॥ ४ ॥</p>
+<p>धर्मध्यानग ४ लक्षण----</p>
+<p>जिनाज्ञा म्यांणे रहे ॥ १ ॥ सम्रकिन निश्चल राखे ॥ २ ॥ जपदेशकी रुचि गखे ॥ ३ ॥ मन सिद्धातनी मतीत राखे ॥ ४ ॥ धर्मध्यानस ( ४ ) आलग्न ते किसा ॥ २ ॥ वाचना ते वाचणीरो छेवो ॥ १ ॥ प्रजणा ते सढेरनो पुछिवो ॥ २ ॥ परियहणा ते ग्या- नको चितारमो ॥ ३ ॥ गरम कथा ते घरमनो कहिमो ॥ ४ ॥</p>
+<p>धर्मध्यानरी १ अनुपेक्षा ते कहे छे ---</p>
+<p>अनुभेक्षा-ते अर्थको चित्तववो तिणरा चार भेट ॥ ओ ससार सर्व अनित्य छे ॥ इण रीतम् विचारगे ॥ १ ॥ इण समारमें कि- णहीरो सरणो नधी ॥ २ ॥ ओ लीव एकलो आयो एकलो जाव- सी । कोई लारे चाले नथी ॥ २ ॥ ससार चार गति दयनो भडार छे ॥ ४ ॥ इति धर्मध्यानरा १६ भेद सपूर्ण ॥ शुरू ध्यानग [ ४ ] भेद ॥ शह्य अर्थको भेट विचारवो ॥ १ ॥ एक द्रष्यको द्रव्य गुण पर्यायको विचारवो ॥ २ ॥ सूक्ष्म क्रिया रुधवी ॥ ३ ॥ समस्त जोग लेडया रुपवी ॥ ४ ॥ शुक्र भ्यानरा ( ४ ) लक्षण ॥ देह यकी आत्मा जुडी चिंतवे ॥ १ ॥ सर्व ससारको त्याग करे ॥ २ ॥ देवाडिकका उपसर्गस चले नही ॥ ३ ॥ ममत भागम ग्रुरजे नहीं ॥ ४ ॥</p>
+<p>हिवे शुह ध्यानका [8] आलंजन ते किसा ॥ क्षमा ॥ १ ॥ निरलोभता ॥ २ ॥ सरलता ॥ ३ ॥ निराभिषानता ॥ ४ ॥</p>
+<p>शुक ध्यानकी [8] अनुनेक्षा ते किसी ॥ अर्थ विचारगे पांच आश्रव द्वार ने अनर्थ हेत्र चिंतवदो ॥ १ ॥ संसारको असुभ- पणो चिंतववो ॥ २ ॥ ससारको अनित्यपणो चिंतववो ॥ ३ ॥ ससारको दिणभग्रर स्त्रभाव विचारवो ॥ ४ ॥</p>
+<p>काउसम्गका [२] मेट ॥ ट्रव्य काउसम्म ॥ १ ॥ भाव का- उसम्म ॥ २ ॥ द्रव्य काउसमाका चार भेट ॥ गरीर काउसमा ते शरीरको तजवो॥ १॥ गण काउमग्गते गछको तजपो॥ २॥ ऊपधी काडसमा ते बस्नादिक तजवो ॥ ३ ॥ भात पांणी काडसमा ते भात पांगीको तजवो ॥ ४॥</p>
+<p>भावकाडसम्मका (३) भेद ॥ कपाय काउसम्म ॥ १ ॥ कर्म कारसम्म ॥ २ ॥ संसार कारसम्म ॥ ३ ॥ कपाय कारसम्मका ॥ ४ ॥ भेट ते कहे छे ॥ कोघ ॥ १ ॥ मान ॥ २ ॥ माया ॥ २ ॥ लोभ ॥ ४ ॥ इणां च्यारांको तलवो ॥ कर्म काउसम्म ते आहं कर- मांरो तजबो ॥ ८ ॥ ससार काउसगग ते च्यार्थ गतिको तजबो ॥ काडसग्नरा भेद सपूर्ण ॥</p>
+<p>इति निरजरा तत्वं समाप्तम् ॥ ७ ॥</p>
+<p>अथ बंध तल कहे छे ॥</p>
+<p>र्षध तत्व किणने कहिजे। जीव पुद्रलानें एकठा करे। जिस्को. ' जिणरा (४) भेदः---</p>
+<p>मकृति वंध (१) यिति वय (२) अनुमाग वध (३) मदेश वध (४) ॥ मक्ठति वध ते स्भाव (१) थिति वध ते कर्माकी थिति [२] अनुभाग वध ते सुभासुभ रस (३) मदेश वध ते जीव कर्मरो एकडापणो जिम तिलमें तैल, दुधमें घृत, धातुमें माटी ॥ यथ उपर मोदकनो दर्शत जिम लाइरो सभाव वाय हरे। पित्त हरे। इत्यादिक सभाव ते थिति वृथ । लाइस रसरी स्थिति । अनुभाग । जिप लाई मीठो । चरको स्वारो । इत्यादिक रस प्रवंध ते लाइरा द्रव्य जिय । करमारी मक्रति ऊपरे । मोदकना इष्ट्रौतनी परे । च्याहं वंध जाणवा। मक्रति ते। आठ कमीरो स्वभाव। ग्यांनावरणी कर्मरो समाव । जिम आख्या आहो पाटो षाध्या दीसे नही । तिम ग्यांना- वरणी करमरा उदयस् ग्यांन आदे नही ॥ १ ॥ दरसनावरणी कर्म पोलीया समान । जिम पोलीयो राजामु मिलवा न दें। जिम दर- सनावरणी कर्म सुद्ध टरसण होणे टेवे नही ॥ २ ॥ वेदनी कर्म मध लिप्त खडा धारा समान ॥ ३ ॥ मोह कर्म ऊपर मंदिराको इगत । मदिरा पीथां काही सार रेहवे नहीं । जिम मोह कमेरे ऊदे संमक्तित चारित्र मी स्वधना नहीं रेहवे ॥ ४ ॥ आउखा कर्म ऊपरि खोडा को इरात। खोडामाहे पग दीया खोडा वारे निसर सके नहीं। जिम आउला करमरी जिति भोगतिया विना छटे नही ॥ ५ ॥ नाम कर्म-ते चिनारोके हर्द्वात । जिप चितारो नाना पतारका सभ अ सुभ चित्रांम करे । तिम नाम कर्मके उदय युभ नाम अयुभ नामपावे II ६ ॥ गोत्र कर्म अपरि कुभारको दृशत । जिम कुभारनो कीयो घडो ऊचके घर गया उत्तम कहानी अनें नीचके घरे गया म जम फहाने। तिम गोत कर्मके ऊदे ऊच गोत्र नीच गोत्र वाजे ॥ ७ ॥ अतराय क्म ऊपरे। राजाका भडारीको इग्रांग। जिम राजाको भडारी दाना- दिक देवा देने नही । तिम अतराय कर्म दानाडिक गुण पगट होत्रा देवे नही ॥ ८ ॥ इति मक्तति वध छलणः ॥</p>
+<p>हिवे विति मध कहे छे। ग्यानावरणी ॥ १ ॥ दरसनावरूी II २ II अंतराय II ३ II इप तीन करमोंरी थिति जयम्य तो अंतर्मु- हुर्सकी ॥ उत्कृष्टी (३०) कोडाकोड सागग्की । पेडनीकी जपन्य दोप मोहनी कर्मकी जघन्य अंतर्म्रहुर्त्तकी । उत्कृष्टी ५ ७० ) कोडा कोड सागरकी ।। आउखा कर्मकी जवन्य अतर मुहुर्चकी । उत्कृष्टी (३३) सागरकी । क्रोडपूरवरो तीजो भाग इवक नाम करम गोत्र करमकी जपन्य (८) ग्रहुर्त्तकी उत्कृष्टी। (२०) कोडा कोड सागरकी ॥ इति थिति वध ॥</p>
+<p>हिवे अनुभाग वध; सुभ अक्तुभ रस आठ कर्मामे । च्यार तो यातीया कर्म च्यार अघातिया कर्म ॥ इति अनुमाग वध ॥</p>
+<p>हिवे प्रदेस बंध कहे छे ॥ ग्यांनावरणी कर्म छै बोलां करीनें वांधे । ग्यांनको प्रत्यनीक होय ॥ १ ॥ ग्यांनका दातार गुरुने गोप- वे ॥ २ ॥ ग्यांनकी अतराय पाढे ॥ ३ ॥ ग्यांन ऊपर द्वेप करे ॥४॥ ग्यांनकी आसातना करे ॥ ५ ॥ ग्यानको विपरीत उपदेश देवे ॥ ६ ॥ ए॥ ६॥ दरसनावरणी कर्म छै वोलाकरी बांधे। छै बोल एहीजनें ग्यांनकी जागइ दरसन केहणो ।। वेटनी कर्मरा दोय थेद। साता वेद- नी [१] असाता वेदनी [२] साता वेदनी [१२] बोट्यां करके बांगे ॥ माण भूत जीव सत्वकी अनुकुपा करतो ॥ १ ॥ दुख नही उपजाव- तो ॥ २ ॥ तापना नही उपजावतो ॥ ३ ॥ पर माणीनें सोच नही उपजावतो ॥ ४ ॥ कल्लेस नही उपजावतो ॥ ५ ॥ैपरितापना नही उपजावतो ॥ ६ ॥ ए ॥ ६ ॥ वोलतो एम जीव आश्रीनें । एहीन छै घणा जीव आश्री एव ॥ १२ ॥ अप्तातावेटनी वारें वोलां कर वाधे । ऊपर लिखिया निवेही (ऊंलटा) कहणा । मोहनीकर्म च्यार योलांकर वांघे । तीव क्रोध करी । तीत्र मांन करी। तीत्र माया करी। तीव लोभ करी । आउचो कर्म जीव (१६) वोलाकरी नावे ।। च्याग योऌा करी जीव नारकीनो आउखो वावे । मोटो आग्भ करे गे [१] परिग्रहरी मोटी तृष्णा करतो ॥ २ ॥ पचेंद्रीनो वद्ध करतो ।। ३ ॥ दारु मास आचरे तो ॥ ४ ॥ च्यार योलां करी जीव तिर- जचको आउग्वो वाचे। तीत्र कोभ करतो ॥ १॥ तीत्र मान करतो ॥ २ ॥ कृडी साख भरतो ॥ २ ॥ कूडा तोल कृडा माप करतो॥ ४॥ च्यार वोला करी मनुष्यको आउलो वाये । मकृतिको भदीक ॥ १॥ मकतको विनीत ॥ २ ॥ जीनकी अनुकपा करतो ॥ ३ ॥ अमउर भाव राखतो ॥४॥ च्यार वोलाकरि देनताको आउखो वांघे ॥४॥ सराग सजय करके ॥ १ ॥ सजमा संजम करके ॥ २ ॥ वाल तप फरके ॥ ३ ॥ अज्ञाम निरजरा करके ॥ ४ ॥</p>
+<p>नाम करमरा (२) भेद । सुभ नाम ॥ १ ॥ असुभ नाम ॥ २ ॥ सभ नाम च्यार वोलं करके बांगे । काय सरल ॥ १ ॥ भावसरल ॥ २ ॥ भाषासरल ॥ ३ ॥ सत्यवादी ॥ ४ ॥ असम नाम करम च्यार बोलां करके बांबे । ऊपर लिखिया जिके बोल (ऊलटा) के- हणा । गोत्रकर्मका (२) भेंद ।। ऊच गोत्र [१] नीच गोत्र [२] ऊच 'गोत्र आठ बोलांकर बांधे ।। आठ मद नहीं करे तो जाति मड 11 १ ॥ कल मद ॥ २ ॥ वल मद ॥ ३॥ रूप मद ॥ ४॥ तप मड ॥ ५ ॥ लाम मद् ॥ ६ ॥ सूत्र मद् ॥ ७॥ ठकुराई मद् ॥ ८ ॥ ए आठ चोल न करे तो ऊच गोत्र बांगे ने ॥ ए आठ बोल करे तो नीच गोत्र बांचे ॥ अतराय कर्म पाच बोलां करी बांचे । दानकी ॥ १ ॥ लाभकी ॥ २ ॥ भौगकी ॥ ३ ॥ उपभोगकी ॥ ४ ॥ तपस्याकी ॥ ५ ॥ प्र (५) अतराय देवे तो अतराय कर्म वाघे ॥ एव आठ कर्म वाधवाजा [८५] बोल सपूर्ण ॥</p>
+<p>आउ कर्म (९३) मेदे मोगवे ते कहेछे॥</p>
+<p>ग्यांनावरणी कर्म (१०) मेदे भोगवे ॥ सौयावरणे ॥ १ ॥ ॥ ४ ॥ रस इद्री ॥ ५ ॥ फरस इंद्री ॥ ६ ॥ इंणारो आवरण नें विज्ञान आवरण। आवरण ते मुंणे नही। विग्यांन आवरण ते समजे नही। ए ( १० ) दरसनावरणी कर्म नव भेदे भोगवे । चक्ष दरसनावरणी ॥ १ ॥ अचदा टरसनावरणी ॥ २ ॥ अवधि टरसनावरणी ॥ ३ ॥ केवल दरसनावरणी ॥ ४ ॥ निद्रा ॥ ५ ॥ निद्रा निद्रा ॥ ६ ॥ मचला ॥ ७ ॥ मचला मचला ॥ ८ ॥ थीणधी ॥ ९ ॥</p>
+<p>वेदनी ऊर्म दोय भेदे भोगवे ॥ साता वेदनी ॥ १ ॥ असाता चेदनी ॥ २ ॥ साता चेदनी आठ प्रकारे भोगवे ॥ मनोज़ शद्घ (१) मनोइ रूप (२) मनोइ गध (३) मनोइ रस (४) मनोइ स्पर्श (५) मन सुख (६) वचन सुख (७) काय सुख (८) एवं आठ ॥ असाता चेदनी आठ मकारे भोगेवे II अमनोज़ जुद्ध (१) अमनोज़ रुप (२) अमनोज्ञ गंध (३) अमनोज़ रस (४) अमनोज्ञ स्पर्श्व (५) मन दुःख (६) बचन दुःख [ ७ ] काय दुःख (८) एवं [८] मोहोनीय कर्म पांच प्रकारे भोगवे II समकित मोहोनी [१] मिथ्यात्व मोहोनी [२] मिश्र मोहोनी [३] कपाय मोहोनी [४] नोकपाय मोहोनी [५] एव पांच॥</p>
+<p>आऊखो कर्म चार मजारे भोगवे ॥ नरकनी आउखी [१]</p>
+<p>आउखो [२] मनुष्यनो आउखो [३] देवतानो आउखो</p>
+<p>चार ॥</p>
+<p>नाम कर्मना दोय भेटः-शुभ नाम कर्म १ और अशुभ नामकर्म [२] शुभ नाम कर्म चवदे मुकारें भोगवे ॥ मलो शह्र (१) मले रूप [२] मलो गध (३) मलो रस (४) मलो 'स्पर्श (५) मली ુ (६) મली स्थिति [૭] મली लावण्य (૮) यशो कीर्ति (९) रष्ट उठाण (१०) कर्म (११) पछ [१२] पीर्च (१३) पुरुपाका पराकम [१४] एन (१४)</p>
+<p>असाता चेदनी (१४) चनदा महारे भोगवे ॥ माठो राद्र (१ माठो रूप (२) माठो गंग (३) माठो गस (४) माठो स्पर्श (५) मार्ठ गति (६) माठी स्थिति (७) माठी लावण्य (८) अयशो किर्ति (९) अनिष्ट उठाण (१०) दुप्तमें (११) निर्मल (१२) निर्वीर्य (१३) अपुरुषाकार पराक्रम (१४) एर (१४)</p>
+<p>गौत्र फर्मका दौप भेड ॥ ऊच गोत्र (१) नीच गोत्र (२) ऊंच गोत्र (८) मकारे भोगने ॥ जाति ऊच (१) कुल ऊच (२) नल ऊच (३) रूप ऊच (४) तप ऊच (५) लाभ ऊच (६) सूत्र ऊच (७) ठकराई जच (८) एव (८)</p>
+<p>हिवे नीच गोत्र (८) आठ प्रकारे भोगवेः---नीच जाति (१) नीच कुल [२] इत्यादि आठ बोल पूर्ववत् जानना ॥</p>
+<p>अंतराय कर्म पांच मठारे थोगवे । दानांतराय (१) लाभांतराय (२) भोगांतराय (३) उपभोगांतराय [४] वीर्थीतराय (५) एवं (९३) बोल संपूर्ण ॥</p>
+<p>॥ इति वध-तत्वं समाप्तम् ॥ ८ ॥</p>
+<p>॥ हिवे मोक्ष तत्व कहे छे ॥</p>
+<p>मोक्ष तत्वके नवद्वारः--सत्यपद मरूपनाद्वार (१) द्रव्य प्रमाण- द्वार (२) क्षेत्र ममाणद्वार (३) स्पर्श्वनाद्वार (४) कालद्वार [५] अ- तर्द्वार (६) भागद्वार (७) भावद्वार (८) अल्पा बहुत्वद्वार [९] एव (९) गतीमां मन्नप्य गती विना मोक्ष नथी (१) पांच जातमां पचेद्रिय विना मोस नथी (२) छे कायमां त्रष् काय विना मोस नथी (३) अ- कपाई विना मोक्ष नथी (४) अयोगी विना मोक्ष नथी (५) अवेदी विना मोक्ष नथी (६) केवलज्ञान विना मोक्ष नथी (७) केवलदर्शन विना मोक्ष नथी ( ८ ) यथा क्षायक चारित्र विना मोक्ष नथी (९) श्रुक्त छेशा तिना मोल नथी (१०) भव्य विना मोक्ष नथी (११) झायक समर्कित विना मोक्ष नथी ( १२ ) सन्नी विना मोक्ष नथी ( १३ ) अनारिक विना मोक्ष नथी ( १४ )</p>
+<p>॥ इति सत्यपद् मरूपना द्वार ॥ १ ॥</p>
+<p>हिवे द्रव्य प्रमाणद्वार कहे छे ॥ निश्चे नैमे तो आठ कर्मास छटा तेहिन मोक्ष कहिने ॥ और मोक्ष तेही सिद्ध ॥ ते सिद्ध कि- तने ॥ द्रव्य थकी तो अभव्य जीवसू अनतगुणा पडवाई सम्यग् दृष्टी॥ ते थकी अनत गुणा सिद्ध छे 🛛</p>
+<p>॥ इति द्रव्यं ममाणद्वार ॥ २ ॥</p>
+<p>हिवे क्षेत्र प्रमाणद्वार कहे छे ॥ सर्वार्थसिद्ध विमानसूं वारा जो- जन ऊपरे सिद्ध स्थान छे॥ ते सिद्ध शिला पेतालीस लाख यो- जननी लांधी चाही छे॥ आर एक क्रोड बयालीस लाख गुणतीस हजार दोयशे गुण पचास योजन जाझेरी तेहनी परधी छे॥ आर छेडे माखीनी पांग्वथी पतली छे ॥ जिण ऊपर सिद्ध भगवान् विरान<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">5</a></sup></p>
+<p>हिवे कालद्वार कहे छे ॥ एक सिद्धा श्री आदी छे पिण अत नरी ॥ घणा सिद्धा श्री आदिभी नहीं अतभी नहीं, ॥</p>
+<p>॥ इति कालद्वार ॥ ५ ॥</p>
+<p>हिवे छहो अतद्वीर कई छे ॥ ते सिद्धामें आंतर नयी ॥ वयेां- की सिद्धपणो पायां पडे फिर पिटे नहीं ॥ तथा सिद्ध भगगानमें कोई सिद्ध उपजे नहा ॥ और बिट्टे पढे तो जप्रन्य एक समयको उत्कृशों छे महिनाजो इति अतद्वीर ॥ ६ ॥ हिने भागद्वार कहेवे छे॥ सिद्ध भगवान कितने छे । सर्व जीवांके अनतमें भागे। पृथ्वी गय (१) अपकाय (२) तेऊकाय (३) पाऊकाय (४) त्रयुकाय (५) इनसें अनतगुणा ज्यादा छे। आर वनस्पती कापस अनतमे भाग छे ॥ ९॥</p>
+<p>॥ इति भागदार ॥ ७ ॥</p>
+<p>हिवे भागद्वार कहे छे ॥ उदय भाव (१) उपगम भाव (२) क्षायक भाग (३) क्षयोक्शम भाव (४) मणामिया भाव [५] ए पांच भावमेमू सिद्ध भगवानमें दोय भाव पावे ॥ क्षायक भाव १ और मणामिया भाव २॥ एव ढोय २ ॥</p>
+<p>॥ इति भावद्वार ॥ &lt; ॥</p>
+<p>हिवे अल्पा बहुतद्वार कहे छे ॥ सर्वम् थोडा नपुंसक लिंग सिद्धा ते थकी सी लिंग सिद्धा सख्यात गुणा ॥ ते यकी पुरुष लिंग सिद्धा संख्यात गुणा ॥ ९ ॥</p>
+<p>॥ इति अत्पा बहुत्तदार ॥ ९ ॥</p>
+<p>॥ इति श्री सिद्धान्त शिरोमणौ दितीय खण्डे</p>
+<p>नवतत्वाख्यं प्रथमं प्रकरणम् ॥</p>
+<p><em>Scan pages 304–334 of the <a href="https://archive.org/details/in.ernet.dli.2015.546365">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p305-1">
+<p>रत्नप्रभा कहते हैं ॥ दुसरीमें तीक्ष्ण ककर है । जिसको सर्करप्रभा कहते हैं ॥ तिसरीमे तपतपती धूल हैं । जिसको वाख प्रभा क़हते हैं ॥ चैाथीमें कईम हैं । जिसको पक प्रभा कहते है ॥ पाचवीमें धुंवा है।&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>द्वीपमें तो चर्मपत्ती--रोमपत्त्वी ए २ जातना पंत्ती छे ॥ अने अढाई द्वीपके वारे ऱ्यार्स्ड जातना पखी जे ॥ रना व्यापारे करी जीवे तेहने कर्म भूमिनां मनुष्य कहिये ॥ ते कर्म भूमिना क्षेत्र केटला छे ॥ ५ ॥ भरत ॥ ५ ॥ इरवत ने ॥ ५ ॥ महा&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-1">
+<p>खरररागेंग-खररररो छेार सुहारो ण दोय स्पर्ध वर्जना-एम&#160;<a class="footnote-backref" href="#fnref:p315-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>पारिठा गणीया समति (५) ॥ ए ॥ ५ ॥ समति ॥ अने ॥ (३) गुप्ति ॥ मन गुप्ति (१) रचन गुप्ति (२) काय गुप्ति (३) ॥ ए (८) हिवे</p>
+<p>1-110&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>जमान छे ॥</p>
+<p>॥ इति क्षेत्र ममाणद्वार ॥ ३ ॥</p>
+<p>हिवे स्पर्शना द्वार कहे छे ॥ जेटलो क्षेत्र सिद्ध स्पर्शे छे ॥ ते यकी स्पर्शना इघकी छे।। एक सिद्ध छे जठें अनंता सिद्धारां प्रदेश छे॥</p>
+<p>॥ इनि स्पर्शनाद्वार ॥ ४ ॥&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-12.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: द्वितीय खंडः॥">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+द्वितीय खंडः॥
+</div>
+</div>
+</a>
+<a href="chapter-14.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. प्रकरण दूसरा-लघंढक">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. प्रकरण दूसरा-लघंढक
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

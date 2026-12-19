@@ -1,0 +1,775 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-in-ernet-dli-2015-546365-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. प्रकरण पहिला-अतलक स्तेत्र - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. प्रकरण पहिला-अतलक स्तेत्र
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sri Siddhanta Siromani (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धांत शिरोमणि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धान्त शिरोमणि-प्रथम खंडंः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+हितीय खंड
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. प्रकरण पहिला-अतलक स्तेत्र
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. प्रकरण पहिला-अतलक स्तेत्र
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रकरण पहिला-अतलक स्तेत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. मकरण तिसरा-पद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. प्रकरण चौथा ॥ स्तवन ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रकरण पांचवा-लावणी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. प्रकरण-छड्डा-होरी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. प्रकरण सातवा-व्याख्यान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीय खंडः॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. मकरण पहिला-नवतत्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रकरण दूसरा-लघंढक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. प्रकरण तीसरा-भवनदार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. मकरण पांचवा-विमानिकद्वारा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. मकरण उहा-गुणठाणाहार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मकरण छेवा-गणवागादार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. मकरण सातवां-पदवीटार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. प्रकरण दसवा-रुपी अरुपी दार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. प्रकरण इग्यारवा-सो वोलनो वासठियो॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. प्रकरण वारवा-९८ वोछनो वासठीयो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. प्रकरण तेर्वा-योगको वासठियो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. प्रकरण चवदवां-४३ वोलकी अल्पाबहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. प्रकरण सोलवा ६२ बोलकी अल्पावहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. प्रकरण सतरवा दिसाणुवाई
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. मकरण अहारवां-लद्धी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. प्रकरण एकोणीसवां-कायस्थित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. प्रकरण वीसवा-गतागत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. प्रकरण एकवीसवॉ-संजया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. प्रकरण याचीसग्रा-नियता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. रकरण देवीसवा-पच ग्रमति तीनग्रप्तीनो स्वरुप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. चोवीसग-टस आगक यंत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. मकरण पंचीसवा–इद्रियद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. प्रकरण छन्वीसवा सम्यक्तव स्वरूप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. प्रकरण सत्तावीसवा-प्रमाणबोध॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. मकरण अहोपीसवा-चौँल घेॉछनी छड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. प्रकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. प्रकरण एकतीसवा-५६३ जीवके / मेढनी चर्चा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ मुनिवरेष्वभ्यर्थना ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+(अथ शुद्धि पत्रम्)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रकरण पहिला-अतलक स्तेत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-">Chapter 1: प्रकरण पहिला-अतलक स्तेत्र<a class="headerlink" href="#chapter-1-" title="Permanent link">&para;</a></h1>
+<h2 id="11-">1.1 प्रकरण पहिला-अतलक स्तेत्र<a class="headerlink" href="#11-" title="Permanent link">&para;</a></h2>
+<p>सर्वजिनेश्वरै रभिगतं मत्रेपु मत्र वर । मेतत्सगत यंत्र एव विजयो इन्येलिंखित्वा श्रमेः ॥ पान्धेः संप्रियमाण एव सुखढो मांगल्य मा- लामटो । वामागे चनिता नरस्तटतरे ऊर्वन्ति ये भावतः ॥३॥ प्रस्थाने स्थिति युद्धिवाद करणे राजाटि सटर्ञने । मार्थे सविपमे टवाग्नि ज्वलित चिंतादि निर्नाशने ॥ पणार्थे मतहेतचे प्रनकृते रसत पार्श्वे सटा । वत्रोय मुनिने त्रासिह कविना संग्रथितः सौल्यटः ॥४॥</p>
+<p>इति चतुर्विंशति जिनस्नोत्र समाप्त ॥</p>
+<p>२ अथ अकलंक स्तोत्रम् ॥</p>
+<p>त्रैलोनय सकल त्रिकाल निषय सालोकमालोकितम् । साक्षाप्रेन यथा स्वयकरतळे रेखात्रय साग्रलिम् ॥ रागद्वेपभयान्महातकजरालो- लत्व लोभादयो । नीलपत्पटलधनाय स महादेवो मया वंत्रते ॥१॥ दग्ध येन प्ररत्रय शरसुवा तीत्रार्धिपा बन्हिना । यो वा तृप्तति मत्त- वत्पितवने यस्यात्मजो वागुहः ॥ सोऽय कि मम श्रकरो भयतृपा रोपार्ति मोहझयं । त्कृत्वा यः सतु सर्ववित्तनुभृता क्षेमंकरः जकरः॥२॥ यत्नाधेन विदारितं कररुहैदेँत्येंद्रवक्षास्थल । सारथ्येन धनजयस्य समरे यो मारयत कौरवान् ॥ नासौ विप्णुरनेक कालविषयं यद्वान- मव्याहत । विश्व व्याप्य विजुधते स तु महा विष्णुः सदिष्टोमम ॥३॥ उर्वश्याग्रुदपादि रागवहुलं चेतो यटीयं पुनः । पात्रीं दडकमण्डछ म्रमतयो यस्याकृतार्थस्थिति ॥ आविर्भावयितु भवेत्तु स कथ ब्रह्मा भवन्मदशां । क्षुत्तव्णाश्रम राग रोप रहितो ब्रह्म कृतार्थोस्तुनः ।। १॥ यो जग्ध्वापि सित समत्स्य कवलं जीवस्य शून्य वदन् । कर्ता कर्म फल न शुक्त इतियहका सबुद्धः कथ ॥यझ्जान क्षण वर्तिं वस्तु सकल आतं न शक्य सटा । यो जानन युगपञ्जगत्रयमिट साक्षात्म युद्धो मम् ॥५॥ ईशः कि डिन्नलिंगो यदि विगतभयः शुल्पाणिः कथ स्या। जायः कि भैक्षचारी यतिरिति स कथ सागनः सात्मजश्च ॥ आराजः कित्वजन्मा सकल निदिति किं वेचिनात्मातगय सक्षेपात् सम्पगुक्त पशुपति मपशुः कोत्रवीमानुपास्ते ॥ ६ ॥ त्रह्या चर्माक्षसूत्री सुर युवति रसावेश विभ्रातचेताः । श्रशुखटवागधारी गिरिपति तनयारागली- लानुविद्धः ॥ विष्णुधकाधिपः सनदुहित रम गमत् गोपनायस्य मोहा । दर्हन विध्वस्तरागो जितसकलभयः कायमेवाप्तनाथः ॥ ७ ॥ एऊ- स्तृप्तति विश्सार्य कङ्गा चके सहस्र भुजा। मेकः जेप भुजग भौग श्वयने आडाय निद्रायते ॥ इण्डु चारु तिलोत्तमा सुलमगादेक श्रतुर्व- क्वता । मेते मुक्तिपय बदति निदुपा मुत्कृष्टसत्यद्भुत ॥ ८ ॥ यो विश्व वेद्य वेद्य जनन जलनिधेर्भगिनः पारदृष्ट्रा । पूर्वा पर्या विरुद्धे वचनमनुपम निष्कलक यदीया। त पदे साधुप्रचं सकलगुणनिधिंद्रस्त- टोपद्विपत । बुद्ध मा बर्ममान जतदलनिलय केञव मा जिन वा ।। ९ ॥ माया नास्ति जटा कपाठ घुडुट चडो न मुर्थावली । सट- वाग नचवासुक्तिनेच थनु शुल न चोग्र मुख ॥ कामो यस्य न का- मिनी नच रूपो गीत न नृत्य पुनः । सोय पातु निरजनो जिनपतिः सर्रेत्र महम. शिवः ॥ १० ॥नो प्रह्माकित भूलन नचहरेः शर्मार्नमु- द्राफित । नो चद्रार्फकराकित सुग्पतेर्पत्रजीकित नेव च ॥ एह्रवन्त्रां- कित गौधदेवहुतसुग्यक्षोरगैर्नाकित । नग्न प्रध्य समंततो जगदिह जै- नेंद्र मुटाकित ॥११॥मैंजी दहकमडलुप्रभुतयों नो लाउन बाह्य गो । रहस्यापि जटा कपाल मुकुट कौपीन खट्यागिना।। चिष्णोश्रक गटाटि ज- रतमतल वौधस्य रक्तागर। नग्न पश्यतवादिनो जगडिव जैनेंन्द्र मुद्रां- कित ॥ १२ ॥ नाइकार वशीक्रदेन मनस न द्वेपिण केवल । नरात्म्य प्रतिप्रंच नक्ष्यति जने कारुण्य बुद्धयाः मया 🛽 लान् विभित्य जु ातःपादेन विस्फालिनः ॥ १३ ॥ खट्वाग नैवहस्ते नरत्निररचिता लगिता नैव माला। भस्मागं नैव शल नचगिरि उटिता नैवहस्ते कपालं ॥ चद्रार्ध नैव मूर्ध्निनचट्टपगमन नैव कठे फणोंद्रः। नवदे त्यक्तदोषभवभयमयन ईश्वर देव देव ॥ १४ ॥ किंवायो भग- चानमेय महिमादेवो कलकः कलौ । काले यो जनता सुधर्मनिहतो देवोक्लंकोजिनः ॥ यस्पस्फार विवेकसम्रद्र लहरी जाळे प्रमेयाकुला। निर्मग्नातन्न ते तराभगवती तारा शिरः कपनं ॥ १५ ॥ साताराखछ देवता भगवती मन्यापि मन्यामहे। पण्मासावत्रि जाड्य शख भगवान् भट्टा कलक प्रभोः ।। वाकल्लोल परपराभिरमिते नूनं जने मज्जन । व्यापार सहते स्मविस्मितमति सताडिते तस्तत ॥ १६॥</p>
+<p>इति अकलक स्तोत्रम् समाप्तं ॥</p>
+<p>३ अथ महिम्नस्तात्रम् ॥</p>
+<p>शिखरिणी वृत्त ॥</p>
+<p>महिन्नः पारते परमल भगाना अपि विभो। भवति स्ते।तारः समवस्ति भूमा समुदिताः ॥ यदींद्राचास्त्वातज्जिनव्रुपभ भक्त्यास्तव- यतो । ममाप्येप स्तोत्रे हरनिरपवादः परिकरः ॥ १ ॥ स्वरूप चिट्रप किमपि तदरूपं भगवत । अनूरूपात्वाझी यदि गदितु मीटेन भवतः॥ ततः कस्य स्तुत्य क्रिमुपम मिदं कस्य विषयः । पदेत्वर्वाचीने पतति नमनः रूस्य नवचः ॥ २ ॥ पद शैव केचित्परममन पेक्षा क्षयमुखं । स्तूर्वति त्वा राज्यादिकपड कृते मदमतयः । भवेद्वा तत्वार्थे रति रति तरां नैव भविनः । पदेत्वर्वांचीने पतति नगनः कस्य नवचः ॥ ३ ॥ गुणानामानत्यादविषयतया वाइयनसयो । र्न शक्या तत्वज्ञैरपि तव विधात स्तुतिरिय ॥ भवन्नामोचारा पुनरिनममैतां निजगिर । पुना- मीत्यर्थेस्मिन् पुरमयनवुद्धिव्यंवसिता ॥ ४ ॥ जटालकाराल कृतमय दृपां कच भगवन् । प्रनान विश्व त्वा प्रथम जिन मत्वा किस्तततः ॥ जरा घृत्वा श्रृत्वा दृपमहमपि क्ष्मातल्रमिट । प्रनामीत्पर्धे स्मिन् प्रस्मथन इद्भिव्येवसिता ॥ ५ ॥ न कोपस्याटोपः स्वरिप्रप्र नचस्वेष्टपितथा । म्सत्तिने काताटि कपरिकरः कश्चिटिति ते ॥ त्रिळेाक्या माळेाक्या म्यहह परमा माभगरमा। विहतुं व्याक्रोशी विदयत इहैके जडधियः 1) ६ ।। ध्रम कश्वित्कर्गा निखिल भुवनस्थापि सपुन । विंश्वनिंत्यश्वेक'. सतजु रतनु र्यास्ववज्ञतः ॥ स्वयसिद्धे प्यस्पिंस्तव मतमनात्पान् इत- धियः । कुतकोंय काश्चिन् मखरयति मोहाय मठतां ॥ १॥ निगुप्तो रागान्दे रपि भवति कि सर्व निटहो । विनावा सर्वज्ञ ननुजिन किमा- रपो पिसचकिम ॥ त्यटन्यो पि कापि त्रिजगति वतात्पस्वविषये । यतो मदास्त्रा मत्यमग्वर सशे ग्त इति ॥ ८ ॥ त्वमेवाईन बुद्धा जगति परमेष्ठी च प्रख्यो । त्तमो लल्यो भाम्यान् विदुध गुर रातीश्वर इति ॥ निभो नानाल्याभि सम विषम मार्गेषु चरतां। नृणामेको गुच्य स्तु- मसि पयसा मर्णव डब ॥ ९ ॥ ध्सातात्ते पुत्रा ग्रिपय सुख साम्राज्य ममजन । न केवासेवातस्तान वनगामृद्रिमगमत् ॥ तृपे स्नेणे स्वर्णे दृपटिच स्टक्ष पुनरहो । नहि स्वात्माराम विषय मृग तृष्णा भ्रमयति Il १० ॥ भवत्तताहक्षातिभय महिमे क्षाव ससम् । इत्वद्धक्तिव्यक्ता रिणरण कितातः करणतः ॥ अधिरच्युट्रैका खिलजग दश्वमयस्तवम- पि । सत्वन् जिहेमि त्वा न खलु नजु घृष्टा म्लरता ॥ ११ ॥ न श- स्या वस्यस्वा नमि तिनमि पत्ती जिनपते। त्वदेकस्वामित्वात क्रमक- मल सेवा सुरसिकें। ॥ मसादाचे वित्रा धरणति ततिर्थत्सविनयं । स्वयं तस्येताभ्याम् तबक्रिमनुटक्तिर्नफलति ॥ १२ ॥ तटा विगाः प्राप्य धुनमखिल वित्राघर महा । न्स्तवय मादुर्माच्य मयम मथवैतादय विभुतां ॥ यटैते। दुःसाध्ये। सुरवरनराणामभजतां । स्थिरायास्त्वद्धक्ते सिपुर हरविस्पूर्जित मिद्र ॥ १३ ॥ तदैश्वर्य वर्य मदन मट विव्वंसच महा । त्रति त्व सर्वज्ञ त्रमसमविभृतिश्र परतः ॥ सिवासगश्रमः सत- लमिति नो कस्य कृतिनः । स्थिरायास्त्वद्धके सिपुरहर विस्पूर्जित मिट ।। १४ ।। विवाहाटौ नेतर्ष्टदुरुपकृतोपिश-भव । त्वया पार पर्या- गत परिचयान्मोह चरटः ॥ तथादर नष्टः कचिदपि यथा केवल कला। -मतिष्ठात्वरपासी त्रामुपचितो मुबति खलः ॥ १५ ॥ निज र्जास्पर्या- र्च्छमेरत निश्वरासीन्मधवता । यटा पश्यस्पाद्धां सनमथसुख केवल लमा ॥ तटेतस्मिन्सर्वं तव पट जिनझे सम्रचित । न कस्याप्युत्रस्यै भवति शिरस स्वय्यवनतिः ॥ १६ ॥ निन साया पूर्व क्षणमजगण- च्चां भरत राष्ट्र । सम चक्रेणाहो तटिहविषयानां विषमता ॥ यदेत- स्यार्चत्र ममित फलदैवा शिव सुख । न कस्याखुलत्यैभवति गिरस- स्त्वग्यवनतिः ॥ १७ ॥ मभोत्वत्पुत्रस्या त्रुलवलवतो वा टुवलिनः । त्तपस्तीत्र तादक्सर उवधिमानादपिकृतं ॥ निदानं पानस्य अग्रमभवदा- अर्थ मथवा । विकरोपि श्ठाध्यो ग्रुवन भय भंगव्यसनिन ॥ १८ ॥ न सत्रामि यत्र भभवति वित्रात।पि न विश्वः । स वैकुठः कुंठः किमपि नभवश्राभवदल ॥ जिगीपुः सत्वामप्यपर सुखहुर्मतिरभृत । स्मरःस्म- र्त्तव्यात्मा नहि वशिषु पथ्य परिधुव ॥ १९ ॥ प्रयुजान स्वामिन् स्वयम्खिल शिक्षान्यसुमतां। कला प्रसा खीणामपि च सकला क्ष्मा- पतिरपि ॥ कुलालादींस्तास्तान 'क्षणमभिनयन् शिक्षणवित्रौ । जगद्र- .थाये (व नटसि ननु वामैव विश्वां ॥ २० ॥ प्रभो तैस्तै सारैरणु भिरखिलै श्रामरवरे । कृत रूपं सर्वोत्तम सुखममगुएकमित ॥ त्वदं- गुष्ठस्यात्रे शुभंति किल्लागारक इवे । त्यनेनैवोन्नेय धृतमहिर दिव्यं -तव वर्षु ॥ २१ ॥ प्रजा भाज्य राज्यं स्थविरजननी स्वस्यतनुजा ! स्तर्पस्त्रन्नास्पत्ता वर्षिच विहरन् वाहुवृष्ठिन ॥ उपेक्षिंग्रा आत्त वृत वृष सहसांश्व चतुरो । तिवेगै क्रीडत्यो न खलु परतत्रा मसुपिय ॥२२॥ ददाने। रम्नाना त्रयमखिल दौर्गत्य हरण । निटान सपत्ते सिभुवन जनानामनुटिन ॥ भवान्योगक्षेमा वपि विरचयन्मन्मधजये । त्रयाणा रक्षाये निषर वर जागतिं जगता ॥ २३ ॥ यथा पूर्व ग्रम्धास्तव समुपदेशा कगलिनः । सदा स्यामिञ्चत्रा जनिपत सदाचार चतराः ॥ तथा करकः सपुरयपिन विगदेषु त्वदुटित । श्रुतौ श्रद्धा यहवा हह- परिकराकमें सजना ॥ २४ ॥ तपस्तीत्रवद्य जत नियम निष्टा जह- वित्रा । क्रिया कहा स्पटा अपि जिन यद्रष्टाशयतया ॥ त्वदाहा वज्ञाया नियत महिता यैव भगिना । यत्र कर्तुः अद्धाविधुरमभिचारा- यहिमन्वा' ॥ २५ ॥ लगाभ्रन्युय्याः के नियत मधिमात्रा नपिसढा । शयस्थान शास्त्रीधान न दनति तरायस्य इतये ॥ अविघ्र त) नित्रत्र सम समयम्तामसमग् । जसत तेन्द्रापि त्यजति न मगव्या गरभसः ॥ २६ ॥ परिभ्रम्यक्तेगार्भितमभि सहस्रेण ज्ञरता । मदाश्विद्रत्न त्व सपटि महरेव्यो तटपिचेत् ॥ मभो निःस्नेह सात्रतसमय सर्वावगणना । टवैति त्यामढा यत वरटं मुहा युवतय ॥ २७ ॥ महानदे यटाव्यसि जिन दवी यस्य पि पदे । न रुष्टस्तष्टश्च त्रिग्रान जनेपु कचिदपि ॥ भगन्नामस्वामिन् स्वमनसि महामंत्र मनिश्च । तथापि स्मर्त्तणा परद परम मगलमसि ॥ २८ ॥ मभी मागायामा भ्यसनरसि कत्वान्निज - मनः । समाधाना धायाग्तिलनिपयत्तो क्षाणि युगपत् ॥ इत प्रत्यावप्त स्थिर निहित नासाग्रनयना । टघत्य तस्तत्त्व किमपि यमिनस्ततिकळ भत्रान् ॥ २९ ॥ सुरदःस्तकुभ सिटन सुरभीत्व सुरमणि.। पितामांता श्राता विश्वरपि सुकृत्व च सुगुरुः ॥ परात्मा ब्रह्मापि त्वमसि परम दैवत मतो । नविद्यस्तत्त्व तद्वय मिहहि यत्त्व न भवसि ॥ ३० ॥ अक्रारारीवेणें स्त्वयिपरिणतान् पचपरमे । ष्टिनःस्पट् पद्याक्षर रच- नया नामनिगटत ॥ कलानाट व्यक्ते किमपि परम झम्इतिपय । सम- स्त व्यस्तं त्वां शरणद्रगुणा त्योमितिपदं ॥ ३१ ॥ नरागात्रैर्गस्तो न पुनरनुकप्यो गटपरः । कृपालुस्त्व त्तोन्यो न जगति नतेभ्यः प्रन- रल ॥ स्वय तैरत्यार्त्तैः किमितर सुरैश्वेति विमृत्रन । शियायास्मै धाम्ने मविहित नमस्योस्मि भवते ॥ ३२ ॥ नमोनाशक्ताय कचिदपि विर- क्ताय चनमो । नमःसबुद्धाय मसमदमरिद्धाय च नमः ॥ नमःसर्वज्ञाय स्मरणपर तज्झाय च नमो । नमःसर्वस्मै ते तटिटमिति सर्वायच नगः 11 ३३ ।। दलिन रजसे अश्वद्विश्वा चिंताय नमोनमः । महत तमसे श्री सर्वज्ञाधिपाय नम् ॥ जनहित कृते तुभ्य सत्त्वाधिकायनमः । मम- हसि पदे निस्ते गुण्ये शिवाय नमोनमः ॥ ३४ ॥ क्रसुम वटुदिवाह- तच्रुतौ किचनाई । कृतिभिरुरसि कठे वा गुणला दर्धाय ॥ जिनवर निजहर्षा रकर्षतो कार्पमेव । वरढ चरणयोस्ते वाक्यपुष्पोपहार II ३५ II माधु श्री सोमनको जनिपत मुनयो मौक्तिकानीव शुद्धा । स्तेथप्येकावलीव प्रगुण गुणवती श्रीमदाचार्य पक्तिः ॥ जीयाद्राज्या यदुनामिव गुरु जयचद्राद्वय श्री झुनीद्र.। तस्यामप्येप चितामणिरुचिर रुचिर्नायकःकृष्णदेवः ॥ ३६ ॥ निहित चरम पाढ श्री महिम्न स्तव- स्य । त्रिग्रुवन महितस्य श्री युगाडीश्वरस्य ॥ भ्रमर डव सदा तत् पाटपद्मोपजीवी । रुचिरमलघु रुचैःस्तोत्रमेतद्वय उत्त ॥ ३७ ॥ एव गारट सोमग्रुटर यशः स्तोम गुगाटीश्वर । चेतोभूज्जयचद्र मौलिभि- रमिष्टन्वान्वरं योगिभिः॥ज्ञानमाप्यविश्वाल राज दसमाव्हाट समाश्री- यते । मुक्ते मूर्धनिरत्नक्षेखररमावम्हैकतेजोमयी ॥ ३८ ॥</p>
+<p>इति महिद्ध स्तोत्र समाप्त ॥</p>
+<p>शिखरिणी वृत्त ॥</p>
+<p>मनीना दस्तवर्ध खलुदुरधिगञ्योमृत भुजा । गुणाना ते राशि कल्यति नरस्तत्कथममु ॥ विवक्षु गैत्सुक्यात्स्वधिय मविजानन् जड- मति । निंधातुकुभातनिंधिमभिलपामीहपयसा ॥ १ ॥ त्वमीक्षानोस्मा- क वयमपिच भूत्यास्तव विभो । तदुचैभृवाना भनसि न कथ इतवरद ।। यदामादक्षेण स्फ़रति तव लज्जा जडधिया । धिय स्वस्यादाने वट किमिति कार्षण्य मतुल।।२।।न रोधो नावता नच खलभय ना नवसरो। न- चासिद्धिर्भास्याचिरपरिचयेनोचटवच विभोत्वत्सेवायामिहयटपि सौ कर्य मखिलं । तथाप्यस्मचेतो इतमितरसेवाखुइयति ॥ ३ ॥ श्रुते न व्यासगो नच सतत सगोपि सुविदा । मभगो नोत्साहस्तपसि नच दान नविरति ॥ गुणैग्स्पृष्टनो वत जनममु तारयसि चे । जाडाना- मुद्धारे वरद तवकाहो पुरुषिका ॥ ४ ॥ भजतोर्भामामप्यहह विषया रूड मनस । स्तदुद्धारे माभू श्रुधित विनियोगो जडधिया॥ त्यजामो ञ्यासग विषम विषयाणा यटितटा । स्वयतूर्ण तीर्णा स्त्वयि फिमिते दैन्येन भगवन् ॥ ५ ॥ त्वमुद्धत्तां नृणामपि भवषयो धौनिपत्तता । विदित्वे त्यागाते दुरितभरग्रुग्नोपि शरण ॥ क्ररूद्धारनोचेत्सममिइ- मदीयैअदुरिते । पराभृति गता वत वत विवाट व्यतिकरे ॥ ६ ॥ मयागी चके त्व परमपट लाभाहित थिया । त्वमीशौदासि य भजसि- यदि बाच्यं किम्रु पुन ॥ विदूरेऽभीटार्थं प्रतितरण कीर्तिं किमितिमे । कुतागीकार स्तव परपनुण भाव न भजसि ॥ ७ ॥ स्वमीगस्पर्नुणां वकुल भवभार निरसय । भतवर्थीमाहक्षे श्रियंमनुमपेया नितृतुपे ॥ लक्षाह विभव ॥ ८ ॥ उटासीनो नाथ स्त्वमिह भजतामप्य भजतां। सुख वा दु ख वा नरवलु समदृश्वा २३हरयसि ॥ पर त्वत्रामैवावति जन ममुं विध्न भरतो । भिंधैव श्रान्या तत्त्वयि किमपि मोध वत यश ॥ ९ ॥ त्रिलोकी त्वामतर्व सति जगटीशेति महिमा । तव श्रगव्यो लोकेऽखिल जन चमत्कार जनन ॥ मम त्वामप्यत त्वं दि निवहत किंचन यशो । विना पुण्ये कीर्ति र्जगति किल कश्चित्र ल- भते ॥ १०॥ समच्छित्रामेश्री कृतकलुप कमेग्नि पटले । मदेया सैवा श्च स्वयभिइ सम्रुद्घाटच सहसा ॥ अये कीतिं सौधाकर किरण कां- त्या सहचरीं । मदीय ता महा श्रिय मवितरन कि न भजसे ॥ ११॥ प्रकुर्वन्त पापा न्यनि भय मुपेमो नहि मनारु। तवैवार्थेऽस्माभिव्येरीच दुरिताना व्यतिकरः ॥ विनामाद्देस्ते विपमभव पायोऽधि पतितैः। कुँथ कार लभ्या वग्टयति तो ढार पटवी ॥ १२ ॥ त्यमुद्धर्तु दीनान् दुरित भर भुग्नानवि विभो । भवाव्धो निक्षेष्तु ममदुरित मत्याग्रह पर ।। दिहसामो झल्लानिहहि पत वाद व्यतिकरे । प्रतिज्ञाया जस्यो छसति इढ भृमिः खल इतः ॥ १३ ॥ समसस्व नाक्ष्णोर्न च वरट चित्रोन्नकृति भाक्ता नवा लक्षः स्वप्ने कथमपि न मेव्योऽसि वप्रपा॥ तथाप्यस्मच्चेत स्त्वयि भजति रागाद्वभगता । न जाने तद्रह्मन्क- त्तममभिचारं मथयसि ॥ १४ ॥ भवश्वभ्रापातः स्फुरति वत राग मभवइत्युपास्ते लां लोको वत निहंतरागच विमृशन् ॥ अये चित्र चित्र अरितमविर्चित्य वरद्ते । अतोप्यंतर्नृणा अतुल मनुराग जन- यसि ॥ १५ ॥ निशम्य स्व दास कचिवपि विपद्विग्नितत्तुं। त्वरतेस्वा त्रीडा र्छदि निद्दतो हत विभवः ॥ अये मामा क्रान्तं इड्र दुरितऌटान् नि करैः। म्रहुः पश्यन्पश्चन्वत् वत न, लङ्घा कल्यसि॥१६॥पयोघेर्माभीर्थ विपमतिमिनकै 'रूप हत ब्रह्मन्धत्ते सतत सुपुमां तत् द्वयमपि ।। १७'॥ 'पशुर्धेनः'' शैलो मणिरवनि जन्मातरू रथ, स्फ़ुटं याचा ढैन्ये ददति मितमर्थे कथमपि । तव ब्रह्मनस्वैर शियमंपरिमेयां वितरतो । न जाने त्रैलोंग्ये कतरदु पंगानं चिलसति ॥ १८ ॥</p>
+<p>--- शार्टूल विकीडितम् । 17t</p>
+<p>इत्थ भक्ति भरातुरेण मनसा वाचामगम्योपियों । नूनं नाथनूँतों-- सि शीघर्त्तचेरत्युव काव्यूर्भया ॥ तुष्टोयत्रसि सामत् भवभव छेशा~इन्छ इंतमा । मगीकुर्वनुरुपया जिनपत्ते नोवेदनगीई रू ॥ '१९ ॥</p>
+<p>् ॥ अनुष्ठुम् ॥</p>
+<p>॥ लगनगोऽसि भगवन्नगमग्यर्जुकप्यताम् ॥</p>
+<p>॥ ययायनागससर्गैः कहिंचित्परिभूयते ॥ २० ॥ 1-1-1 इति अमर्णोपासक टलपतिरायं विरेचित सिंह विश्वेगा स्तोजम् ॥दे॥ שדרים והקין איז איז איזרוריקור היוש הפירה וריקות<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">1</a></sup> चयं ॥ तदे० ॥ ४॥ मदेशःखस्येकः स्पृत्तातिखलु टिक्स्थानपिपशन्- पृथग्देत्रैः स्वस्याप्यवयवविहीन स्तदपिसः ॥ त० ॥ ५ ॥ दिगंते जीवोयं त्रजति समयैकेन घटयत्रभोऽणुत्रिः संख्यांस्तद्पिचनिरंशोहि- समयः ॥ त० ॥ ६ ॥ अणोशीतादीनां द्वयमिह चतुर्णा निगदितं कुतः रकंधे चाष्टौ कथमिहहि शब्दादिधटना ॥ त० ॥ ७ ॥ कृतं पुसा कर्म भभवति कथं तस्प घटना-निरादिः स्याद्वास्ता कथमिइनिरादेविं- यटनं ॥ त० ॥ ८ ॥</p>
+<p>।। इति सिद्धान्तेऽछपदार्था दुर्राधगम्या समाप्ता ।।</p>
+<p>६ ॥ श्रीमहावीराष्ट्रक लिख्यते ॥</p>
+<p>यदीये चैतन्ये मुकर इव भावाश्विदचितः-समभ्रातिजीव्य व्यय जनिल्रसतोंतरहिताः ॥जगत्साक्षि मार्गप्रगटनपरो भानुखियो-महावीरः</p>
+<p>नयनपथगामी भवतुनः ॥ १ ॥ अताम्रयचधुः स्वामी कमल युगलं स्पटरहितं जनान कोपाथाय प्रकटयति वाभ्यंतरमपि ॥ .र्फुट मुर्तिर्यस्यमञमसमर्यां वातिविमला महावीर० ॥ २ ॥ नमन्नाकें- द्राली मुकुटमणिभाजालजटिल लसत्पादां भोजद्रयमिह यदीय तनुभृता भवञ्चाला ज्ञान्त्ये प्रभवति जलं वा स्मृतमपि महावीर स्वामी० ॥३॥ चदर्चाभावेन प्रमुदितमना दर्दुर इह क्षणादासीत्स्वर्गागुणगणसमृद्ध सु- स्वनिधे. लभते सञ्चक्ताः शिव ग्रुख समानं किग्रुतदा महावीर स्वामी० श ४ ॥ कनत्स्वर्णांभासोप्यपगत तनुर्झांननिवदो विचित्रात्माप्येको नृ- पतिवरसिद्धार्थतनय अजन्मापि श्रीमान् विगतभवरागोऽद्रुशुतगतिः महावीर:० ॥ ५॥ यदीया चाग्गंगा विविध नय कछोल विमला वहद् ज्ञानाभोधिर्जगति जनतायाश्वपयति । इटानी मप्येषा चुधजनमरालैः कुमारानस्थायामपि निजवलायेनविजितः स्फुरत्रित्यानदमशमपद रा- ज्यायसजता महावीरः० ॥ ७॥ महा मोहातक म्रजमन पराकस्मिक मिषक् निरापेक्षो बधुर्विदित महिमामंगलकरः शरण्यःसाधूना भवभय भूताम्रत्तमगुणो महावीरः० ॥ ८ ॥</p>
+<p>अनुप्टुप्.</p>
+<p>महावीराष्ट्रक स्तोत्रं भक्त्याभाग्येंदुनाकुतं</p>
+<p>यःपठेच्रूणुयाद्वापि सयातिपरमांगति ॥ ९ ॥</p>
+<p>इति महात्रीराष्टक स्तोत्रम् ॥</p>
+<p>७ अथ जिन सहम्र नाम स्तोत्रम्।।</p>
+<p>मभो भवांग भोगेषु निर्त्रिण्णो दुःखमीरुकः ॥ ॥ एप विज्ञापयाण्टिता तरण्य करणार्णवम् ॥ १॥ सुखलाल सटामोहाद्भ्रा- म्यन्वहि रितस्ततः ॥ सुर्खेकहेतोर्नभाषि तव न ज्ञातवान्पुरा ॥ २ ॥ अत्र मोइग्रहावेश शैथिल्यात्किचिदुन्मुख अनतगुणमाप्तेभ्य स्त्वाश्च- ' त्वास्तोतुम्रुयतः भक्त्या मोत्साधमानोपि दूर शक्त्या तिरम्कृतः ॥ त्वा- नामाष्टसहस्रेण स्तुलात्मानपुनाम्यर ॥ ४ ॥ दिन सर्वत्र यहहि ती- र्यक्रन्नाय योगिना । निर्वाण वहा उद्धान्त कृताचाहोत्तरैः शतैः॥५॥</p>
+<p>রখ্যা जिनो जिनदो जिनराट् जिनपृष्टो जिनोत्तमं । जिनाधिपो जि- नाधीशो जिनस्वामी जिनेश्वर ॥ ६ ॥ जिननाथोजिनपतिजिनराजो. गिनाधिराट् । जिनमधुर्जिनविशुर्जिनमर्ता जिनानिम् ॥ ७॥ जिन नेता जिने शानो जिनेनो जिन नायक । जिनेट् जिन परिवृढो जिन देवो त्रिनेशिप्तां ॥ ८ ॥ जिनापि राजो जिनपो जिनेशी जिनशा- १४ सिद्धांत शिरोमणि-प्रथम खण्ड.स्मर्ममार निर्मालकर्मनबीता नुर्मिनाधोऽपि-जिताधिपतिर्जिनपालक. ॥ ९ ॥ जिनचंद्रोः किनादित्यो; जिनाको जिनकुजर । लजितेदुर्जिन धोरेयो , जिन धर्यो- जिनोत्तर 11: १० 11 जिनवर्यो जिनवरों जिनसिंहो जिनोद्वह । जिन र्षभो जिनदृषौ जिन रत्नं जिनो रसुं।। ११ ।। जिनेशो जिनशाईलो जिनाय्यो जिनधुंगव । जिनहसो जिनोत्तसो जिननागो जिनाग्रणी al १२ ॥ जिनमचेकश्च जिनमुद्धर्थी जिनसत्त्वम् । जिनमुबई- परमजिनो जिनधुरोगम् ॥ १२ ॥ जिनश्रेष्ठो जिनश्रेयु जिनुग्रुख्यो जिनाग्रम् ।श्री जिनश्रोत्तर्म जिनो जिनवृटारकोरिजित् ॥ १४ ॥ निर्वित्नो वि- रजा शुद्धो निस्तमस्को निरंजनं । घातिकर्मातक कर्म मर्मे वित्कर्महा- नघ ॥ १५ ॥ वीतरागोुसुटद्वेषो निर्माहो निर्मदोगदः । विवृष्णोनि- र्ममोऽसगो निर्भयोवीतविस्मय: गि १६ गी अस्वभो नि श्रमोऽजन्मा निः चेद्रोनिर्जरोमर । अरत्पतीतो निश्चित्तोनिर्विपादासिपष्टिनित् ॥ १७॥</p>
+<p>े - इति जिनशतम् समाप्तम् ॥ - ज ो जम सुर्वे सुर्वे वित्सर्वदर्शी सर्वावलोकन, अनत निक्रमोनत वीर्योत्तजत छपात्मक ॥१८॥ अनंत सौख्यो विश्वशो विश्वदर्थाखिलार्थटक् न्यसटक् विश्वतश्वधुविश्वचंधुरशेपवित् ॥ १९ ॥ आनंट परमानद सदानदं सदोदय । नित्या नदोः महानद् परानंदः परोटय ॥२० ॥ परमोजः परतेज परंधाम परमह । मत्यांज्योति परंज्योति परंत्रस परगइ ॥ २१ ॥ मलामातमा मुद्रुद्धात्मा महात्मात्ममहोदय । परमात्मा अज्ञांतात्मा परत्मात्म निकेतन् ॥ २२ ॥ परमेष्ठी महिष्ठात्मा अष्ठाः 🗃 त्त्मा स्वात्मनिष्ठित- । ब्रह्मनिष्टो महानिष्टो निरूढात्मा दढात्म- ८ चक् ॥ २३ ॥ एकवित्रो महाविद्यो महाव्रह्म पदेश्वर । षच ब्रह्ममय सार्वे सर्वे विद्येश्वर सुभू ॥ २४ ॥ अनत- धीरनंतात्मा नतराक्तिरनृतदक् सत् ॥ २५ ॥ सदामुकाञः सर्वार्थः सांशात्कारीसमंग्रथी कर्मसांशी जगुचासुरखुसात्मा जगुत्स्थृति ॥ २६ ॥ निरुगुंचाधोमुत्तवर्यात्मा धर्म चर्क्वविदाय भूतात्मा सहज ड्योतिविश्वरंगोतीरतीर्द्रियः ॥२७॥केवलीकेवलालोको लोकालोक विलोकन विविक्त केवलेठिज्यक्त शरण्योऽचित्यवैभव ॥ २८ ॥ विश्वस्टइविश्वरूपीत्पा विश्वात्मा विश्व- तोमुख विश्वव्यापी खयज्योतिचिंत्यात्मामितमभ ॥ २९ ॥ महौटायेा महात्रोधी महालासोमहोदयः महोषभोगीमुगतिर्भहाभोगोमहायल ।।२०॥</p>
+<p>इति सर्वज्ञवात समाप्तम् २ 🖟</p>
+<p>ेयहाहों भगवानईन्महोहों मधवार्चितः भूतार्थयहपुरुषो भूतार्थ ऋतुपूरुपं ॥ ३१ ॥ पूज्यो भट्टारकः तत्र भवानत्र भवान्महान महा महाईस्तनायुस्ततोदीर्घायुग्ध्यंवारु ॥ ३२ ॥ आराभ्यः परमाराध्यः पचकल्पाणपूजित दग्विशुद्धिगणोटग्रो रसुधाराचितास्पद. ॥ ३३ ॥ सुखमदर्शीदिव्योजाः श्रचीसेवितमातृक स्याद्रलगर्भो श्रीपूतगर्भोगर्भ- त्सवीस्थित ॥ ३४ ॥ टिव्योपचारोपचित पद्मभूनिंध्कलःस्वज सद्दीर्यजन्मापुण्यागो भाखानुद्भृतदैयत ॥ ३५ ॥ विश्वविज्ञातसभूतो विश्वदेवागमाण्नुतः श्रचीम्एमति उद सहस्राक्षहगुत्सवः ॥ ३६ ॥ चत्यवैरावतासीन. सर्वजक नमस्कृतः हर्षा कुलामरखगथारणपिंमतो- त्सवः ॥ ३७ ॥ व्योमविञ्चपदारता स्नानपीतायिताद्रिराट्'तीर्थेशम- न्यदुग्धान्धि स्नानायुस्नातवासवः ॥ ३८ ॥ गधायुपूत त्रैलोक्योः वज्रश्चीशुचिश्रवाः कृतार्थितशचीहस्तः ग्रकोपृष्टे-नायकः ॥ ३९ ॥ राक्रारंच्धानद चृत्यः अची विस्मापितांविकः,इद्रेवृत्यत्तपितृको रैदपूर्ण यनोरथः ॥ ४० ॥ आज्ञार्थांड कृता सेवा देवर्पीष्ट जिवोचमः दीक्षाक्षण</p>
+<p>सुन्टजगद्भुर्भुवः स्वःपतीडितः ॥ ४१ ॥ क्रुनेर निर्मितास्थानः श्री यज्ञांगममृतंयज्ञो हविःस्तुत्यः स्तुतीश्वरः भावोमहामहपतिर्महायज्ञोग्रया- जकः ॥ ४३ ॥ दयायागो जगत्पूज्यः पूजाईो जगदर्चितः देवाधिदेवः त्राकाच्यों देवदेवो जगदुगुरुः ॥४४॥ संभूतदेव संघार्च्यः पुद्मयानो, जयद्रजी भामंडली चतुःपष्टी चामरो देव दुदुभिः ॥ ४५॥ वागस्पृ- ष्टासनस्तत्र त्रयराट्षुप्पटृष्टि भाक् टिव्याशोको मानमईासगीताहेष्टि- मंगलः ॥ ४६ ॥</p>
+<p>इति यज्ञाईशतम्. ३</p>
+<p>तीर्थकृत्तीर्थस्रट्तीर्थकर स्तीर्थकरःस्ट्रहक् तीर्थकर्तातीर्थभर्त्तातीर्थेश~ स्तीर्थनायकः ॥ ४७ ॥ धर्म तीर्थकरस्तीर्थ मणेता तीर्थकारकः तीर्थ प्रवर्क्तकस्तीर्थवेधास्तीर्थ विधायकः ॥ ४८ ॥ सत्यतीर्थकरस्तीर्थ सेव्य स्तैर्थिकतारकः सत्य वाज्याधिपः सत्यशासनो प्रतिशासनः ॥ ४९ ॥ स्याद्वाही दिव्यगीर्दिव्य भ्वनिख्याहतार्थवाक् पुण्य वागर्थ्य वागर्द्ध माग गे योक्तिरिडवारु ॥ ५० ॥ अनेकात दिगेकान्त व्यांत भिइर्न- यातकृत सार्थवागमयत्नोक्तिः मतितीर्थमदव्ववाक् ॥ ५१ ॥ स्यात्कार ध्वज बागी हा पेतवागचलीष्टवारू अपौरुपेय वारु ज्ञास्तारुद्धवाकस- सर्भगिवाक् ॥ ५२ ॥ अवर्ध्धगी सर्व भाषा मयगीव्यक्त वर्ध्व- गीः अमोघ बागक्रम वा गवाच्यानत वागत्राक्तु ॥ ५२ ॥ 'अद्वैतभीः स्तृतगीः सत्यानु भयगी'सुगीः योजन व्यापगीः कीर गौरगीस्तीर्यकृत्वगीः ॥ ५४ ॥ अब्येकः श्रव्यग्रः स- द्गुश्चित्रगुःपरमार्थगुः भगातगुः माश्वितगुः गुगुर्नियतकालगुः ॥ ५५॥ चुश्रतिःशुश्रतो याज्य श्रुनिः शुश्रमहायुतिः वर्मश्रतिः अतिपतिःश्रत्य-</p>
+<p>र्तात्रपश्चतिः ॥ ५६ ॥ निर्वाणमार्गडिग्मार्ग देशकः सर्वमार्गटिक् सा- रस्वतपगस्तीर्थ परमोत्तमनीर्थकत् ॥ ५७ ॥ देरा वाग्मीश्वरो धर्मत्रा- सको धर्मदेशकः वागीश्वर स्वयीनायस्विभंगीशोगिरापतिः॥ ५८ ॥ सि- द्धाः सिद्धवागाज्ञा सिद्धःसिद्धैकशासनः जगत्मसिद्धसिद्धान्त सिद्ध- मंत्र:मुसिद्धवारु ॥ ५९ ॥ शुचि श्रवा निरुक्तोक्तिः तंत्रकृन्न्यायशास- कृत महिष्ठ वाग्महा नाटः कवीटो दुदुभिस्वनः ॥ ५० ॥</p>
+<p>इति तीर्थकुच्छतं ॥ नाथः पतिः परिदृढः स्वामीभर्तां विग्रुः मग्रुः ईश्वरोधीश्वरो धी- त्रो धीशानो धीशिते शिता ॥ ६१ ॥ ईशोधिपति रीशान इनइद्रो- थिपोधिभूः महेश्वरो महेज्ञानो महेज्ञः परमेज्ञिता ॥ ६२ ॥ अधिदेवो महादेवो टेवसिधवनेश्वरः विश्वेशो विश्वभूतेशोविश्वेद्वविश्वेत्वरोधिराद्<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">2</a></sup> मात्मनः माणायाम् चणः सिद्धः गत्याहारो जितेद्रियः ॥ ७३ ॥ धा-रणाधीश्वरो धर्म ध्याननिष्ठः समाधिरोट्- सफुरत्समीर् सामान् पूर्व करणनायकः ॥ ७४-॥ निर्ध्रेथ नाथो योगीद्र कर्षिः साधुर्यतिमुनिः महर्षिः साधु धोरेयो यति नायो मुनीश्वरः ॥ ७५ ॥ ुमहामुनिर्मुहा मौनी महाध्यानी महात्रती महालमो महाशीलो महाशांतो महावमः ll ७६ ll निर्ऌेपो निर्भ्रमः रवान्तो धर्माध्यक्षो टयाध्वजः ब्रह्मयोनिः स्वयंबुद्धो व्रह्मको वह्म तत्ववित् ॥ ७७ ॥ पूतात्मा, स्नातकोदातौ भुटतो वीतमत्सरः धर्म, हथा ' युषो क्षोभ्यः मपूतात्माग्रुतोत्सवः 👖 ७८ ॥ मंत्रमृतिं स्वसोम्यात्मा स्वतत्रो ब्रह्म संभवः सुर्भसन्नो ग्रणी भोधिः पुण्यापुण्य निरोध हः ॥ ७९ ॥ मुसंहत्तः ‘ मुगुप्तात्मा सिद्धी- त्मा निरुपछवः महोदकीं महोपायो जंगदेकः पितामहः ॥ ८० ॥ महा कारुणिको गुण्यों महा क्लेशाकुशश्रुचिः अरिजयः सदायोगः संटामो- गैः सदाधतिः ॥ ८१ ॥ परमोटा सितानाखान् सप्ताशीः जातनायकः अपूर्व वैंगो योगर्जी धर्ममूर्तिरधर्मधर् ॥ ८२ ॥. वस्त्रमाहा वस्त्रपतिः कतकत्यः कृतकतुः गुणाकरो गुणोन्छेदी निर्निमेषो निराश्रयः ॥ ८३॥ सुरिः सुनय तत्वज्ञो महामैत्रीमंयः समी पक्षीणवंधों 'निद्वद्वो गुणाग्रणीः ॥ ८४ ॥</p>
+<p>- - - इति योग शतः समाप्तम् े जा गर्नाक</p>
+<p>TITT I TAL F - निर्वाणः साग्रः पांजैःर्भहासाधुरुदात्टतः विमला मोक्ष शुद्धाभः श्रीधरोदत्त इत्यपि ॥-८५-॥-अभूलामोऽप्युद्धरोधिः सज्यथ ज्ञिवस्त-या धुप्पांनलिः ज्ञिवगणउत्साहो ज्ञान संज्ञकः ॥ ८६ ॥ परमेश्वर इ- त्युको विमलेशो यशोधर! कृष्णो ज्ञानमतिः शुद्धुमतिः श्रीभद्र शाति- युक् 11 ८७,11 व्याभस्तद्दवितः, समवश्राभिनदनः मुनिभि,, मुमतिः गर्द्धमभुः मोक्तुः सुपार्श्वकुः ॥ ८८ ॥ चडमभुः पुरुषदन्तः श्रीतृह्य वेष आंग्ड्यः वासुपूज्यश्च विमलोनंतजिद्धर्मं इत्यपि ॥ ८९ ॥ शाति कुशुर रोमसिः सुवतो नमिरप्यतः नेमिः पार्श्वा रर्द्धमानो महावीरः सुवीरकः । ९० ॥ सन्मतिश्वाकयमिहतिमहावीर इत्यपि महापद्मः सरदेवः छ- प्रभुध स्वयमगः ॥ ९१ ॥ सर्वायुधोजयो देवो भवेदुदयदेवकः प्रभा- देव उद्कश्च प्रश्न कीर्ति जयागिधः ॥ ९२ ॥ पूर्णबुद्धिर्निष्कपायो विहोयो विमलमभः बहलो निर्मलश्चित्रगुप्तः समघि गुप्तकः ॥ ९३ ॥ स्वयंभूश्रापि कदर्पो जयनाय इतीरितः श्रीविमलो दिव्यवादोनतवी- रोप्युदीरितः ॥ ९४ ॥ प्ररुदेचोयसुविधिः महापारमितो व्ययः पुराण ग्रुरुषो धर्म सारथिः शिवकीर्तिनः ॥ ९५ ॥ विश्वकर्माक्षरोउद्या विश्व अर्विभ्वनायकः दिगवरो निरातको निरारेको भवातकः ॥ ९६ ॥ इंद्रातो नयोत्तुगो निष्कलंकः कलाधरः सर्वं क्लेग्ना पहोक्षम्यः क्षातः श्रीव्रक्षलक्षणः ॥ ९७ ॥</p>
+<p>इति निर्वाण शतम. ७.</p>
+<p>'द्रह्मा चतुर्मुलो घाना विधाता कमलासनः अञ्जभूरात्मभूः स्नष्टा छरज्येष्ठा मजापतिः ॥ ९८ ॥ हिरण्यगर्भां वेदन्ना वेदांगो वेदपारगः अजो मनु जतानदो इसयानखयीमयः ॥ ९९ ॥ निष्णु सिविक्रमः श्रीरिः श्रीपति. पुरपोत्तमः वैकुठः पुडरीकाक्षेहपीकेशोहरि स्वभूः ll १०० ll विश्वभरो सुर-ासी माउनो बलिबंघनः अधोक्षजो मधु- द्वेपी केशवो विष्टरश्रवाः ॥ १०१ ॥ श्रीवत्स लाउनः श्रीमानच्युतो नरकातकः विष्यउसेनश्रकनतीं पद्मनामो जनार्दनः ॥१०२॥ श्रीकटः शंकरः शधुः कपाली ष्टपकेतनः मृत्युजयो विरूपाक्षेा वामदेपसिलो- चनः ॥ ३ ॥ उमापतिः पशुपतिः स्मरारित्तिपुरातकः अर्धनारी स्वरो- रुद्धो भवोभर्गः सदाशिव ॥ ४॥ जगत्कर्ता नजारातिरनादि निजनो इरः महासेनम्तारकजिद्रणनायो तिनायकः ॥ ५ ॥ विरोचनो तियद- रन द्वादशात्मा विभावसुः द्विजाराध्यो बृइन्द्रानुश्रित्रभानुस्तनूनपात् । ६ ॥ द्विजराजः सुधीः शोचिरोषधी शोकलानिघिः नक्षत्रनाथः शु- श्वांशः सोमः क्रमुदवांधवः ॥ ७ ॥ छेखर्पभो निलःपुण्यजनः पुण्यज- ने खरः धर्मराजो भोगिराजःमचेताभूमिनंदनः ॥ ८ ॥ सिहिकातनय स्थायानंदनो बृहतापतिः पूर्वदेवो पदेष्टाच द्विजराज सम्रद्भवः ॥९॥</p>
+<p>इति त्रह्मशतम्.</p>
+<p>बुद्धो दशवलः शावयः पडभिइस्तथागतः समंतभद्रः सुगतःश्री- चनो मूलकोटिटिक् ॥ १० ॥ सिद्धार्थो मारजिच्छास्ताक्षणिकैक सुलक्षणः वोधिसत्को निर्विकल्पटर्शनोद्वयमात्रपि ॥ ११ ॥ महाक्रपा∽ र्व्हेनैरात्म्यवादी संतानज्ञासकः सामान्य लक्षणचणः पचस्कधमयाल- दक् ॥ १२ ॥ भूतार्थभावनासिद्धश्रानुभूमिक्तज्ञासनः चतुरार्यः सत्य- वक्ता निराश्रयविदन्वयः ॥ १३ ॥ योगोवैशेषिकस्तुच्छा भावमित् पद पदार्थदर् नैय्यायिकः पोडशार्थः वाडीपंचार्थं वर्णकः ॥ १४॥ ज्ञानांतरा यक्ष वोधः समवायत्रज्ञार्थभित् भक्तेकसाधकर्मातो निर्विज्ञे- पगुणामतः ॥ १५ ॥ साक्षः समीक्षः कपिलः पंचविंशतितत्ववित् व्य- क्ताव्यक्तं सुझानीझानचैतन्यमेदहरू ॥ १६ ॥ अख सविदित झान वादी सत्कार्य वादवित् निष्पमाणोऽक्षप्रमाणःस्याद्वाइकारिकाक्षदक्<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">3</a></sup> 1) २२ ॥ पुरदरो विद्ध कर्णो चेदाती सविदस्यी बढाद्वयी स्फोटवादी पाखडव्रोनयौधयुरु ॥ २३ ॥</p>
+<p>इति बुद्धशतम्.</p>
+<p>अतकृत्पारकृत्तीर माप्तः पारेततः स्थितः त्रिदडी दडितारा ि.र ज्ञान कर्म सम्रचयीः ॥ २४ ॥ सहतध्वनिरुत्सन योगः सुप्तार्णवोयमः योगः श्रेहापयायोगः कीटड् निर्रेषनोयतः ॥ २५ ॥ स्थिति स्थुल वपुर्येगो गीर्मणो योग कार्क्यक. मृक्ष्मवाक्चित्त योगस्थः सूक्ष्मीकृत वपुःक्रियः ॥ २६ ॥ सूस्म कार्य क्रियास्थायी सूक्ष्मवाविचत्त योगहा एक दडीच परमहसः परमशवरः ॥ २७॥ नैष्कर्म सिद्धः परमःनि- र्जरः मज्वलत्मभः मोधकर्मा शुटत्कर्म पाशःसैलेक्य संस्कृत ॥ २८ ॥। गुकाकारो रसास्ताटः विश्वाकार रसाकुलः अजीवन्मृतको जाग्रदसुप्तः शुन्यतामयः ॥ २९ ॥ भेयानयोगीचतुरः जितिलक्ष गुणोगुणः भीष- त्तानट पर्यायो तित्रा संस्कार नाशकः ॥ ३० ॥ इद्धो निर्वचनीयोणु- रणीयाननणुत्रियः भेष्ट. वेयान्स्विरोनेष्टः अेश्वेञ्येष्टः छनिष्टितः ॥३१॥ भूतार्थ सुरो भूतार्थः दूर परमनिर्गुण. व्यवहार सुसुरोति जागरूकोति सुस्थित ॥ ३२ ॥ उद्तिोडिति माहात्म्यो निरपाधि रतिक्रिय. अ- मेय महिमात्यतशुद्ध. सिद्धि स्वयंवर' ॥ ३३ ॥ सिद्धानुज' सिद्ध- पतिः पार्थं सिद्ध गुण स्थितिः सिद्ध सगेन्मुख सिद्धालिंगे सिद्धो पगुहरू. ॥ ३४ ॥ पुष्टोष्टादश सारस शीलाख पुण्य सभय; हत्ताग्र युग्रे परमः शुन्नवेत्र्योपचारकृत्. ॥ ३५ ॥ क्षेपिष्टें।त्यक्षण सम्वा पच छन्रश्चरस्थितिः हासहति म्कृत्यासीत्रयोटग कलिमग्रुतः ॥ ३६ ॥ अपदो याजको याज्यो याज्यो नग्न परिग्रहः अनप्रिहोत् परमनिस्प्रहो- त्यत निर्हपः ॥ ३७ ॥ अशिष्यो गासको टीको दीक्षको हीसितोट- यः अगम्यो मसको, रम्यो रमको ज्ञाननिईर. ॥ ३८ ॥</p>
+<p>इत्यंत कुच्छतम्.</p>
+<p>महा योगीस्वरो द्रव्य सिद्धोदेहोपुनर्भवः ज्ञानैकचिज्जीवधनःसि-ं द्धो लोकाग्रनामकः ॥ ३९ ॥</p>
+<p>इत्यंताष्टकम.</p>
+<p>इदमष्टोत्तर नाम्नां सहसं भक्तितोहतं योनता नाम धीतेसौ ह- चयंताधुक्ति मश्चते ॥ ४० ॥ इदं लोकोत्तण्युसा इट शरणग्रुत्तम ईदं मंगलमधीय इद परम पावनं ॥ ४१ ॥ इटमेवपर तीर्थ मिदमेवेष्ट सा- धनं इटमेवाखिलक्लेज्ञ संक्लेज्ञ क्षय कारणं ॥ ४२ ॥ एतेषा मेक- मप्पईनाम्नाम्रचारयन्नेयैः मुच्यतेकि पुनः सर्वान्यर्थज्ञस्तु जिना- यते ॥ १४३ ॥</p>
+<p>इतिश्री जिनसहस्रनामानि.<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">4</a></sup> ण्हातिकोपिकिं विनाविशेप नाम्नादिस्तन्निरर्थकमेवतत् ॥ ९ ॥ वण पिंडी पादछेपादेको लोक प्रयोजने उपयोगों विशेषैः स्पात्सामान्येन च कहिंचित् ।। १० ॥ ऋजु सूत्र नये। वस्तु नातीत नाप्यनागत म- न्यते केवल यस्त वर्तमान तथा निज ॥ ११ ॥ अती तेनानागतेन परकी येण बस्तुना नकार्य सिद्धि रित्येत दर्शहगन पद्मवत् ॥ १२ ॥ नामादिषु चतुर्थ्वेष भावमेवचमन्यते ननाम स्थापना द्रव्याण्येवमग्रेत- नावपि ॥ १३ ॥ अर्थ शब्दनयोनेकैः पर्यायैरेकमेवपत् मन्यते कुम कलज्ज घटायैकार्थ वाचकाः ॥ १४ ॥ वृत्ते सम्भिरूढोर्थ भिन्नपर्याय भेटतः भिन्नार्थं कुम कलक घटा घटपटादिवत् ॥ १५ ॥ यदि पर्यायभेटपि न भेटोवस्तुनोभवेत् भिन्न पर्याययोर्नस्यात्सकुम पटयोरपि II १६ II एकपर्यायाभिधेय मणिवस्तु च मन्यते कार्य स्वकीय कुर्वाण मेच भूतनयोघुवः ॥ १७॥ घटकार्यमकुर्वाणः पीष्पतेतत्तयासचेत तदा पट्टेपिन घट व्यपदेशः किमिप्यते ॥ १८ ॥ यथोत्तर विशुद्धास्युः न- र्यासप्तप्पमीतया एकैकः स्याच्छतविधस्ततः सप्तशतान्यपि ॥ १९ ॥ अधैव भूत समभिर ढयीः झव्द एवचेत् अतर्भायस्तदापच नयापच द्यतीभिदा ॥ २० ॥ टब्यास्निक पर्यायास्तिकयोरतर्भवेति सर्वेमी प्र- यमे मथम चतुष्ट्य मत्येचात्याख्रयस्तत्र ॥ २१ ॥</p>
+<p>वसततिलका</p>
+<p>सर्जेनया अपि विरोध मतो पिथस्ते</p>
+<p>सभूय साधु समय भगवन्भजते</p>
+<p>भूयाइव प्रतिभटा भुवि सार्व भौंग</p>
+<p>पाटाउुज मधनयुक्त पराजिताद्रारु ॥ २२ ॥ इत्य नयार्थ कवचः सुसमैजितेंदु वीरोर्चितः सविनयं विनयाविधेत श्रीद्वीपवदिरवरे विजयादिदेव सूरीशितुर्विजयसिंह गुरुश्रतुष्टौं ॥२३॥</p>
+<p>इति बीर स्तवनं.</p>
+<p>९ अथेदमारम्यते दर्शन स्तोत्रम.</p>
+<p>दर्शन देवदेवस्य दर्शनं पाप नाशनं दर्शनं स्वर्ग सौख्यान दर्शन मोक्ष साधनं ॥ १ ॥ दशैनेन जिनेंद्राणा साधूनां वदनेनच न तिष्टंति चिर पापं डिद्रहस्ते यथोटक ॥ २ ॥ वीतरांग मुखरष्ठवा पद्मराग समप्रभ वहु जन्म कृत पापं दर्शनेनेव नश्यति ॥ ३ ॥ दर्शन जिन सूर्यस्य ससार व्वांतनाशनं बोधनंचित्त पद्मस्य करोत्यर्थं प्रकाशनं II ४ ।। दर्जन जिन चद्रस्य सद्धर्मा गृतवर्षेण जन्मनोध विनाशाय वि- तनोति सखं चिर ॥ ५ ॥</p>
+<p>जीवारि तत्व प्रतिदर्शकायः सम्पृक्त मुख्याष्ट्र गुणाश्रयाय</p>
+<p>जिनाय टेवाय टिगवराय नमो जिनायेच नमो जिनाय ॥ ६ ॥</p>
+<p>चिटानदैकरूपाय जिनाय परमात्मने परमात्म भजाशाय नित्य~ स्वाभ्यात्मने नमः ॥ ७ ॥ अन्यथा शरणं नास्तित्वमेव शरण मम तस्मात्कारुण्य भावेन रक्ष रक्ष जिनेम्बर ॥ ८ ॥ नहि त्राता नहि त्रा- ता नहित्राता जयत्रये वीतरागात्परोदेवो न भूतो न भविष्यति ॥९॥ जिने भक्तिः जिने भक्तिः जिने भक्तिर्दिनेदिने सटामेस्तु सदामेस्तु२ भवेभवे ॥ १० ॥ जिनधर्म विनिर्मुततो मा भव चक्रवर्त्यपि स्याचे- त्सोपि दरिटोपि जिन वर्मानुवासित ॥ ११ ॥ जन्म जन्म कृत पार्प जन्म कोटि समार्जित जन्म मृत्यु जरायोग इन्यते जिनटर्जनातु ॥१२॥</p>
+<p>त्रैलोक्य सकल त्रिकाल विषय सालोकमालोकितम्</p>
+<p>रागद्वेष भयान्महातक जरा लोलत्व लोभादयो</p>
+<p>नालंघरपट लघनाय समहादेवो मयावद्यते ॥ १३ ॥</p>
+<p>इति दर्शन स्तोत्रम्.</p>
+<p>१० अथ पार्श्वनाथ स्तोत्रम.</p>
+<p>बरस बरस बरस । भवट भवद भवद भवट । सममा सममा सममा सममा । गमभ गमभ गमभ गमभ ॥ १ ॥ दग्म दरम दरम दरम । गतर गतर गतर गतर । गरस गरस गरस गरस । नवर नवर नवर नवर ॥ २ ॥ रम्रदा रम्रदा रम्रदा रम्रदा । समिनं समिन समिन समिन । विटित विटित विदित गिदित । नमते नमते नमते नमते || ३ || यतना यतना यतना यतना । नयमा नयमा नय- मा नयमा || भणल भणल भणल भणल भरद भरद भरद भरद 1) ४ || ममदा ममदा ममदा । नकरा नकरा नकरा नकरा || नवमा नवमा नवमा नवमा । नसदा नसदा नसदा नसदा ॥ ५ ॥ वरसा तरसा तरसा तरसा । दयनो दयनो दयनो टयनो ॥ कडम क- न्दमं कदम कटम । विभवा विभवा विभवा विभवा ॥ ६ ॥ इति पार्श्व- जिनेम्बर ते स्तवन । रचित खचित यमकै सुपरिः ॥ रजित दक्ष नर- अकर असता शिवसुन्टर सौख्यभरम् ॥ ७ ॥</p>
+<p>इति पार्श्व स्तोत्रम.<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">5</a></sup> द्धये श्रीमत्पार्श्व ज़िनेंद्राय तेषांजन्म फले ग्रहि ॥ २ ॥ .जुलित तन धाताय श्री वामानंदनोजिन. सारस्वती मृजुं कुवे गतिस्नस्ते संतानसा ॥ ३ ॥ श्री आश्वसेने सिद्धांता राधनंतावकंविना विदंधानोऽपिनो सिद्धयत्म क्रियांनाति विस्तरां ॥ ४ ॥ इंद्राटयोपि यस्यांतं फणीनांल मनुग्रहात् कृतवानुत्तमं तस्य युक्तं क्रमचणोभवः ॥ ५ ॥पारष्टवा सु- भोदने। नययु शब्दवारिषे ऋद्धिर्वुद्धिनिधिः सिद्धि भवते पार्श्व- सेवक. ॥ ६ ॥ पादगसाट पार्श्वस्य श्रीमतोहिममैनस प्रक्रियांतस्य छ- त्स्नस्य यस्मा वल्लेशो भवे भवे ॥ ७ ॥ सुधां धसां गुरु. पारयेषां नापसमायुपा तान्गुणान्पार्श्व देवस्यक्षमोवक्तु नर कथ ॥ ८ ॥ इति श्री मात्र जिन पार्श्वा जीरापछिपुरीवधु, प्रणितःपार्श्वचंद्रेण भूयादुधुरि विभूतये ॥ ९ ॥</p>
+<p>इति पार्श्व स्तोत्रम्.</p>
+<p>१२ अथ आत्मरक्षा स्तोत्रम्.</p>
+<p>परमेष्ठी नमस्कार सार नवपटात्मक आत्मरक्षाकर वर्ज पंजरामें स्मराम्यह ॥ १ ॥ ॐ नमो अरिहताण शिरस्थ तुशिरस्त्य्तथा ॐ नमो हिच सिद्धाण मुपेमुपपटांतरं ॥ २ ॥ ॐ नमो आयरियाण अगरक्षा तिशायिनी ॐ नमो उवझायाण आयुत्र हस्तयोर्द्ध ॥ ३ ॥ ॐ नमौ लोए सन्व साहुण पचके पाद्योः सुभे एसो पच नमोकारों शिला वज्रमयीतले ॥ ४ ॥ शब्द पात्रमणासीणो वशो वज्रमयोवही मगला- णच सव्वेसि खादिरगारकातिका ॥ ५ ॥ स्वाहातच पढऩेय पढम इ- चड गगलं वगोपरिवज्रमयं प्रधान देहि रक्षणे ॥ ६ ॥ महा प्रभाव<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">6</a></sup></p>
+<p>१३ अथ पंचपष्टि यंत्र स्तोत्रम्</p>
+<p>आदे। नेमिजिनं नै।मि संभवं सुविधि तथा धर्मनाथं महोदव शॉ- ति शांति कर सटा ॥ १ ॥ अनंतं सुत्रत भक्त्या नमिनाथं जिनोत्तमं अजितं जितकंद्प्ये चद्र चद्र समप्रभं ॥ २ ॥ आदिनाथ तथा देवं मुपार्भ्व विमल जिन मल्लिनायं गुणोपेत घनुपा पचविंशति ॥ ३ ॥ अरनाथ महावीर सुमतिंच जगदगुरु श्री पद्मभभ नामान वासपूज्य स्टरेंईतं ॥ ४ ॥ शीतल शीतल लोके श्रेयास श्रेयसे सदा इंधुनाय च वामेयं श्री अभिनंटन विशु ॥ ५ ॥ जिनाना नागनिर्वद्ध पचपष्टि स- म्रद्भवः यत्रोय राजते यत्र तत्र सौग्य निरतरं ॥ ६ ॥ यरिमन्ग्रहे महाभक्त्या यत्रोय पूज्यतेषुधै भूत म्ते दिशाचादि भय तत्र न वि- द्यते ॥ ७ ॥ सफल गुण निधान यत्रमेन प्रसिद्धं हृदय उमल कोशे धीमतां येय रूपे ॥ जय तिलक गुरु श्री सरिराजस्य शिण्यो वद- ति सुखनिटान मोक्ष छक्ष्मी निवास ॥ ८ ॥</p>
+<p>इति पचपष्टि यत्र स्तोत्रम्.</p>
+<p>यत्रम्</p>
+<p>१४ अथ पार्श्वनाथ स्तोत्रम्. 🤄</p>
+<p>ॐ ही श्रीं तं नमह पासनाई। ॐ हींश्री धरणिदनम सियं दुहरि- नांश ॥ ॐ हीं श्रीं जक्कपमावेणस्येया । ॐ हीं श्रीं नासंति ज्वदन चहने || १ || ॐ हीं श्रीं पइसमरंताणमणे ॐ ही श्री नहो खा हीन त महा दुरकं ॥ ॐ ही श्रीं नामविय पिंहमंतसमं । ॐ ही श्रीं व्ययडं नयिथ्य संदेहो ॥ २ ॥ ॐ ईों श्रीं जलजलण भय नइ सण सीह। ॐ ही श्री चोरारि संभवे खिल्पं॥ ॐ ही श्रीं जो समर ह पासनाइं पहु । उँ हीं थीं की पुत्र जिन कयाविकंतक्का ॥ २ ॥ उँ ही ही श्री श्री इहलोगडी परलोगडी । ॐ हीं श्री ही जो समरह याशनाहतु ॥ ॐ ही हू हो गागींगः तंतडसिझद्खिप्पं । ॐ हीं श्रीं इयनाऊ सरह भगवत ॥ ४ ॐ ईों श्री कीं ग्रा ग्री ग्रुं की कीं कलि कुंड स्वामिने नमः स्वाहा ॥ ( इति मुळ मत्र. )</p>
+<p>इति पार्श्व स्तोत्रम.</p>
+<p>१५ अथ पार्श्व स्तोत्रम्</p>
+<p>दें हें कि धप मप धुधुमि थे। ये। उसकि धरमव धौरव । टों दें। कि टों टों टिगइटि दिगइदिकि द्रमकि द्रणरण द्रेणव ॥ झझ झि कि झें झे झणण रणरण निजकि निज जन रंजनं । सुरशैल शिखरे भक्त सुखद पार्श्व जिनपत्ति मजनं ॥ १ ॥ कटरि गिणियों गिणिकशु गि-</p>
+<p>* ण स्तोत्र पविंत यह नित्य सातवार भणिजे सन वचन काया शुध्धने मास ६ तेां अमर्व्य राज्य ल्हमी मिलै जिने लिखी कडे बांधे तिने पुत्र थाय जिने खोल-पावे व्यतरादिक सर्व दोप टले कप्टमें ऑ- विल करे ३, १२५०० जाप घोळी माळाये जपिजे सूमि शयन</p>
+<p>कीजे शील पालिने मिन्यां नहिं बोळिने चिंतित कार्थ सिधिध होय</p>
+<p>ਸ਼ਬੰਸ਼ जय होय इत्यादि अनेक गुण है विशेष गुर मुखयी धारिये णण गणगण गौरव ॥ झ झ झें किं झें झें झणण रणरण निजकि । निज जन सज्जना । कलयति कमला कलित कलि मल मकलमीश महेजिनाः ॥ २ ॥ उक्ति दें किं दें दें दहि दहिंकि दहिंपटानाइयते । तलि लें। किं लों लों घेंपि त्रेपिनिडेंपि हेंपि निवायते ॥ ॐ ॐ किं ॐ ॐ कयुणि कुपुगिनि थोंगि थोंगिनि कलरुचे । जिनमत मनत महि मतनुतानमत सुरनरमुत्सने ॥ ३ ॥ खुर्दाकि खुदां खुखुइदि खुदां खु- खहदि देां देां अम्बरे। चाचपट वच पटरणकि णें णें इणण डें डें इंबरे ॥ तईं सरगि मण्धुनि निघणमगरि सससससस सुरसेविता । जिन नाटय रंगे क्रुशल मनिशं दिशत शासन देवता ॥ ४ ॥<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">7</a></sup><sup id="fnref:p126-2"><a class="footnote-ref" href="#fn:p126-2">8</a></sup><sup id="fnref:p126-3"><a class="footnote-ref" href="#fn:p126-3">9</a></sup> देव पादपदा भसादात्सन्नुर्मे श्री बलायुरारोग्यैश्वर्याभिष्टद्विरस स्वस्तिरस्तु धन धान्य समृद्धिरस्तु श्री ज्ञांतिनाथोमां मति प्रसीद श्री बीतराग देवोमां प्रति प्रसीदतु श्री जिनेंद्र परम मांगल्य नामवेय ममेहामुत्रच सिद्धि तनोतु ॥ ॐ नमोईते भगवते श्रीमते श्री चिता मणि पार्श्वतीर्थ कराय रत्नत्रय रुपाय अनंत चतुएय सहिताय धर णीद्र फणा मौलि महिताय सम शरण लक्ष्मी शोभिताय इद्र धरणी चक्र रत्योंडि पुजितपाद पद्माय केवल ज्ञान लक्ष्मी शोभित जिनराज महा देवाप्टाडज दोप रहिताय रट् चत्वारिंशद्गुण सयुक्ताय पर गुरु परमात्मने सिद्धाय बुद्धाय त्रैलोक्य परमेश्वराय देवाय सर्व सत्वहित कराय धर्म चकाधी वराय सर्व वित्रा परमेखराय बेलोक्य मोश्नाय धरणीद्र पद्मावती सहिताय अतुल वल वीर्य पराक्रमाय अनेक देत्य दानव कोटि मुकुट घृष्ट पाद पीठाय द्रह्मा विष्णु ख नारद खेचर पुजिताय सर्व भव्य जनानद कराय सर्व रोग मृत्यु घो रोपसर्ग विनाजनाय सर्व देश ग्राम पूर राजा मजा शांति कराय सर्व जीव विष्न निवारण समर्थाय श्रीपार्श्व देवाधि देवाय नमो स्हुते श्री जिनराज पूजन प्रसाटात्मम सेवकस्य सर्व दोप रोग सोग भय पीडा निनाशन कुरू २ सर्व शातिं तुष्टि पुष्टिं कुरू २ स्वाहा । 🕉 नमो श्री शांति देवाय सर्वारिष्ट शांति कराय हां ही हं ही हः आसि आउसा मम सर्न विघ्न शातिं कुरु २ अम्रुकस्य मम तुष्टिं पुष्टिं कुरु? स्वाहा श्री पार्श्वनाथ पूजन प्रसादात्मम अशुभान् पापान् जिवि उिंधि मम अशुभ कमेदिय जनित दुःखान् छिंधि छिधि मम परदुःख जनोपकृत मत्र तंत्र हष्टि मुण्टि छल जिद्रादि दोपान् जिंधि २ मम अग्नि चोर जल सर्प व्याधिः डिंधि २ मारी कृतो पद्रवान् लिधि २ दाकिनी शाफिनी भूत भैरवादि कृतो पद्रवान् छिंथि २ सर्ग भैरव देव दानव वीर नव नारसिंह योगिनी कुत विघ्नान् छिंधि २ गुवन वासि ज्यतर ज्योतिपि देव देवी कृत दोपान् छिंघि २ अग्निकुमार कृत विधान जिंधि २ उदधिकुमार संनत्कुमार कृत विधान जिंपि २ द्रीपक्रमार भयान् छिंधि २ भिंधि २ वातकुमार मेयकुमार् कृत वि- झान पिधि २ इद्रादि दत्र दिनपाल देव कृत वित्रान जिधि २ जय चिजय अपराजित मान भद्र पूर्ण भद्रादि क्षेत्रपाल कृत वितान् छिनि २ राक्षस नेताल टेत्य दानव यक्षाटि रूत टोपान जिंधि २ नन ग्रह कृत ग्राम नगर पीडा छिथि २ सर्व अष्ट कुल नाग जनितविप भ- यान सर्व ग्राम नगर देश गारी रोगान् जिथि २ सर्व स्थावर जगम इश्चित इण्टि विप जाति सर्पादि इत निप टोपान जिंधि २ सर्व सिंह अप्टापट व्याघ्र व्याल वनचर जीव भयान जिंति २ पर शत्र कृत मारणोचाटन विद्वेपण माँहन वशीकरणदि दोपान् ाउधि २ मिंगि २ सर्व टेशपूर मारीः छिंगि २ सर्व गो ट्रपभादि तिर्यच मारीः डिधि २ सर्न इस फल पुष्फल तामारी डिंधि २ ॐ नमो भगवति श्री चन्ने भरि ज्वाला मालिनि पद्मानति देनि अस्मिन् जिनेंद्र धवने आगन्त्र २ एहि २ तिष्ठ २ वलिं ग्रहण २ मम धन धान्य समृद्धि कुरू २ सर्व भव्य जीवानंटन कुरू २ सर्व राजा प्रजा नटन कुरु २ सर्ने देश ग्रामपुर मध्ये शुट्रोपद्रव सर्व दोषाय मृत्यु पीडा विनाशन कुरु २ सर्न परचक भय निवारण कुरु २ सर्व टेश ग्राम पूर म य सु- मिस कुरु २ सर्व वि"न शांति कुरु २ स्वाहा। ॐ आं कों हीं श्री द्यपभादि वर्द्धमानात चतुर्विंशति तीर्थकर महादेनाधिटेवाः भीयंता २ मम पापानि शाम्यतु घोरोपसर्गान्सर्ध वित्रान् शाम्यंतु । ॐ आंकों ही श्री रोहिण्यादि महाटेव अनागच्छ २ सर्व देवता भीयतां २ ॐ आं को ही श्री चकैश्वरी उवालामालिनी पद्मांवती महादेवी भीयता २ ॐ आकों ही श्री मणिभदाटि यक्षकुमार देवा भीयता २ सर्व जिन ज्ञा- सनं रक्षक देवाः भीयता २ श्री आहित्य सोम मगल चुध इहस्पति स्य पुरस्य राज्ञः करोतु शातिं भगवान् जिनेद्रः ॥ १ ॥ यत्म्रखं त्रि- पुछोकेषु व्याधि व्यसन वर्जितं । अभयं क्षेम मारोग्यं स्वस्तिरस्तु- चमे सदा ॥ २ ॥ यस्यार्थ क्रियते कर्म समितिः नित्यम्रत्तम । शां- तिक पाण्टिक चैव सर्व कार्येप्रसिद्धिदाः ॥ ३ ॥ इति शांतिधारा पाउः ॥ ४६ ॥</p>
+<p>इति शांतिधारा पाठः</p>
+<p>१७ अथ ग्रहशांति स्तोत्रम.</p>
+<p>जगदूगुरु नमस्कृत्य श्वत्वा सदगुरु भाषित ब्रह्मांतिं भवक्ष्यामि लोकानासुखहेतवे ॥ १ ॥ जिनेंद्रैः खेचराः झेयाः पूजनीयाविधि क्र- मात् ॥ पूर्ण्येविंलेपनैः धुपैः नैवेद्यै स्तुष्टि हेतवे ॥ २ ॥ पद्म मभस्य गर्तड चद्रश्वद्र मभस्य च वासुप्रज्ये भूमि ग्रुत्रो बुधोप्यष्ट जिनेपुच । ३ ॥ दिमलानत धर्माराः शातिः कुथुर्नमिस्तथा । वर्द्धमानस्तथे तेषा पादपद्मेबुधन्यसेत् ॥ ४ ॥ ऋषभाजित सुपार्थाश्राभिनदन शी- ालौ । समतिः सभवः स्वामी श्रेयासश्चेषुगीप्पतिः ॥ ५ ॥ सुविधेः कथिनः शुकः सुत्रतस्य शनैश्वरः ॥ नेमिनाये भवेद्राहुः केतुः श्री म- हिपार्श्वयोः ॥ ६ ॥ जनाँहाग्नेच राशौच यदा पीडति खेचराः। तदा संपूजयेद्धीमान् खेचरेः सहितान् जिनान् ॥ ७ ॥ पद्ममभ जि- नेंद्रस्य नामोचारेण भास्कर II शांतिंच हुईिच प्रष्टिंच रक्षां कुरु कुरु श्रेयम् ॥ ८ ॥ चंद्रमभ जिर्नेद्रस्य नाम्ना तारागणाधिष ॥ मसन्नो- भव शांतिंच रक्षांकुरु जयं ध्रुव ॥ ९ ॥ सर्वदा वासुपूज्यस्य नाम्नाः गोतिं जयश्रियं ॥ रक्षां कुरुघरा सुनो अशुभोऽपि शुभौ भव ॥ १०॥वेमळानत धर्माराः शांतिः छशुर्नमिस्तथा ॥ महावीरश्व तन्नाम्ना शु- ग्रेभूयाः सदा बुधः ॥ ११ ॥ ऋषमाजित सुपार्थावामिनंदन शी- तत्त्री ।। समतिः सभवः स्वामीं श्रेयांसथ जिनोत्तमः ।। १२ ।। एत चीर्थ कृतां नाम्ना पूज्यो थुभः थुभोभव ॥ शांतिं तुष्टिंच पुष्टिंच कुरु देवगणाचित ॥ १३ ॥ पुष्पटन्त जिनेंद्रस्य नाम्ना दैत्य गणाचित ॥ असचो भव शांतिंच रक्षा कुरु २ श्रिय ॥ १४ ॥ श्री सुव्रत जिनेंद्र- स्य नाम्ना मूर्यांगसंभव । म्सन्नो भव शांतिंच रक्षां कुरु २ श्रियं II १५ ॥ श्री नेमिनाथ तीर्थेश नामतः सिंहिका सुत । मसन्नो भव शार्ति च रक्षा कुरु२ श्रिय ॥ १६ ॥ राहो सप्तमराशिस्थ कारेण इक्य संबरे । श्री मछीपार्श्वयोर्नाम्ना केतो शातिं जय श्रिय ॥ १७ ॥ नव कोष्टक माल्लेख्य मडल चतुरस्रक । ग्रहास्तन भतिष्ठाप्या वश्यमाणज- मेणतु ॥ १८ ॥ म चेहि भारतरः स्थाप्यः पूर्वदक्षिणत शत्री। दक्षि- णस्यां धरासूनुर्धु तः पूर्वोत्तरेणच ॥ १९ ॥ उत्तरस्यां सुराचार्यः पूर्त- रूपा भूगुनटनः ॥ पश्चिमायां शनिः स्याप्यो राहुर्दक्षिण पश्चिमे ॥२०॥ पश्चिमोत्तरत केत्ररिति स्थाप्या कमाद्वहाः ॥ पट्टेस्थालेऽथ वाग्नेग्यां ईंशान्यातु सदा बुधैः ॥ २१॥ आदित्य सोम मगल वुध गुरु शुक्राः शनैश्वरो राहुः । केतु प्रमुखा खेटाः जिनपति परतोऽवतिष्ठत ॥२२॥ ग्रुप गथाहिभिर्भुषे नैवेगैः फल सयुतेः । वर्ण सदशदानेथ वस्त्रेथ दक्षिणान्वितैः ॥ २३ ॥ जिन नाम कृतोचारा देज नक्षत्र वर्णकै । पुजिता' सस्तुता भवत्या ग्रहाः सतु मुखानहा. ॥ २४ ॥ जिननामा- अतः स्थित्वा ग्रहाणा शाति हेतवे । नमस्कार शत भक्त्या जपेदृष्टो- चरं शतम् ॥ २५ ॥ एव यथानामकृता भिषेकै अलिपनैर्धृपन पूज- नैश्व ॥ फलेथनैवेत्य वरेजिनानां नाम्ना ब्रहेन्द्रायरदा भवतु ॥ २६ ॥ साधभ्यो टीयते टान गहोत्साहो जिनालये । चतुर्विधम्य सघस्य व- इ मानेन पूजन ॥ २७ ॥ भद्रपाहु ख्वाचेढ पचम श्रुतकेवली ॥ वियामभागतः पूर्वात् ग्रह शातिरुदीरिता ॥ २८ ॥</p>
+<p>टति ग्रह्माति स्तोत्रम्.</p>
+<p>यंत्रम्...</p>
+<p>হাহিা</p>
+<p>श्रकः</p>
+<p>चुधः</p>
+<p>स्तर्थ</p>
+<p>भौष</p>
+<p>गुरु:</p>
+<p>शनि राहु.</p>
+<p>केतु</p>
+<p>१८ अथ उवसम्गहर स्तोत्रम 👳</p>
+<p>ॐ उवसम्गहरं पास पास वंटामि कम्म घण मुक्क विसहर विसनिन्नासंमगल जल्लाण आवास ॥ १ ॥ विसहर फुलिंग मंत कठे थारड जो सयामणुवो तस्सम्मह रोग मारी दुइ जरा जंति उव स्साम ॥ २ ॥ चिष्ठउद्रेमतो तुज्जपणा मोवि वहु फलो होइ नर ति- रिए सुविजीवा पार्वति न दुं ख टोहग्ग ॥ ३ ॥ उँ तुवर्टसणेण स्वा- मीपणासेइ रोग सोग दोहमा कथ्पतरु मेव जाई तव दंसणेन सफल हेऊ स्वाहा ॥ ४ ॥ तह समत्ते लुद्धे चिंतामणि कप्पपाय वभ्भ हिये पात्रति अविधेम्ण जीवा अयरा मरठाणं ॥ ५ ॥ अमरतरु कामधेनु चितामणि काम क्रभ माईये श्री पार्श्वनाह सेवा गयाण सच्वेवि दि- संत 11 ६ 11 नमयेण पाणमसेईय मपावेण धरणी नागेंदं सिरप उम- राय कलिय पास जिणट नमसामि ॥ ७ ॥ इय संयुवा महायस्स भत्तिभर निभ्मरेण हियेण तान देव टिज्ज वोहिं भवे भवे पास जि- णचद ॥ ८ ॥</p>
+<p>इति उपसम्गहर स्तोत्रम्.<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">10</a></sup></p>
+<p>१९ अथ जिनवानी अष्टक.</p>
+<p>जिनदिश जाता जिनेंद्रा विख्याता । विशुद्धा मनुद्धा च त्रैलो- चय याता llदुराचार दुस्तिाइरा अकरानी l नमो देवि वागेश्वरि जैन वाणि ॥ १ ॥ सुधा धर्म ससाधिनी धर्मशाला । सुधा ताप निर्नाशि- भी मेघपाला ॥ महा मोइ विज्वसिनी मोक्षदानी । नमो देवि० ॥ २ ॥ अक्षय दक्ष शाखा व्यतीताभिलापा । कथा संस्कृता माठूता देश भाषा । चिटानट भूपालकी राजवानी । नमो देवि० ॥ ३ ॥ समा- धान रूपा अनूपा अक्षुद्रा। अनेकान्तता स्यादवाटांक ग्रुदा॥ त्रिधा स- श्वधा द्वादशागी वखानी । नमो देवि० ॥ ४ ॥ अफ्रोपा अमाना अदं- भा अलीभा । श्रुत ज्ञानरुपा मति ज्ञानशोभा । महा पावना भावना भन्यमानी । नमों देवि० ॥ ५ ॥ अतीता अजीता सदा निर्विकारा । विषय बाटिका खण्डनी खड्ग धारा । पुरा पाप विच्छेदिनी कर्तुं छ- पाणी । नमो देवि० ॥ ६ ॥ अगाधा अवाधा निरधा निराज्ञा । अ- नंता अनादीश्वरी कर्मनाज्ञा निज्ञका निरंका चिदका भवानी । नमो देवि० ॥.७ ॥ अशोका मुदोका विवेका विघानी । जगउजंतु मित्रा विचित्रा वसानी ॥ समस्तावलोका निरस्ता निदानी । नमो देवि वा-- गेश्वरि जैन वाणि ॥ ८ ॥</p>
+<p>रति जिन वाण्यष्टकम्.</p>
+<p>२०, अय परमात्मा स्तोत्रम</p>
+<p>अपादस्प पाट कय वे मणाम । अफ़र्णस्य कणी कयं गीत उत्यं अकठस्य कठ कयं पुष्पमाल । विना नासिकायां कय घुपगंघ ।।१॥ स्वय सिद्ध बुद्धं पर गिथनाथ । न देव न वंध न कर्म न कर्ता नअंग न सग न इच्छा न काम। चिडानड रप नमो चीतराग</p>
+<p>וופוו नवधो न मोक्षं न रागादि लोकं। न जोगन भोग न व्याधि न शो- कं। न क्रोध न मानं न माया न छोर्थ। चित्रानद०॥ ३॥ न इन रतो न पादो न घाणं न जिब्हान चक्षुन कर्णन वक्त्रंन निद्रा। न स्वाद न खेद न वर्ण न सुदा। चिदानद० ॥ ४॥ न जन्मं न मृत्युर्न मोटन चिंता। न खुद्राड्न भीतन छुप्यन तटा। न स्वामी न भृत्यं न देव न मत्र्धे । चिदान १० ॥ ५ ॥ त्रिङडे त्रिखण्डे हरे विश्वव्याधी । हषी केञ्च विद्वांस ऊर्मारिजाले । न पुण्य न पाप न अ- क्षादि माण । चिदानंद० ॥ ६ ॥ न वाल्य न टद्ध न विद्व न मुढा ! न खेद्य न भेद्य न मूर्तिं न मीहा। न कृष्ण न शुक्लं नमोहन तहा। चिदानंद० ॥ ७ ॥ न आर्च न मन्य न अन्त्यं न अन्या । न द्रव्यं न क्षेत्रं न द्रधो न भावाः । न गुर्वेा न शिप्य न आर्थं न टीन । चि- टानट० ॥ ८ ॥ इद ज्ञानरूप स्वय तत्त्वटी । न पूर्ण न शून्य स चेतन स्तरुपी । अन्योन्य भिन्न परमार्थमेक । चिदानंद० ॥ ९ ॥ आत्माराम, गुणाकरं गुणनिधेः चैतन्य ग्त्नाकर । सर्वे भूत गतागते सुख दु ल ज्ञातास्त्वया सर्वगो ॥ त्रैलोग्याधिपतिः स्वयं स्वमनसा ध्यायति योगेश्वरा । वंढे त्वा इरिवज्ञ इर्पहृदये श्रीमानभ्युद- चिर्चत ॥ १० ॥</p>
+<p>इति परमात्म स्तोत्रम्.</p>
+<p>इति श्री सिद्धान्त शिरोमणौ मथम खण्डे</p>
+<p>स्तोत्रामिंघं प्रथम प्रकरणम् ॥ अथेदमारम्यते दितीय प्रकरणम्-छंद.</p>
+<p><em>Scan pages 99–133 of the <a href="https://archive.org/details/in.ernet.dli.2015.546365">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p108-1">
+<p>। अथ सिद्धान्तेऽष्ट पदार्था दुराधेगम्य भाषा येय सिंहि प्रविश्वप्रगताँस्तापुनरित-स्तथाप्येपारिका नहि र्वछुफटाचित्समभवत् ॥ तदेव दुस्त कर्य व्यतिकर् निरासा क्षम् दिया- मूचिन्स्यस्तेवाचो वरति महिमा श्वासननिभि ॥ १,॥ - वहत्वद्वाष्ठकरविरतमय भूष्य निर्मरा-दन्तोसोन्नाख स्वटपि नचते यातिनिरति॥बदेत्व. ॥ २ ॥ अवश्यसेत्स्यनि स्फटमिहहि-भूच्यास्तद्वपिग्रो-अमी- सिद्धरम् स्य खुद्धविरुवानुवाणिना ॥ तु२ून् ॥ भू जिन्नुवानिन्सुवादी रियनिरुपात पुरल्णार् - युवयूरेण स्तन्च भजति सयातनि-&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>॥ लोकेश्वरो लोकपतिर्लोकनाथो जगत्पतिः त्रैलोक्यनाथो लोकेशो जगनाथो जगत्मधः ॥ ६४ ॥ पितापरः परतरो जेता जि- ष्णुरनीश्वरः कर्तामञ्चष्णुर्भ्राजिष्णुः प्रभविष्णुः स्वयमञ्चः ॥ ६५ ॥ ल्लोकजिद्विश्वजिद्विश्व विजेता विश्वजित्वरः जगज्जेता जगज्जैत्रो जरा- निप्णुर्जगज्जयी ॥ ६६ ॥ अग्रणीग्रीमणीर्नेता भूर्श्वतः स्वरधीखरः ध- र्मनायक ऋद्धीगो भूतनाथअभूतमृत ॥ ६७ ॥ गतिः पाता दृपोवये मत्रहच्छमल्यणः लोका यक्षोद्राधर्पी लब्य वधु निरुत्सकः ॥ ६८॥ भीरोजगढितो जय्यस्तिजगत्पतिरीश्वरः विश्वासी सर्व लोकेशो विल- नो शुवनेश्वरः ॥ ६९ ॥ त्रिजगहरूभ्य स्तुग सिजगम्पगलोटयः धर्म- च्चकायुधः सयोजातः स्नेलोक्य मगलः ॥ ७० ॥ वरदो प्रतिघो छेद्यो द्दीयानभयकरः महाभागो निरोपम्यो धर्मसाम्राज्य नायकः ॥ ७१ ॥</p>
+<p>इति नाथशतकम् ॥ ५</p>
+<p>योगी मन्यक्तनिर्वेदः साम्यारोइण तत्परः सामायिकी सामयि- को निप्पमाटो मतिक्रमः ॥ ७२ ॥ यमः मधान नियमः स्वभ्यस्त पर-&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>१७ ॥ क्षेत्रज्ञ आत्मा पुरुषो नरो नाचेतनःषुपान् अर्क्तानिर्गुणो मूर्ते। भोक्तासर्वगतोक्रियः ॥ १८ ॥ दृष्टस्तटस्थः कृटस्थो ज्ञातानि- चैंधनोभवः वहिर्विकारो निर्मोक्षः मधान वहधानकं ॥ १९ ॥ भकृति रत्यातिरारूढः भक्ततिः भक्ततिथियः मधानभोज्यो भक्ततिविरम्यो चिक्ततिः कृतिः ॥ २० ॥ मीमांसकोस्त सर्वत्नः अतिपूतः सदोत्सवः परोक्ष ज्ञान वाटिग्रोगायकः सिद्धकर्मनः ॥ २१॥ चार्वांको भौतिक ज्ञानो भुताभिब्यक्तचेतनः प्रत्येक्षक्रमणणस्यःपरलोको गुरू श्रुतिः&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>अथ वर्द्धमान स्तोत्रम.</p>
+<p>वर्द्धमान स्तुमः सर्वे नयनग्रर्णवागम सक्षेपतस्तदुद्रीत नयभेदान्ज चाटतः ॥ १ ॥ नैगमः संग्रहबैव व्यवहार ऋजुस्वकों शब्द समभि रुहैर्व भूताश्चेतिनयाः स्मृताः ॥ २ ॥ अर्था सर्वेषि सामान्य विशेषो भयधर्मकाः सामान्य तत्र जात्याटिविंग्रेपस्तद्विभेदकः ॥ ३ ॥ एका- चुद्धिर्घटशते भवेत्सामान्य धर्मतः विगेषाच निजनिजं लक्षयन्ति घट- जनाः ॥ ४ ॥ नैगमोमन्यते वस्तु तदेतदुभयात्मकं निर्विशेष न सा- मान्यं विशेषोपिनतद्विनाः ॥ ५ ॥ संग्रहो मन्यते वस्तु सामान्यात्म- कमेवहि स्गमान्य व्यतिरिक्तोस्ति न विशेपंखपुष्यवत् ॥ ६ ॥ विना चनस्पतिः कोपिर्निवाझाटिर्नेदृश्यते इस्ताग्रतर्भाविनोहि नागुल्यागा- स्ततः पृथक् ॥,७ ॥ विशेपात्मकमेवार्थं व्यवहार्र्यमन्यते विशेष भि-&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>पार्श्व स्तोत्रम् भणम्य परमात्मान श्री पार्श्व तत्र दर्शनात् पवित्रयामि सर्योहं जन्मानवासो जलादिव ॥ १ ॥ चरीकृति नमस्कार बालधी रुद्धि मि- रक्षेयं क्षद्रोपटन नाशिनी परमेष्ठी पटोद्भूत कथित पूर्व सुरिभिः&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>७ 11 यश्चेन कुरुते रक्ष परमेष्ठी पढे सदा तस्यनस्याद्भय व्याधि राटिश्चापि कटाचन ॥ ८ ॥</p>
+<p>इत्यात्मरक्षा स्तोत्रम.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>इति पार्श्व स्तोत्रम्.&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-2">
+<p>अथ शांतिधारा पाठ 👳</p>
+<p>ॐ हीं श्रीं ही ऐं अई व म इ सं तं वर्व मंग इइ सस तत पर्ष इंड म्वीं म्वीं क्ष्वीं झादा हीं है। द्रायय द्रावय नमोहते भगवते श्रीमते ॐ ही कों मम पाप खंडय ने इन न दह न पचन पाचय न श्रीमीं इरू २ ॐ नमोहेंडम्वीक्ष्वी इंस ड व व्हः पः इः क्षं क्षा र्श् में में भी भी भ सः अग्री ही हह हे है हो हो ह हा असि आउसाय नमः ॥ मम पूजकस्य ऋद्धि छद्धि छरु २ स्वाहा ॥ ॐ नमोईते भगवते श्रीमते ठः ठः ठः मम श्रीरस्तु टुद्धिरस्तु 'तुशिरस्तु अष्टिरस्त शातिरस्तु कानिरस्तु कल्याणं अस्तु गम कार्य सिद्धायर्थ सर्वे विध्न निवारणार्थं श्रीमन्द्रगवत्ते सर्वोत्कृष्ट त्रैलोक्य नायाचित पाइपदा अईत परमेष्ठि जिनेंद्र देशांवि देशय नमो नम.मम श्री शांति&#160;<a class="footnote-backref" href="#fnref:p126-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-3">
+<p>ज रतात्र मानकारमें बज्बर मवित्र है। कर २९ पदमा सर्व तिम श्रीति हाय&#160;<a class="footnote-backref" href="#fnref:p126-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>ए रतीत्र सीते वल्त तीनयार पढकर शयन कींजे अशुभ रथप्ता नहि आवे इत्यादि बहत गुण हैं निमेप गर आम्नायले जागिये&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: हितीय खंड">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+हितीय खंड
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. अथेदमारम्यते दितीय प्रकरणम्-छंद">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. अथेदमारम्यते दितीय प्रकरणम्-छंद
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

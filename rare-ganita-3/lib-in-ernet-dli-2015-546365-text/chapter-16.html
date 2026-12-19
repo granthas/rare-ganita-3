@@ -1,0 +1,664 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-3/rare-ganita-3/lib-in-ernet-dli-2015-546365-text/chapter-16.html">
+<link rel="prev" href="chapter-15.html">
+<link rel="next" href="chapter-17.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e02d8cd3ff"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. प्रकरण चोथा-ज्योतिषीद्वार - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sri Siddhanta Siromani (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धांत शिरोमणि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धान्त शिरोमणि-प्रथम खंडंः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+हितीय खंड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रकरण पहिला-अतलक स्तेत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथेदमारम्यते दितीय प्रकरणम्-छंद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. मकरण तिसरा-पद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. प्रकरण चौथा ॥ स्तवन ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. प्रकरण पांचवा-लावणी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. प्रकरण-छड्डा-होरी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. प्रकरण सातवा-व्याख्यान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीय खंडः॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. मकरण पहिला-नवतत्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. प्रकरण दूसरा-लघंढक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. प्रकरण तीसरा-भवनदार
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-16.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. मकरण पांचवा-विमानिकद्वारा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. मकरण उहा-गुणठाणाहार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मकरण छेवा-गणवागादार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. मकरण सातवां-पदवीटार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. प्रकरण दसवा-रुपी अरुपी दार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. प्रकरण इग्यारवा-सो वोलनो वासठियो॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. प्रकरण वारवा-९८ वोछनो वासठीयो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. प्रकरण तेर्वा-योगको वासठियो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. प्रकरण चवदवां-४३ वोलकी अल्पाबहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. प्रकरण सोलवा ६२ बोलकी अल्पावहुत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. प्रकरण सतरवा दिसाणुवाई
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. मकरण अहारवां-लद्धी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. प्रकरण एकोणीसवां-कायस्थित
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. प्रकरण वीसवा-गतागत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. प्रकरण एकवीसवॉ-संजया
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. प्रकरण याचीसग्रा-नियता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. रकरण देवीसवा-पच ग्रमति तीनग्रप्तीनो स्वरुप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. चोवीसग-टस आगक यंत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. मकरण पंचीसवा–इद्रियद्वार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. प्रकरण छन्वीसवा सम्यक्तव स्वरूप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. प्रकरण सत्तावीसवा-प्रमाणबोध॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. मकरण अहोपीसवा-चौँल घेॉछनी छड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. प्रकरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. प्रकरण एकतीसवा-५६३ जीवके / मेढनी चर्चा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ मुनिवरेष्वभ्यर्थना ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+(अथ शुद्धि पत्रम्)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 प्रकरण चोथा-ज्योतिषीद्वार
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-">Chapter 11: प्रकरण चोथा-ज्योतिषीद्वार<a class="headerlink" href="#chapter-11-" title="Permanent link">&para;</a></h1>
+<h2 id="111-">11.1 प्रकरण चोथा-ज्योतिषीद्वार<a class="headerlink" href="#111-" title="Permanent link">&para;</a></h2>
+<p>॥ प्रकरण चोथा-ज्योतिषीद्वार ॥</p>
+<p>जंबुद्दीपमा दोय चंद्रमा दोय सूर्य एकसो छी अतर्ग्रह छप्पन न- क्षत्र एक लाख तेहतीस हजार नवसे पचास कोडा कोडी तारा छे॥ सूर्यना एकसो चवऱ्याशी (१८४) मांडला छे ॥ तेमां ६५ पेंसट माडला जनुद्वीपनी जगतीथी माही एकसो अञ्ची योजन जाइये एटली सुधीमां छे अने जगतीथी ३३० तीनसोतीस जोजन लंबण समु- दमां जाइये एटली सुधीमां एकसो उगुणीस मांडला छे ॥ सर्व मिली पांचरो दश [५१०] योजनमां ( १८४ ) एकसो चवऱ्याशीं मांडला रहा छे ॥ सर्वाभ्यंतर [मथम] मंडलथी बाहिरला अने छेला माडला के पाचशे दश योजनकी छेटी छे ॥ एक्रेक माढलाके परस्पर दो दो योजननी छेटी छे ॥ सूर्यनो विमान एक योजनना र्र्ड्स भागतूं लांबी पहुलो छे ॥ अने 🦞 भागनो जाडो छे ॥ ज़बुद्दीपमा सूर्यनो मथम मांडलो मेरु पर्वतथी (४४८२०) योजनने छेटे छे ॥ इम मांडछे २ दोदो योजनने हुइ भाग वधारता छेलुं १८४ मो मांडलो मेरुयी (४५३३०) योजनने छेटे आवे इमज छेला माडलाथी माहिले २ मांडले आवतामा (२) जोजनने हुइ माग घटाडता जान मथम मडल ( ४४८२० ) योजनने छेटे आवे ॥ सर्वाभ्यतर ( मथम ) मांडलो योजन जाझेरानि छे ॥१॥ द्जो मंडलो [९९६४५] योजनने 👬 मागनुं लावू पहोलू छे, ने तेनि परिधि (३१५१०७) योजननि छे इम नि- कलता लांगपणा पहोलपणामा ( ५ ) योजनने २५ भाग वधारता ने ५रिधिमां अठारे योजन वधारता छेल्छं (१८४) भूमांडलो (१००६६०) योजनन लांच पहोलं छे ने तेनि परिधि (३१८३१५) योजननी छे, इम हेला मंडलथी माहिले माडले मवेश करता पण पूर्वोक्त रीते लांवपणां पहोलपणां परिधिमाथी पूर्वोक्त रीते घटाडतां जाव प्रथम मांडलानु लाव पहोलपणुं तथा परिघि आवे जीवारे सूर्य सर्वाभ्यतर ( प्रथम ) मडलने आश्रिने गति करे ति- बारे एक म्रहर्से ( ५२५१ ) योजननें के भाग चाले ॥ तिवारे इहाना मनुत्यने ( ४७२६३ ) योजननें रेहे भाग चेगलेथी उगतो सूर्य नजरे आवे ॥ जिवारे दुजा मांडलोने आश्रीनें गति करे तिवारे एक ग्रहूर्ते ( ५२५१) जोजनने 👯 भाग चाछे तियारे (४७११९) योजनने 🖑 भाग येगछेथी उगतो सूर्य नजरे आवे ॥ इम निकलता माइछे २'चालमा भाग हेई वधारता नें नजरे आवे, तेमां ८४ यो- जन वधारता २, छेछे १८४ में माडछे एक मुहूर्ते ( ५३५० ) यो- जनने रेर्ड भाग चाले ने ( ३१८३१ ) योजनने कैं भाग वेगलेथि उगतो सूर्य नजरे आवे, इम मांही प्रवेश करता माडछे २, मुहुर्त गतिमांनें नजरे आवे, तेमा पूर्वोक्तरीते घटाडता ?, मथम मांहळे पूर्वोक्त मान आवे ॥ जीगारे सर्वाभ्यतर ( मयम ) मांडलाने आ- श्रिनें सूर्य गति करे तिवारे ( १८ ) मुहुर्तनो दिवस नें ( १२ ) मु- हूर्तनि गत्रि होय दूजा माडलाने आश्रिने गति करे तिवारे प्र्योक्त- माथी रहे भाग दिवसमाधि घटाडता ने रात्रीमां वधारता जान (७८४) में माडछे ( ?&gt; ) ग्रहर्न तो दीननें ( १८ ) ग्रहर्तनी रात्रि होय इम छेळे माडलेथी प्रथम मांडले आवता पूर्नोक्त भाग टीन रानीवां चचारता घटाडता ( १८ ) छहतने दीननें ( १२ ) छहतीन रात्रि आवे ॥ जीवारे सर्वाभ्यतर ( मथम ) मांडलानें आश्रिने सूर्य गति फरे तिवारे तापक्षेत्रनो आकार ऊर्ध्व मुखे कलवु वनस्पतिनां फुलने आकारे माहि सकुचित ॥ वाहिर लवण तरफ तिस्तृत मांही मेरु पासे, अर्ध बलयाकारे वाहीर लवण तरफ पहोलो मांहि पलाठीना मुखर्ने आकारे. वाहिर गाडानि उद्धिनें आकारे ॥ ते तापक्षेत्रनि वे पाँसे (२) अवस्थित बाहा छे, ते पीशतालीश २ इजार यों- जननी लांगी छे ॥ अने एकेकी ताप क्षेत्र सस्थितरुप वाहा- नें ( &gt; ) अनवस्थित बाहा छे, मेरु समीपे सबीभ्यंतर वाहा, अने लवण तरफ सर्व वाहिरली वाहा तेनि सर्वाभ्यंतर वाहो, मेरु पांसे (९४८६) योजतने 🖧 भाग परिधिपणे छे, ते किंम, मेरुनि परिधिने (३) गुणी (१०) भांगे तो पूर्वोक्त मांन आवे ॥ ते ताप क्षेत्र निसर्व वाहिरनि वाहा, लवण पासे [ ९४८६८ ] योजन नें 🐇 भागनी परिधिपणे छे, ते किम, जबुद्दीपनि परिधिन (३) गुणी (१०) भागता पूर्वोक्त मान आवे ॥ तिवारे ताप क्षेत्र (७८३३३) मोजनने : भाग लांवपणे छे, सगढनिउद्विने आकारे छे, तिवारे अंधकार, क्षेत्राकार, ताप क्षेत्राकार्गने परें जाणवो ॥ मेरु पासे ते अधकार क्षेत्रनि सर्वाभ्यतर वाहा (६३२४) योजनने 👘 भागनि परिविषणे हे, ते किम, मेरूनि परिधिनें (२) गुणी [१०] भांगता पूर्वोक्त मांन आवे ॥ ते अंधकार क्षेत्रनि सर्व वाहिरनि वाहा (छवण समीपें (६३२४५) योजन के भाग परिधिषणे छे, ते किम, · जंबुद्विपनि परिधिने [२] गुणी (१०) भांगता पूर्वोक्त मान आवे जीवारे-सूर्य बाहिरला मांडलाने आश्रिने गनि करे तिपारे, ताप क्षेत्राकार पूर्ववत् ( नवर एटलो पेर ) जे अधकारतु प्रमाण वर्णव्यु ते ताप क्षेत्रत ममाण जाणर ॥</p>
+<p>॥ इति मुर्याविकारः ॥</p>
+<p>हिवे, चंद्रमाना (१५) माडला छे ॥ तेमा जगतीयि (१८०) योजनमाही जाइये एटला क्षेत्रमा (५) माडला छे ॥ ने जगतीयि (३३०) योजन लवणमा जाइये एटला क्षेत्रमा (१०) माहला छे॥ एव सर्व मिली (५१०) योजनमा (१५) माडला रहा छे ॥ मथम माहलाधी जेलु माइलो पण (५१०) योजनने छेटे छे ॥एकेंक चद्रमह- लने (३५) योजन हेई भाग ई भागनु अतर छे, एक महल हु भागन लाउ पहोड़ छे ने ३६ भागनु जाहू छे ॥ सर्ग- भ्यतर ( मथम ) महल मेरुथि ( ४४८२० ) योजनने छेटे छे ॥ द्जो महल मेरथी ( ४४८५६ ) योजनने क्रुम भागने ह भागने छेटे छै।। इम निकलता माडले २, अतिस योजनने ३५ मागने ई भाग चधारनार, छेळु पदरमु माडलु, घेरवी (४५३३०) योजनने छेटे आवे ॥ इम माडले २, माहीली कोरे म्वेश करता, पूर्वीक्त योजन घटाइता ?, मथम महल मेरुथि पूर्वीक्त छेटे आवे ॥ सर्राभ्यता (मथम) मडल (९९६४०)योजनतुं, लांउ पहोडु छे, ने तेनि परित्रि (३१५०८९) योजन जाझेरानि छे, दूजो बहल (९९७१२) योजन ३३ भारत 3 भागत छांद्र पहोष्ट्र छे, ने हेनि परिधि (३१५३१९)</p>
+<p>योजन जाझेरानि छे, इम तिकलता माडले २, लांव पहोलपणामा</p>
+<p>(७२) योजनने 👯 मागने 🖁 भाग पंधारता नें परिजिमा ( २३० )</p>
+<p>योजन माडले २, बजारता छेल (१५) मा माडलो (१००६६०)</p>
+<p>योजनतु लाउ छे. ने तेनि परिषि (३१८३१५) योजननी आवे ॥</p>
+<p>रम बाहिरथि माहिले माडले मवेश करता, पूर्वीन्क लांव पहोलगा- मांथी, पूर्वोक्त योजन घटाडताने, परिधिना मानमाथी, पण प्र्वोक्त योजन घटाडता, मथम मडलज्जु लांगपणुं पहोलपणुं तथा परिधि आ- वे ॥ जिवारे चद्र सर्वाभ्यतर ( प्रथम ) मडलनें, आश्रिने गति करे तिवारे एक महत्ते चंद्र (५०७३) योजनने एक योजनना (१३७२५) भाग करिये तेवा पंडेंडेंक्स भाग चाले तिवारे इहाना मतुष्यने ( ४७२६३) योजननें ३३ भाग चेगछेथी उगतो चंद्र नजरे आवे जीगरे चंद्र दुजा माडलाने आश्रिनें गति करे तिवारे ('१) मुहुर्ते ( ५०७७ ) योजनने इंडेइँइँइ भागवाले एव निकलता मांडले ?, महत गतिमां ( २ ) योजनने इंडियेप भाग वधारता यावत, छेले [१५] माडले [?] मुहूर्ते (५१२५) योजनने र्रईहर्ष्य भाग चाले, इम माही भवेश करता माडले २, मुहूर्त गतिमाथी पूर्वोक्तरीते, यो- जन भाग घटाइता प्रथम मांडले, ग्रुहुर्त गति आवे, ते दीनें चंद्र जगतो (३१८३१) योजनथी नजरे आवे ॥</p>
+<p>॥ इति चद्राधिकारः ॥</p>
+<p>हिवे नक्षत्राना [ ८ ] मांडला छे तेमां जगतीथी ( १८० ) योजन जबुद्दीपमां पेशिये, एटलामां (२) मंडल छे नें जगतिथी [ ३३० ] योजन लवणमां जहये, एटलामां नक्षत्रना [६] मांडला छे सर्व मिली [ ५१० ] योजनमां [८] मांडला रहा छे, सर्वाभ्यतर ( मथम ) महलथी, छेछु (८) मु गहल ( ५१० ) योजनने छेटे छे ॥ नक्षत्रना माडला (२) नें (२) योजननु आतरुं नक्षत्रनुं माडलो ? गाउतुं लांबु पहोलु नें अर्द्ध गाउनु जाडु छे ॥ मेरुयी [४४८२०] योजनने छेटे मथम मांडलो छे मेरुथी ( ४५३३० ) योजनने छेटे छेलु (८) सु माडलो छे मथम मांडलो ( ९९६४० ) योजननु लांबु पहोद्ध छे; नें ( ३९५०८९ ) योजन जाझेरानि होनि परिथि छे ॥ . बाहिरलु [८] मु, माडलो ( १००६६० ) योजनतुं, लाब् डें नें ( १३८३१५ ) योजननि तेनि परिषि छे, जीवारे मथम मांडछे चाछे तिवारे (१) एक मुहुर्ते ( ५२६५ ) योजनने ईस्ट्रेईडे भाग घाछे जीवारे छेला मांडलाने आश्रिने गति करे तिवारे मुहुते ( ५३१९ ) योजनने रेरे के भाग चाले (८) नक्षत्रना मांडला १-३-६-७-८-१०-११-१५ मा, चद्र महल साये भेला छे, एक सुहूर्ते चंद्र जे जे मांइलाने आश्रिने गति करे ते ते, मांडलानी परि- भिना ( १७६८) भाग चाछे ते संडलनि परिभिनें ( १०९८००) छे दिये तेवा सूर्य (१) मुहुर्ते (१८३०) भाग चाले नसव (१८३५) भाग चाले ॥</p>
+<p>॥ इति नक्षत्राधिकारः ॥</p>
+<p>हिवे (५) सवछरना नाम.-नक्षत्र सवउर [१] युग सवउर (२) प्रमाण संबद्धर (३) लक्षण सवउर (४) शनैश्वर संवउर (५) नक्षत्र सवडरना ( १२ ) मेद कहे हे ॥ श्रावण जाव आपाद ॥ ( अथवा ) चहरुपति नामे ग्रह ( १२ ) वर्षे सर्व नक्षणनां माहलाने पूर्ण करे नक्षत्र भोगवी छे ते नक्षत्र सव उर कहिये ॥ ? ॥ युग सवउरना पाच भेट ॥ चद्र (१) चद्र चद्र (२) अभिवर्द्धित [३] चद्र (४) अभिग्राँद्धन (५) ॥ प्रथम चद्र सवछरन (२४) पर्व एव दना चोथाना पण (२४) पर्व जाणवा ॥ अभिवर्द्धितोना छवीस २, पर्वे, एव [ 4 ] सवजरे (१) युग १२४ पर्व ॥२॥ ममाण सवजरना<sup id="fnref:p372-1"><a class="footnote-ref" href="#fn:p372-1">1</a></sup> मेह वर्षे, तेने चंद्र संगठर कहिये ॥ २ ॥ वनस्पतिना मवाल विषम परिर्णमे, कृतु विना अकाले फुल फल आवे, वर्षा सम्यक प्रकारे न वर्षे, रेने वर्म संवउर कहिये ॥ ३ ॥ थोडे मेहे करी, पृथिवी पाणीनो रस, फ़ुलल्फलनो रस आपे, सम्यक् प्रकारे घान्य निषजे तेने आदित्य सवजर कहिये ॥ ४ ॥ मूर्यने तापे करि तप्या यका, क्षण लव दिवस, ऋतु परिणमे, नें नीचा स्थानक जले करि प्रराय तेने अभिनर्द्धित सवछर कहिये ॥ ५ ॥ ४ ॥ अभिजितादि (२८) नक्षत्रोने, शनैश्वर मंहाग्रह ३० वर्षे भोगवी छे, तिवारे शनैश्वर स- बङर (अथवा) ए सनडर (२८) प्रकारनो ते अभिच, जावे, उत्तरापाढा 🦲 ) एक सव उरना ( २२ ) मास तेना (२) प्रकारे नांम, लोकिक पक्षे श्रावण जाव आपाढ ॥ लोकोत्तर पक्षे अभिन- दित (१) मतिष्ठित (२) विजय (३) भीति वर्द्धन (४) श्रे- यांश ( ५ ) जीत ( ६ ) शिशिर ( ७ ) हिमनत ( ८ ) वसत (९) इसुम सभव (१०) नितान (११) वनविरोध (१०) एक मासना (२) पक्ष यहुल पक्ष (१) शुक्र पक्ष २, एक पक्षनी (१५) दिवस ते शतिपदा दिवस जाव पंचदशी दिवस ॥ हिवे (१५) दिवसना (१५) नाम ते ॥ पूर्वांग (१) सिद्ध मनोरम (२) मनोहर '(३) यणोभद्र (४) यजोधरा (५) सर्व काम समृढ (६) इड सूडी- भिपिक्त (७) सोमणस (८) धनजय (९) अर्थ सिद्ध (१०) अभि- 'जात (११) अत्यासन [१२) श्वतजय (१३) अग्निवेडम (१४) उ- पशम (१५) हिवें [१५] दिवसने [१५] तिथी ते नदा (१) भदा (२) जया [३] तुजा [४] पूर्णा (५) ए रीते (५) ने ३ वार अध- लावता (१५) थाय, एक पक्षेनि (१५) रात्रि ते मतिपडा जाव पच- दशी ॥ हिवे (१५) रात्रिना नाम, ते उत्तमा (२) सुनक्षता (२) ए- ' लापत्य। (३) यश्रोधरा [४] सोयणसा (५) श्री सभूता [६] वित्रया इच्डा ( ११ ) समाहारा [ १२ ] तेना ( १३ ) अति तेजा [१४ ] देपानटा [१५] डि्ने रात्रिनी (१५) तिथि कहे छे॥ उग्रन्ती (१) भोगनती [२] यशोननी (३) सर्व सिद्धा (४) 'शुम न.म (५) ए गीते ३ वारे, उथलावता (१५) तिथी थाय ॥ एक अ- होरात्रना (३०) ग्रुहर्तना नाम ॥ रेाद्र (१) खेन (२) मित्र (३) चायु (४) सुपीन (५) अभिचद्र (६) पाहेंद्र (७) पलगान (८) ब्रह्म (९) ब्रह्म सत्य (१०) इजान (११) त्वछा (१२) भावितात्मा (१३) चै- अमण (१४) बाहण [१५] आनद (१६) विजय (१७) विश्वसेन (१८) माजापत्य (१९) उपञ्चम (२०) गा गर्व (२१) अपि वैध्य (२२) ज्ञतहृषभ (२३) आतपत्रान (२४) अमम ( २५ ) ऋणतान (२६) भैाम (२७) इपभ (२८) सर्वार्थ (२९) राक्षस (३०) हिवे करण (११) ना नाम, ॥ वव (१) वालव (२) कैालव (३) स्तिमित स्रोचन (४) गरादि (५) वणिज (६) विटि (७) शकुनि [८] चतु- ष्पद (९) नाग (१०) फिस्तुघ्न (११) देमां ७ करण घर, 'ते मथ- मना ७, ने उपरला ४ करण स्थिर छे, शुक्रपक्षे पडवा रात्रे बन करण ॥ दुजे दीक्को चालव करण, रात्रे कैलिव ॥ एवं तिथीना दि वस रात्रिन ॥ करण एकेक पछि एकेक एम छेना मुकता जाव पू र्णिमा, ए दीत्र शे विष्टि रात्रे बब बहुल पक्षे पडवाने दिनशे चालन रात्रे कैालव एव टीवश रात्रे अनुकमे करण छेता मुकता जाव त्वतु- र्दशी ए दिवशे गिष्टि रात्रे शकुनी अमावास्या ए टीवशे चतुत्पद रात्रे नाग शुरू पक्षने पडवा दिवरो किंम्तूझ्न चरकरणते वदछाय ॥ स्थित ते हमेश तेन तिथिये आवे ॥ सवउरपां आदि चढ़ ॥ अयनमां आदि दक्षिणायन ॥ ऋतुमा आदि मारट ॥ मासमां आदि श्रावण ॥ पक्षमां आदि बहुल ॥ अहोरात्रमां आदि दिवस ॥ मुहर्तमां आदि</p>
+<p>(२) हिवे संठाणद्वार कहे छे ॥ पहिलो। दनो । तीजो । चोथो । नवमो। दसमो। ग्यारमो। वारमो देवलोक अर्थ चडमाके आकार ॥ पांचमो छट्टो सातमो आठमो देवल्लोक और नव ग्रीवेक और सर्वार्थ सिद्ध विमान पूर्ण चंद्रमाके आकार ॥ चार अणुत्तर तिमान (सेंगे- राके आकार ॥</p>
+<p>॥ इति सठाणद्वार ॥ २ ॥</p>
+<p>हिमे मतरद्वार कहे छेः- सर्व देवलोकोंमें ( ६२ ) मतर ॥ न्यारे न्यारे कहे छे ॥ पेहेला द्जा देवलोकमे (१३) पतर ॥ तीजा चोया देवलोकमें (१२) प्रतर ॥ पांचमा देवलोकमें (६) प्रतर ॥ छहा देवलोकमें (५) पतर ॥ सातमे देवलोकमें (४) पतर ॥ आठमे नवमे दशमे इग्यारमें वारमे देवलोकमे चार २ प्रतर ॥ नव प्रीवेकके (९) मतर ॥ पांच अग्रत्तर विमानका एक मतर ॥</p>
+<p>॥ इति मतरद्वार ॥ ३ ॥*</p>
+<p>हिवे विमानद्वार कहे छे ।। पेहेला देवलोकमें ( ३२००००० ) वत्तिस लाख विमान ॥ दूजा देउलोकमे (२८) लाख रिमान ॥तीजा देवलोकमें बारा लाख त्रिमान ॥ चोथा देवलोकमें आठ लाख विमान॥ पांचमां देवलोकमे चार लाख विमान ॥ उदा देवलोकमें प- चास इजार विमान ॥ सातमा देनलोकमे दालीस इजार विमान ॥ आठमां देवलोकमे छे इज्जार विमान ॥ नत्रमां दसमा देवलोकमे चारशे विमान ॥ इग्यारा वारमां देवलोकभे (३००) तिमान ॥ नग- ग्रीवेकना तीन त्रिगडा॥ पहिछे (ऊपरला) त्रिगडामें (१११) विमान॥ द्सरा (बीचला) त्रिगडामें (१०७) विमान ॥ तीजा [नीचला] त्रिग-</p>
+<p>(प्रतर सत्या) १३-१२-६-५-४-४-४-९-१-ण्व सर्व (६२) म तर फ्रमसे सील हैना</p>
+<p>॥ इति विमानद्वार ॥ ४ ॥</p>
+<p>* हिने पर्क्तिनघ द्वार कहे छे ॥ पहिला द्ञा देवलोकमे गु- णतीस्ते (२९००) पचोस २५) पहकति ॥ तीजा चोथा देवलोकमे (२९००) इक्षीससे पहक्ति ॥ पाचपा देवलोकमे ( ८३४ ) आठसे चैातीस पड़कि ॥ उहा देवलोकमे (५८५) पक्ति ॥ सातमे देव- लोकमे (३९६) तीनसे डिन्तु पक्ति ॥आठमे ढेवलोकमे ( ३३२ ) तीनसे पत्तिस पक्ती ॥ नचमा दसमा देवलोकमें [ २६८ ] पक्ती ॥ इग्यारमे चारमे देवलोकपे (२०४) पक्ति ॥ नवग्रीवेकरा तीन त्रि- गडा ॥ पहिला त्रिगडामें (१११) पक्ति ॥ दूसरा त्रिगडामें ( ७५ ) पक्ति ॥ सीसरा निगडामें (२९) पक्ति ॥ पांच अणुत्तर विमानमें (५) पक्ति ॥ एव सर्व मिली (७८७४) पक्ति जांगवी ॥</p>
+<p>॥ इति पक्तिवध द्वार ॥ ५ ॥</p>
+<p>हिवे सल्याता असल्याता द्वार कई छै ॥ सर्न ऊर्भ्वलोकर्फे ( ८४९७०२३ ) विमान छे ॥ जिनका पाच भाग कीने (१६९९४०४ विमान पत्येक थागमे रहे छे) एक योजनका तीन भाग मांदीला दोय भाग छीजे ॥ एक मागमें सख्याते योजनका विमानोमें सख्याता ठेवता रहे छे ॥ और चार भागमें असख्याता योजनका विमानोमें असख्याता देवता रहे छे ।।</p>
+<p>॥ इति सख्याता असंरयाता द्वार ॥ ६-॥</p>
+<p>* ( विमान संख्या ) पेहेला देवलोकेसे लेकर सर्वाधसिद्धतक फ</p>
+<p>मसे जाननी ( ३२००००० ) २८००००० ) १२००००० ) ८००००० )</p>
+<p><em>Scan pages 367–375 of the <a href="https://archive.org/details/in.ernet.dli.2015.546365">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p372-1">
+<p>मेद्र॥नसत्र (१) चद्र (२) ऋतु (३) आदित्य (४) अभिवाद्धित [५] 113॥ लक्षण सव अरना (५) भेद II सम नक्षत्र (जे बखते जेनो जोग जोइये ते) जोग जोडे सम ऋतु परिणमे, अति ताप टाढ नहि. बहु उदक वर्षे, तेने नक्षत्र सव उग कहिये [१] पूर्णिमाए चद्र साथे विषम चार नक्षत्र तो योग होप, तापे टाढे, अति दान</p>
+<p>घणो&#160;<a class="footnote-backref" href="#fnref:p372-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-15.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. प्रकरण तीसरा-भवनदार">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. प्रकरण तीसरा-भवनदार
+</div>
+</div>
+</a>
+<a href="chapter-17.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. मकरण पांचवा-विमानिकद्वारा">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. मकरण पांचवा-विमानिकद्वारा
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
